@@ -1,0 +1,19 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260707125255
+用户名: AAAAE\14725
+RunAs 用户: AAAAE\14725
+配置名称: 
+计算机: AAAAE (Microsoft Windows NT 10.0.26200.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -Command Get-Process wsl,winget -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Transcript -Path 'D:\Claude Code WorkField\Codex-work-feild\codex-wsl-webdownload.log' -Force; wsl.exe --install --web-download --no-distribution; wsl.exe --status; Stop-Transcript; Read-Host '完成后按回车关闭窗口'
+进程 ID: 21624
+PSVersion: 5.1.26100.8457
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8457
+BuildVersion: 10.0.26100.8457
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+已启动脚本，输出文件为 D:\Claude Code WorkField\Codex-work-feild\codex-wsl-webdownload.log

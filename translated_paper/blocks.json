@@ -1,0 +1,1848 @@
+[
+  {
+    "id": 1,
+    "page": 1,
+    "bbox": [
+      51.47710037231445,
+      112.21115112304688,
+      510.1084899902344,
+      162.21075439453125
+    ],
+    "size": 24.999799728393555,
+    "font": "MyriadPro-Semibold",
+    "text": "Synchronized Breathing in Anion-Derived\nInterphases"
+  },
+  {
+    "id": 2,
+    "page": 1,
+    "bbox": [
+      51.47707748413086,
+      167.18910217285156,
+      555.3505859375,
+      195.06219482421875
+    ],
+    "size": 12.999899864196777,
+    "font": "ArnoPro-Subhead",
+    "text": "Sha Tan,* Kangxuan Xia, Nan Wang, Dean Yen, Zhiao Yu, Muhammad Mominur Rahman,\nXiaobo Chen, Yuelang Chen, Xiao-Qing Yang, Jie Xiao, Jun Liu, Yi Cui, Zhenan Bao, and Enyuan Hu*"
+  },
+  {
+    "id": 3,
+    "page": 1,
+    "bbox": [
+      75.17479705810547,
+      208.6829833984375,
+      385.89202880859375,
+      217.6829833984375
+    ],
+    "size": 8.63051986694336,
+    "font": "MyriadPro-Semibold",
+    "text": "Cite This: ACS Energy Lett. 2025, 10, 3746−3754\nRead Online"
+  },
+  {
+    "id": 4,
+    "page": 1,
+    "bbox": [
+      51.47710037231445,
+      240.07000732421875,
+      529.8231811523438,
+      255.07000732421875
+    ],
+    "size": 9.037399911880494,
+    "font": "RobotoCondensed-Regular",
+    "text": "ACCESS\nMetrics & More\nArticle Recommendations\n*\nsı\nSupporting Information"
+  },
+  {
+    "id": 5,
+    "page": 1,
+    "bbox": [
+      51.477081298828125,
+      268.0680236816406,
+      555.4819946289062,
+      490.32659912109375
+    ],
+    "size": 10.221853638326884,
+    "font": "ArnoPro-Smbd",
+    "text": "ABSTRACT: Anion-derived interphases are crucial for extending the cycle\nlife of lithium metal batteries. While their benefits are often attributed to\ncrystalline inorganic species like LiF and Li2O, the role of amorphous\ninorganic species and the interplay between the anode-electrolyte\ninterphase (SEI) and the cathode-electrolyte interphase (CEI) remain\nlargely unexplored. In this study, we examine two model electrolyte\nsystems\u0001one with solvent-derived interphases and the other with anion-\nderived interphases\u0001using advanced X-ray scattering and spectroscopy\ntechniques. Our findings reveal that anion-derived interphases contain\nsubstantial amounts of amorphous inorganic species, leading to a unique\nsynchronization of “breathing” between SEI and CEI. During charging, the SEI grows while the CEI shrinks; during\ndischarging, these roles reverse. This distinctive interfacial behavior originates from the competition of deposition and\ndissolution of amorphous inorganics during cycling. The study highlights the unique role of amorphous inorganics in anion-\nderived interphases, providing new insights into improving battery performance and durability.\nL"
+  },
+  {
+    "id": 6,
+    "page": 1,
+    "bbox": [
+      51.47797393798828,
+      445.6860046386719,
+      291.486083984375,
+      647.8179321289062
+    ],
+    "size": 9.846972365877521,
+    "font": "ArnoPro-Regular",
+    "text": "ithium metal batteries (LMB), which use Li metal as\nanode and Ni-rich transition metal oxide as cathode,\nhave been regarded as one of the most promising next\ngeneration energy storge technologies because of their high\nenergy density.1,2 While significant progress has been made,\nthe life cycle of LMBs still requires substantial improvement to\nmake them comparable to state-of-the-art lithium-ion batteries.\nThe highly reactive lithium metal anode and the oxidative Ni-\nrich cathode cause uncontrollable and continuous electrode/\nelectrolyte side reactions, resulting in irreversible capacity loss\nand short cycle life.3 Opportunities to enhance the life cycle of\nLMBs lie within the interphases formed by reactions between\nthe electrolyte and electrodes, which play a key role in\nkinetically stabilizing the system. Therefore, it is essential to\nunderstand and optimize both the solid electrolyte interphase\n(SEI) on the anode and the cathode electrolyte interphase\n(CEI) on the cathode to improve battery performance and\nlongevity.4−6"
+  },
+  {
+    "id": 7,
+    "page": 1,
+    "bbox": [
+      51.477596282958984,
+      648.9869384765625,
+      291.4862365722656,
+      726.7909545898438
+    ],
+    "size": 9.296947326660156,
+    "font": "ArnoPro-Regular",
+    "text": "Engineering the electrolyte is a direct and effective approach\nto tailoring interphases, as the electrolyte plays a critical role in\ndetermining the type of interphase that forms.7−9 Among\nvarious strategies, the most popular and effective one is tuning\nsolvation structure and generating anion-derived interphases.\nThis is typically achieved by increasing salt concentration or by\nintroducing weakly solvating solvents into the electrolyte.10−13"
+  },
+  {
+    "id": 8,
+    "page": 1,
+    "bbox": [
+      51.477081298828125,
+      728.0737915039062,
+      291.4691162109375,
+      749.3547973632812
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "The benefits of anion-derived interphases are usually attributed\nto inorganic components such as lithium fluoride (LiF) and"
+  },
+  {
+    "id": 9,
+    "page": 1,
+    "bbox": [
+      315.4371032714844,
+      445.5159912109375,
+      555.4789428710938,
+      513.8529663085938
+    ],
+    "size": 9.450246572494507,
+    "font": "ArnoPro-Regular",
+    "text": "lithium oxide (Li2O) which are anion decomposition products.\nThey are believed to significantly improve the mechanical,\nelectrochemical, and transport properties of the interphases,\nproviding better protection for the Li anode and Ni-rich\nLiNixMnyCo1-x-yO2 (NMC) cathode and enabling relatively\nlong cycle life.14−16"
+  },
+  {
+    "id": 10,
+    "page": 1,
+    "bbox": [
+      315.44000244140625,
+      515.1920166015625,
+      555.4710083007812,
+      665.052978515625
+    ],
+    "size": 9.89354516613868,
+    "font": "ArnoPro-Regular",
+    "text": "While these insights have shed light on the fundamental\nquestion of “what makes a good interphase”, they remain\ninsufficient to explain certain key observations. For instance,\nsalt anions are primarily composed of sulfur, nitrogen, fluorine,\nand oxygen. The formation of inorganic components such as\nLiF and Li2O can account for the presence of fluorine and\noxygen in the interphase, but they do not explain the outcomes\nfor sulfur and nitrogen. Inorganic compounds like Li2S and\nLi3N, which could account for these elements, are rarely\nobserved in experimental studies. This suggests that\namorphous inorganic species, potentially rich in sulfur, oxygen\nand nitrogen, play a more significant role in interphase\ncomposition than previously understood."
+  },
+  {
+    "id": 11,
+    "page": 1,
+    "bbox": [
+      315.4389953613281,
+      681.2429809570312,
+      405.7080993652344,
+      723.2378540039062
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Smbd",
+    "text": "Received:\nJune 9, 2025\nRevised:\nJuly 4, 2025\nAccepted:\nJuly 10, 2025\nPublished: July 12, 2025"
+  },
+  {
+    "id": 12,
+    "page": 1,
+    "bbox": [
+      564.5126953125,
+      59.98101806640625,
+      593.4127197265625,
+      158.32772827148438
+    ],
+    "size": 28.899999618530273,
+    "font": "PenumbraHalfSerifStd-Reg",
+    "text": "Letter"
+  },
+  {
+    "id": 13,
+    "page": 1,
+    "bbox": [
+      51.47710037231445,
+      85.2519760131836,
+      154.0915069580078,
+      92.45198059082031
+    ],
+    "size": 7.199999809265137,
+    "font": "MyriadPro-Regular",
+    "text": "http://pubs.acs.org/journal/aelccp"
+  },
+  {
+    "id": 14,
+    "page": 1,
+    "bbox": [
+      186.74600219726562,
+      763.7477416992188,
+      280.93414306640625,
+      770.0477294921875
+    ],
+    "size": 6.300000190734863,
+    "font": "MyriadPro-Regular",
+    "text": "© 2025 American Chemical Society"
+  },
+  {
+    "id": 15,
+    "page": 1,
+    "bbox": [
+      295.427001953125,
+      762.555419921875,
+      555.4720458984375,
+      776.5272216796875
+    ],
+    "size": 6.749949932098389,
+    "font": "MyriadPro-Semibold",
+    "text": "3746\nhttps://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 16,
+    "page": 1,
+    "bbox": [
+      459.3819885253906,
+      769.0744018554688,
+      555.4660034179688,
+      775.0744018554688
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754"
+  },
+  {
+    "id": 17,
+    "page": 1,
+    "bbox": [
+      0.5760002136230469,
+      291.7969970703125,
+      11.248000144958496,
+      509.10101318359375
+    ],
+    "size": 8.0,
+    "font": "Times-Roman",
+    "text": "Downloaded via ANHUI UNIV on July 3, 2026 at 14:53:23 (UTC)."
+  },
+  {
+    "id": 18,
+    "page": 1,
+    "bbox": [
+      9.576000213623047,
+      238.12298583984375,
+      20.24799919128418,
+      562.77099609375
+    ],
+    "size": 8.0,
+    "font": "Times-Roman",
+    "text": "See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles."
+  },
+  {
+    "id": 19,
+    "page": 2,
+    "bbox": [
+      51.47755813598633,
+      431.1159973144531,
+      291.48101806640625,
+      553.366943359375
+    ],
+    "size": 9.898986684864965,
+    "font": "ArnoPro-Regular",
+    "text": "The behavior of the interphase during electrochemical\ncycling is of significant interest to the battery research\ncommunity. In commercial carbonate-based electrolyte sys-\ntems, studies have shown that on the graphite anode,\nreoxidation and dissolution of carbonate-derived SEI species\ncan occur during charge and discharge processes.17,18 These\nprocesses lead to dynamic changes in interphase composition\nand thickness\u0001a phenomenon commonly referred to as\n″interphase breathing.″ This dynamic behavior highlights the\nneed for deeper insights into the formation and evolution of\nanion-derived interphases."
+  },
+  {
+    "id": 20,
+    "page": 2,
+    "bbox": [
+      51.47798156738281,
+      554.47900390625,
+      291.4840087890625,
+      654.281005859375
+    ],
+    "size": 9.755884488423666,
+    "font": "ArnoPro-Regular",
+    "text": "Moreover, most studies on the SEI in LMBs are conducted\nusing a Li||Cu cell configuration, which overlooks critical\nfactors present in real-world applications, such as the influence\nof NMC cathodes.17,19 Crosstalk between the cathode and\nanode in Li||NMC cells can significantly affect SEI formation,\nmeaning that findings from Li||Cu cells may not accurately\nreflect the behavior of full-cell systems.20,21 Addressing these\ngaps is essential to developing a comprehensive understanding\nof interphase chemistry in practical LMBs."
+  },
+  {
+    "id": 21,
+    "page": 2,
+    "bbox": [
+      51.477996826171875,
+      655.3919677734375,
+      291.4770202636719,
+      755.1939697265625
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "In this work, we address the critical gaps in understanding\nthe SEI and CEI in LMBs, with a particular focus on\namorphous inorganic species, by leveraging advanced synchro-\ntron spectroscopic and scattering techniques. We investigated\ntwo model electrolyte systems (Table S1): one featuring low-\nconcentration lithium bis(fluorosulfonyl)imide (LiFSI) in 1,2-\nDiethoxyethane (DEE) and the other using low-concentration\nLiFSI in a fluorinated ether, specifically 1-(2,2-difluoroethoxy)-\n2-(2,2,2-trifluoroethoxy)ethane (referred to as F5DEE)."
+  },
+  {
+    "id": 22,
+    "page": 2,
+    "bbox": [
+      315.4380187988281,
+      431.1180114746094,
+      555.4829711914062,
+      618.7330322265625
+    ],
+    "size": 10.22179593537983,
+    "font": "ArnoPro-Regular",
+    "text": "Previous studies have shown that the DEE-based electrolyte\nforms a solvent-derived interphase, while the F5DEE-based\nsystem leads to an anion-derived interphase.22 We perform\ncomprehensive interphase characterization in Li||NMC cells,\nsimultaneously examining both the SEI and CEI and tracking\ntheir evolution throughout cycling. This approach allows us to\nuncover the distinctive breathing behavior of anion-derived\ninterphases, that is the reversible change of interphase\ncomposition and thickness at different states of charge\nthroughout cycling, which we attribute to the predominant\npresence of amorphous inorganic phases. Our findings provide\nnew insights into the composition and dynamics of interphases\nin practical LMB systems, highlighting the critical role of\namorphous inorganic species in battery interphases.\n■COMPARISON OF ANION-DERIVED AND"
+  },
+  {
+    "id": 23,
+    "page": 2,
+    "bbox": [
+      331.9939880371094,
+      608.0363159179688,
+      434.9696044921875,
+      618.5363159179688
+    ],
+    "size": 10.5,
+    "font": "MyriadPro-Semibold",
+    "text": "SOLVENT-DERIVED SEI"
+  },
+  {
+    "id": 24,
+    "page": 2,
+    "bbox": [
+      315.43896484375,
+      624.156005859375,
+      555.4819946289062,
+      755.1941528320312
+    ],
+    "size": 9.901256647002832,
+    "font": "ArnoPro-Regular",
+    "text": "Understanding the interphase remains a significant challenge\ndue to the inherent difficulties in its characterization. Its\nminimal quantity, high sensitivity to air and radiation, and\nstructural complexity greatly impede precise analysis. Our\ngroup has focused on interphase characterization using\nsynchrotron-based techniques. By combining synchrotron X-\nray diffraction (XRD) and pair distribution function (PDF)\nanalysis, we have successfully identified LiH phase within SEIs\nand monitored SEI components evolution during long-term\ncycling.23−25 In this work, to fully elucidate the anion-derived\ninterphases and study both crystalline and amorphous\ncomponents in the SEI, we extend our approach. By"
+  },
+  {
+    "id": 25,
+    "page": 2,
+    "bbox": [
+      51.47706604003906,
+      390.2950134277344,
+      555.4788818359375,
+      419.2507019042969
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Smbd",
+    "text": "Figure 1. Comparison of SEI variations between F5DEE and DEE electrolytes XRD results of (a) F5DEE SEI and DEE SEI. (b) Nitrogen,\noxygen, fluorine and sulfur XAS results of F5DEE and DEE SEIs after 100 cycles. (c) Schematic view of SEI structure before and after\nsolvent fluorination."
+  },
+  {
+    "id": 26,
+    "page": 2,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 27,
+    "page": 2,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 28,
+    "page": 2,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3747"
+  },
+  {
+    "id": 29,
+    "page": 3,
+    "bbox": [
+      51.47710037231445,
+      60.175018310546875,
+      291.4481201171875,
+      114.39501953125
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "integrating wide-angle X-ray scattering (WAXS), soft X-ray\nabsorption spectroscopy (XAS), and PDF analysis, we aim to\nachieve a more comprehensive understanding of the\namorphous inorganic components within anion-derived\ninterphases."
+  },
+  {
+    "id": 30,
+    "page": 3,
+    "bbox": [
+      51.47710037231445,
+      115.39302062988281,
+      291.4730224609375,
+      368.49200439453125
+    ],
+    "size": 9.945545223781041,
+    "font": "ArnoPro-Regular",
+    "text": "Adding fluorine into molecular structure effectively weakens\nsolvation power and promotes anion-derived interphase\nformation, resulting in improved electrochemical performance\n(Figure S1). As detailed in our previous work,25 the FSI-\nderived SEI formed in the F5DEE electrolyte contains a\nsignificant amount of amorphous components as evidenced by\nthe low angle peak. This amorphous peak is contributed by\nnoncrystalline anion-derived species\u0001particularly sulfur-, oxy-\ngen-, and nitrogen-rich compounds formed from LiFSI\ndecomposition\u0001which do not form long-range ordered\nstructures but contribute significantly to the interphase\ncomposition. It is important to note that the observed feature\ncannot originate from LiF or Li2O\u0001whether crystalline or\namorphous\u0001as the corresponding d-spacing is significantly\nlarger than any known d-spacings associated with these phases.\nThese FSI-derived amorphous species, along with crystalline\nconstituents (LiF, LiH, Li2O), collectively form the SEI on the\ncycled lithium anode surface (Figure 1a, Figure S2a),\nprotecting lithium anode from side reactions. The dominance\nof amorphous inorganic species, evidenced by the broad peak\nin the WAXS region, is consistently observed across all anion-\nderived SEIs characterized (Figures S3 and S4), becoming\neven more pronounced with higher charge cutoff voltages."
+  },
+  {
+    "id": 31,
+    "page": 3,
+    "bbox": [
+      51.478965759277344,
+      369.489990234375,
+      291.48297119140625,
+      445.82098388671875
+    ],
+    "size": 9.794429042883086,
+    "font": "ArnoPro-Regular",
+    "text": "As a comparison, a typical solvent-derived SEI, formed from\nnonfluorinated DEE,22 is also systematically investigated. In\ncontrast to FSI-derived interphases observed in F5DEE, the\nDEE SEI has limited amorphous components suggested by the\nweak peak in the WAXS region (Figures 1a and S2b). The\nlong-range (10−30 Å) PDF data (Figure S5) further confirms\nthe dominance of the crystal components in DEE SEI.26,27"
+  },
+  {
+    "id": 32,
+    "page": 3,
+    "bbox": [
+      51.47710037231445,
+      446.87701416015625,
+      291.4830017089844,
+      589.4239501953125
+    ],
+    "size": 9.907486140125929,
+    "font": "ArnoPro-Regular",
+    "text": "This is probably owing to the preferential decomposition of\nsolvent (DEE) and the high solubility of the resulting\ndecomposition species,28 which leaves behind little amorphous\nspecies within the SEI. Rietveld refinement was carried out for\nquantifying the weight fraction of crystalline SEI components\nincluding LiF, LiH, and Li2O in DEE and F5DEE SEIs. As\nshown in Figure S6, F5DEE generates much more LiF than\nDEE, supporting that fluorination significantly facilitated anion\ndecomposition. On the other hand, F5DEE generates much\nless LiH than DEE, likely due to F5DEE’s high voltage\nstability, making it less likely to produce reactive hydrogen\nfrom the solvent, which is believed to be one of the major\nsources of LiH generation.29"
+  },
+  {
+    "id": 33,
+    "page": 3,
+    "bbox": [
+      51.47761535644531,
+      590.47998046875,
+      291.4826354980469,
+      755.1929931640625
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "According to X-ray scattering results, one main difference\nbetween DEE and F5DEE SEIs is the amorphous phase. To\nbetter understand them, XAS at carbon, nitrogen, oxygen,\nfluorine, and sulfur K-edges were measured. In Figure S7, the\nweaker spectrum of carbon XAS intensity suggests that there is\nless carbon-containing species on the cycled LMA surface in\nF5DEE, because of suppressed solvent decomposition. Nitro-\ngen- and sulfur-containing species are exclusively derived from\nsalt anions, and their fluorescence XAS peak intensity provides\na rough estimate of the extent of anion decomposition. Figure\n1b shows that the abundance of nitrogen and sulfur is\nsignificantly higher in the F5DEE SEI compared to the DEE\nSEI, reaffirming that the former is primarily driven by anion\ndecomposition, while the latter is dominated by solvent\ndecomposition."
+  },
+  {
+    "id": 34,
+    "page": 3,
+    "bbox": [
+      315.437744140625,
+      60.178009033203125,
+      555.4749755859375,
+      390.60205078125
+    ],
+    "size": 9.878924651767896,
+    "font": "ArnoPro-Regular",
+    "text": "Nitrogen XAS spectra (Figure 1b) are generally similar to\nthat of reference LiFSI, suggesting that nitrogen atoms are\nlikely ended up with similar structures in both SEIs, and\npreserving the original N-SOx motifs. The fact that no\nnitrogen-containing phase is found in the crystalline\ncomponents (suggested by XRD) indicates that nitrogen\natoms which were previously in FSI anions all end up in the\namorphous components. The XRD analysis indicated that the\nonly oxygen-containing crystalline species is Li2O. However, in\nFigure 1b, XAS spectra of both F5DEE SEI and DEE SEI\nsuggest that Li2O can only account for a very small amount of\noverall oxygen-containing species in the SEI. This means that\nmost of the oxygen atoms ended up in amorphous species,\nwith different local electronic structures from LiFSI standard.\nThe situation is very different for fluorine. The LiF reference\nspectrum accounts for a significant portion of the fluorine XAS\nin both F5DEE SEI and DEE SEI, but not entirely. Since XRD\nanalysis identifies LiF as the sole fluorine-containing crystalline\ncompound, the combined XRD and XAS results suggest that,\nupon FSI decomposition, fluorine is incorporated into both\ncrystalline and amorphous species (i.e., SO2F). Using similar\nanalysis, it is understood that sulfur mostly ends up in the\namorphous inorganic components after FSI decomposition.\nPutting these information together, it can be concluded that\nthe FSI-derived amorphous inorganic components are\npredominantly rich in nitrogen, oxygen, and sulfur, with a\nnotable amount of fluorine. This is in full agreement with\nfindings from other characterization techniques such as X-ray\nphotoelectron spectroscopy (XPS) and theoretical calcula-\ntions.22,25,30"
+  },
+  {
+    "id": 35,
+    "page": 3,
+    "bbox": [
+      315.4399719238281,
+      391.60101318359375,
+      555.4819946289062,
+      633.6439819335938
+    ],
+    "size": 9.963355964772841,
+    "font": "ArnoPro-Regular",
+    "text": "Literature shows that the sulfur-, oxygen-, and nitrogen-\ncontaining products formed from FSI reduction dissolve\nreadily in 1,2-dimethoxyethane (DME)30 and our own\nF5DEE rinsing experiments confirm this behavior: a quick\nwash removes only traces of the amorphous layer, whereas\nprolonged washing dissolves it entirely, leaving behind only the\ninsoluble LiF and Li2O skeleton (Figure S8). Inside real cells\nthe picture shifts because each coin cell contains only about 40\nμL of a 1.2 M electrolyte. The small volume and high ionic\nstrength suppress solubility, so the amorphous peak in WAXS\nremains prominent throughout cycling. Such speculation is\nfurther supported by replacing F5DEE electrolyte with DEE\nelectrolyte after about 50 cycles, then cycled in DEE\nelectrolyte. As shown in Figure S9, the anion-derived\namorphous phase remains the dominant component after\nswitching and cycling in DEE electrolyte for several cycles,\nindicating that these anion-derived species have low solubility.\nCollectively, these findings show that while the amorphous\ninorganic components are soluble in bulk solvent, their\nsolubility is drastically suppressed in the small-volume, salt-\nrich electrolyte of an operating cell, resulting in an SEI that\nremains rich in amorphous species."
+  },
+  {
+    "id": 36,
+    "page": 3,
+    "bbox": [
+      315.44000244140625,
+      634.698974609375,
+      555.48193359375,
+      755.1946411132812
+    ],
+    "size": 9.894118573292193,
+    "font": "ArnoPro-Regular",
+    "text": "It is noted that the sulfur spectra of both F5DEE SEI and\nDEE SEI differ significantly from the reference spectrum of\nLiFSI (Figure 1b), with additional peaks appearing in the low-\nenergy region. Through comparing a series of sulfur compound\nreferences, a correlation between peak position and sulfur\nelectronic state can be established. Bonding with more\nelectronegative elements increases the peak energy and vice\nversa.31,32 Therefore, it is likely that sulfur is reduced during\nFSI decomposition by decreasing the number of bonded\noxygen and fluorine. In summary, a solvent-derived interphase\nwas formed in the DEE electrolyte, whereas an anion-derived"
+  },
+  {
+    "id": 37,
+    "page": 3,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 38,
+    "page": 3,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 39,
+    "page": 3,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3748"
+  },
+  {
+    "id": 40,
+    "page": 4,
+    "bbox": [
+      51.477081298828125,
+      445.572998046875,
+      291.4820251464844,
+      755.1939697265625
+    ],
+    "size": 9.95510356800229,
+    "font": "ArnoPro-Regular",
+    "text": "interphase was generated in the F5DEE electrolyte system. As\ndiscussed in our previous work, for the F5DEE electrolyte,\nsolvent decomposition begins after extended cycling (e.g., 160\ncycles) due to the accumulation of Li2O from LiFSI\ndecomposition.25 However, prior to this, the interphase\nremains predominantly anion-derived, as supported by both\nthe XAS and PDF (Figure S10) results. Comparing the SEIs\nobtained in F5DEE and DEE therefore offers a clear view of\nthe contrasting formation and evolution of anion-derived\nversus solvent-derived interphases. The anion decomposition\npromotes LiF formation and inhibits solvent decomposition\nand thereby suppresses LiH formation. More importantly,\ncontrary to the conventional belief that crystalline inorganics\nare the dominant components in anion-derived SEI, our results\nsuggest that amorphous inorganic components are, in fact, the\ndominant ones (Figure 1c), which are rich in nitrogen, oxygen,\nand sulfur, and fluorine. The discrepancy between our results\nand those reported in the literature is likely attributed to the\ndiffering probing depths of the characterization tools used as\nwell as sample preparation protocols. In our study, techniques\nsuch as XRD, PDF, WAXS, and XAS probe either the entire\ninterphase (scratched from the anode surface) or to a\nmicrometer-scale depth, in contrast to the nanometer-scale\nprobing depth typical of conventional techniques.33 Mean-\nwhile, washing with DME is highly likely to reduce these\namorphous signals in the further characterization tests."
+  },
+  {
+    "id": 41,
+    "page": 4,
+    "bbox": [
+      315.4389953613281,
+      435.135986328125,
+      529.2070922851562,
+      467.135986328125
+    ],
+    "size": 13.571428571428571,
+    "font": "ArnoPro-Regular",
+    "text": "■FSI-DERIVED SEI AT DIFFERENT STATES OF"
+  },
+  {
+    "id": 42,
+    "page": 4,
+    "bbox": [
+      331.9939880371094,
+      456.4960021972656,
+      370.2769775390625,
+      466.9960021972656
+    ],
+    "size": 10.5,
+    "font": "MyriadPro-Semibold",
+    "text": "CHARGE"
+  },
+  {
+    "id": 43,
+    "page": 4,
+    "bbox": [
+      315.43896484375,
+      473.239013671875,
+      555.4849853515625,
+      641.97802734375
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "Besides interphase composition, understanding how these\ninterphases evolve during battery operation and how these\nchanges impact overall performance and stability is equally\ncritical. To address this, we collected interphases formed at\nboth charged and discharged states and analyzed them using\nXRD (Figure 2a,b). In the DEE electrolyte system (Figure 2a),\nthe XRD patterns of the collected SEIs show limited\namorphous components and are dominated by crystalline\nspecies such as LiH and dead Li. Notably, these patterns\nremain similar regardless of the states of charge, as suggested in\nthe zoomed in region. Consistent with these findings, the PDF\nresults (Figure S11a,b) also show no significant difference\nbetween the charged and discharged interphases, indicating\nminimal structural/compositional change over cycling in the\nDEE system."
+  },
+  {
+    "id": 44,
+    "page": 4,
+    "bbox": [
+      315.4389953613281,
+      643.14599609375,
+      555.4759521484375,
+      755.195068359375
+    ],
+    "size": 9.887331302349384,
+    "font": "ArnoPro-Regular",
+    "text": "The situation is markedly different in the F5DEE electrolyte\n(Figure 2b). In this case, the WAXS peaks of the SEIs,\nassociated with amorphous inorganics, exhibit significant\nvariation between the charged and discharged states. The\nstronger peak intensity observed in the charged-state SEI\nindicates a higher abundance of amorphous, FSI-derived\ninorganic species at this state compared to the discharged\nstate. Such growth and reduction of the interphase during\ncharge−discharge cycling has been referred to as ″breathing″\nin the literature.34−36 The unique pattern observed for F5DEE"
+  },
+  {
+    "id": 45,
+    "page": 4,
+    "bbox": [
+      51.47703170776367,
+      384.739013671875,
+      555.47705078125,
+      433.76409912109375
+    ],
+    "size": 8.86799110836453,
+    "font": "ArnoPro-Smbd",
+    "text": "Figure 2. Dynamic behavior of SEI for F5DEE electrolyte. XRD results of SEIs at different states of charge. (a) XRD of DEE SEIs collected\nafter 30 and 100 cycles, at both charged and discharged states. (b) XRD of F5DEE SEIs collected after 30 and 100 cycles, at both charged\nand discharged states. Sulfur XAS of (c) DEE and (d) F5DEE SEIs collected after 30 cycles at both charged and discharged states. Sulfur\nXAS spectra of related sulfur standard materials are also displayed (RSO2F: 4-nitrobenzenesulfonyl fluoride; RNSO2R: methanesulfonamide;\nRSNR: N-(tert-butyl)-S-phenylthiohydroxylamine)."
+  },
+  {
+    "id": 46,
+    "page": 4,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 47,
+    "page": 4,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 48,
+    "page": 4,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3749"
+  },
+  {
+    "id": 49,
+    "page": 5,
+    "bbox": [
+      51.47710037231445,
+      385.4389953613281,
+      291.4661560058594,
+      485.9599914550781
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "SEI\u0001stronger during charge and weaker during discharge\u0001\npersists even after extended cycles, suggesting the reversible\nnature of this behavior. This reversible behavior is further\ncorroborated by PDF results (Figure S11c,d), which show that\nthe peak at approximately 2.4 Å, associated with FSI-derived\nspecies, is more pronounced in the charged-state SEI.\nAdditionally, the difference in the abundance of FSI-derived\nspecies between the charged and discharged SEI is evident in\nthe zoomed-in comparison of LiF peaks (Figure 2b, inset)."
+  },
+  {
+    "id": 50,
+    "page": 5,
+    "bbox": [
+      51.47711944580078,
+      487.0710144042969,
+      291.4831237792969,
+      620.5479125976562
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "Quantifying thickness changes for SEI is complex due to its\nsubstantial thickness, which is usually tens of micrometers and\nbeyond the probing depth of most surface-sensitive techniques\nlike XAS or XPS. To estimate the percentage change in SEI\nmass during cycling, we collected and weighed SEI samples at\nboth charged and discharged states. The measured SEI masses\nwere approximately 3.2 mg for charged and 2.3 mg for\ndischarged. Based on the electrochemical capacity, we\nestimated the plated lithium to be around 0.82 mg in the\ncharged-state sample. Subtracting this from the mass differ-\nence, the net SEI mass change was determined to be 0.08 mg,\ncorresponding to a ∼3.4% decrease."
+  },
+  {
+    "id": 51,
+    "page": 5,
+    "bbox": [
+      51.477176666259766,
+      621.658935546875,
+      291.4742126464844,
+      755.19189453125
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "Sulfur fluorescence XAS provides more evidence on the\nbreathing behavior (Figure 2c,d). In fluorescence mode, the\nedge jump directly correlates with the concentration of sulfur-\ncontaining species. A comparison of sulfur XAS spectra from\ncharged and discharged F5DEE SEIs (Figures 2d and S12)\nreveals higher peak intensities at the charged state, indicating\nan increased abundance of sulfur species following lithiation.\nThis increase aligns with the XRD and PDF results, which also\nshow more FSI-derived amorphous inorganics at the charged\nstate. A similar trend in the S/C ratio is confirmed by the\nenergy dispersive X-ray spectroscopy (EDS) measurements\n(Table S2)."
+  },
+  {
+    "id": 52,
+    "page": 5,
+    "bbox": [
+      315.4371032714844,
+      386.1589660644531,
+      555.4779663085938,
+      676.73095703125
+    ],
+    "size": 9.734747303159613,
+    "font": "ArnoPro-Regular",
+    "text": "Beyond concentration, the chemical nature of sulfur within\nthe SEI changes between charged and discharged states. To\nanalyze these changes in detail, we compared the XAS spectra\nof SEI with sulfur standards with different sulfur environments.\nFor F5DEE-based SEIs harvested at the charged state after 30\ncycles (Figure 2d), pronounced features at 2481.6 and 2479.8\neV were observed, which can be assigned to SO2F and N−SOx\nmoieties, respectively, originating from N−S and S−F bond\ncleavage during LiFSI reduction. Additional peaks at 2472 and\n2477.7 eV correspond to Li2Sx and oxidized sulfur (SOx)\nowing to further S\u0002O bond cleavage. Their accumulation at\nthe charged state is consistent with the highly reducing\nenvironment of lithium plating and is in line with prior XPS\nstudies of LiFSI-derived interphases.30,37 Upon discharge, the\noverall sulfur signal decreases, indicating that some sulfur-\ncontaining inorganics dissolve into the electrolyte. The less\nabundant Li2Sx and SOx peaks disappear first, leaving a phase\ndominated by SO2F and N−SOx. The same trend persists after\n100 cycles (Figure S12): discharge again lowers all sulfur\nsignals, while a residual fraction of Li2Sx and SOx remains,\nplausibly because their solubility decreases with extended\ncycling. Based on the XAS results, the decomposition pathway\nof LiFSI as well as the solubility of sulfur species can be\nrevealed (Figure S13), which agrees well with the previous\ntheoretical calculation results as well as the previous\npublications.22,25"
+  },
+  {
+    "id": 53,
+    "page": 5,
+    "bbox": [
+      315.44000244140625,
+      677.843994140625,
+      555.4760131835938,
+      755.1944580078125
+    ],
+    "size": 9.829305180187884,
+    "font": "ArnoPro-Regular",
+    "text": "For comparison, sulfur XAS measurements were also\nperformed on SEIs formed in DEE-based electrolytes (Figure\n2c). Although FSI decomposition and reduction are confirmed\nby the presence of sulfur species (SO2F, N-SOx, SOx, RSNR),\nthe overall sulfur concentration in DEE SEIs is significantly\nlower than that in F5DEE SEIs as the fluorescence intensity of\nthe former is only 1/40 of the latter (Figure 1b). Unlike the"
+  },
+  {
+    "id": 54,
+    "page": 5,
+    "bbox": [
+      51.47706604003906,
+      335.3030090332031,
+      555.4609375,
+      374.2928161621094
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Smbd",
+    "text": "Figure 3. Dynamic behavior of CEI for F5DEE electrolyte. (a) Oxygen XAS of DEE and F5DEE CEIs at TEY mode. (b) TEM images of\ncycled NMC811 cathode after 100 cycles in F5DEE electrolyte. (c) Sulfur XAS results of DEE and F5DEE CEIs at PFY mode. (d) Carbon\nXPS results of F5DEE CEIs at both charged and discharged states. (e) Fluorine XAS of F5DEE CEIs at both charged and discharged at PFY\nmode."
+  },
+  {
+    "id": 55,
+    "page": 5,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 56,
+    "page": 5,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 57,
+    "page": 5,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3750"
+  },
+  {
+    "id": 58,
+    "page": 6,
+    "bbox": [
+      51.477081298828125,
+      60.175018310546875,
+      291.4710998535156,
+      168.5339813232422
+    ],
+    "size": 10.43859649122807,
+    "font": "ArnoPro-Regular",
+    "text": "F5DEE system, no significant changes in sulfur peak intensities\nor ratios were observed between the charged and discharged\nstates in DEE-based SEIs, indicating minimal sulfur species\nevolution during cycling. Instead, compositional changes were\ndetected in carbon and oxygen species on the anode surface\n(Figure S14), reflecting the preferred involvement and\ndecomposition of the solvent throughout cycling.\n■FSI-DERIVED CEI AT DIFFERENT STATES OF"
+  },
+  {
+    "id": 59,
+    "page": 6,
+    "bbox": [
+      51.47702407836914,
+      157.8380126953125,
+      291.4710998535156,
+      271.1500244140625
+    ],
+    "size": 10.007246376811594,
+    "font": "MyriadPro-Semibold",
+    "text": "CHARGE\nSolvent fluorination also alters the interphase chemistry on the\ncathode side. According to XPS results (Figure S15), the CEI\nformed in the F5DEE electrolyte is primarily composed of\ndecomposition products from the FSI anion. This finding\naligns with the oxygen and fluorine fluorescence XAS data\nshown in Figure S16. Together, these results indicate that the\nF5DEE CEI is predominantly driven by anion decomposition,\nwhereas the DEE CEI is primarily influenced by solvent\ndecomposition."
+  },
+  {
+    "id": 60,
+    "page": 6,
+    "bbox": [
+      51.47704315185547,
+      272.1490173339844,
+      291.4839782714844,
+      656.1499633789062
+    ],
+    "size": 9.949229233081525,
+    "font": "ArnoPro-Regular",
+    "text": "To investigate the dynamic behavior of FSI-derived CEIs, we\nanalyzed interphases formed at both charged and discharged\nstates in DEE and F5DEE electrolytes. Oxygen K-edge XAS in\ntotal electron yield (TEY) mode is used to characterize CEI, as\nits probing depth (several nanometers) is comparable to the\ntypical thickness of CEI. Figure 3a presents the results for\nF5DEE CEIs after 30 and 100 cycles. The low-energy peak\naround 529 eV originates from the transition metal−oxygen\n(TM-O) bond (Figure S17). Its presence in the XAS data\nindicates that the probed depth extends beyond the CEI and\nreaches the underlying LiNi0.8Mn0.1Co0.1O2 (NMC811)\ncathode. The intensity of this TM-O peak serves as a proxy\nfor CEI thickness: a thicker CEI results in a weaker TM-O\nsignal. Its presence in the charged state and absence in the\ndischarged state suggest changes in interphase thickness\u0001\nspecifically, a thinner CEI following charging (delithiation) and\na thicker CEI after discharging (lithiation). Similar to the\nbehavior observed in the SEI, this breathing phenomenon\npersists through extended cycles, indicating that it is a\nreversible process. To corroborate these findings, synchrotron\nXPS measurements with tunable penetration depth were\nperformed to depth-profile the CEI. Analysis of the oxygen\n1s spectra is shown Figure S18. As the incident X-ray energy\nincreases from 2000 to 5000 eV, the TM-O peak intensity\nincreases due to deeper probing depths. Notably, the relative\nTM-O peak intensities differ between charged and discharged\nstates: the higher TM-O peak in the charged state CEI\nconfirms a thinner interphase on the charged NMC811\nsurface. Transmission electron microscopy (TEM) imaging\nprovided further validation of the interphase thickness changes.\nAs shown in Figure 3b, both charged and discharged NMC811\nsurfaces exhibit uniform, smooth CEIs. However, the CEI\nformed at the discharged state (5−6 nm) is visibly thicker than\nthe one at the charged state (1−1.5 nm), aligning with the XAS\nand XPS results."
+  },
+  {
+    "id": 61,
+    "page": 6,
+    "bbox": [
+      51.47892761230469,
+      657.14794921875,
+      291.4719543457031,
+      755.1919555664062
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "After confirming the changes in CEI thickness, sulfur XAS\nmeasurements were performed to evaluate compositional\nvariations. As shown in Figures 3c and S19, higher sulfur\npeaks at the discharged state indicate an increased concen-\ntration of sulfur species in the CEI on the discharged NMC811\nsurface. After 100 cycles, when comparing the sulfur XAS\nspectra of discharged and charged NMC811 surfaces, the\nslightly higher 2479.9 eV peak and the appearance of a 2472.7\neV peak in the discharged NMC spectrum suggest the"
+  },
+  {
+    "id": 62,
+    "page": 6,
+    "bbox": [
+      315.4379577636719,
+      60.175018310546875,
+      555.4808959960938,
+      346.3809509277344
+    ],
+    "size": 9.951230051482252,
+    "font": "ArnoPro-Regular",
+    "text": "formation of anion decomposition products (SO2F, N-SOx,\nLi2S) following lithiation. This observation is further supported\nby sulfur 2p XPS results in Figure S20, which show fewer high\noxidation state sulfur species after discharging due to anion\nreduction. Along with sulfur species, LiF generation due to\nLiFSI decomposition is also more pronounced after discharg-\ning, as confirmed by fluorine XAS (Figures 3e and S21) and\nfluorine 1s XPS results (Figure S22). Oxygen and nitrogen\nspecies were examined as well. Because of the relatively large\npenetration depth of partial fluorescence yield (PFY) mode\n(hundreds of nm) and the thinness of the CEI, the oxygen PFY\nspectrum (Figure S23) primarily reflects bulk NMC811\nsignals, with minor contributions from FSI decomposition\nproducts between 535 and 540 eV. The higher intensity of\nthese peaks at the discharged state indicates the accumulation\nof FSI-derived species. Similarly, nitrogen K-edge XAS (Figure\nS24) shows an increase in nitrogen-containing species after\ndischarging. In contrast, carbon species are exclusively derived\nfrom solvent decomposition. As shown in Figures 3d and S25,\nno substantial changes are observed at different probing\ndepths, suggesting that the CEI thickness and compositional\nchanges are not influenced by solvent-derived carbon species.\nIn summary, the formation of a thicker CEI in the discharged\nstate can be attributed to the accumulation of FSI\ndecomposition products, including various reduced sulfur\nand lithium fluoride species, within the interphase."
+  },
+  {
+    "id": 63,
+    "page": 6,
+    "bbox": [
+      315.43994140625,
+      347.4359436035156,
+      555.47705078125,
+      478.9870300292969
+    ],
+    "size": 9.959754879881697,
+    "font": "ArnoPro-Regular",
+    "text": "Theoretically, CEI is expected to thicken during charging\ndue to the highly oxidizing conditions at the cathode.\nHowever, a thinner CEI is observed during charge and a\nthicker one during discharge. This difference likely arises from\nanode to cathode crosstalk. During discharge, sulfur species,\nwhich originate from the anode side and are partially dissolved\nin the electrolyte, migrate toward the cathode. Upon reaching\nthe cathode, these species can participate in reactions that\ncontribute to the further thickening of the CEI. This also\nexplains why CEI contains reduced sulfur species (Li2S), which\nare unlikely to form in situ considering the highly oxidative\nnature of NMC811 cathode."
+  },
+  {
+    "id": 64,
+    "page": 6,
+    "bbox": [
+      315.44097900390625,
+      479.9850158691406,
+      555.4829711914062,
+      755.1939697265625
+    ],
+    "size": 9.985425939607383,
+    "font": "ArnoPro-Regular",
+    "text": "For the CEI formed in the DEE electrolyte, as illustrated in\nFigure 3a, the TM-O peak is absent in the oxygen XAS TEY\nresults. This absence indicates a consistently thick interphase\nthat fully covers the bulk cathode signals. Moreover, no clear\ndifferences are observed at the charged and discharged states.\nAlthough the highly oxidative environment during charging\nleads to increased solvent decomposition (resulting in O−C\u0002\nO and C−O species) on the cathode surface, as confirmed by\noxygen and carbon XPS (Figures S26 and S27), these changes\ndo not alter the bulk interphase composition. Due to the high\nsolubility of the solvent decomposition products, the oxygen\nXAS signals in PFY mode (Figure S28) remain essentially\nunchanged at both charge and discharge states. Although\nsolvents preferentially decompose on the cathode surface due\nto DEE’s low oxidation stability, anion-derived species are also\ndetected in the CEI owing to the adsorption of anion on the\npositively charged cathode surface.38 As shown in Figure 3c,\nthe sulfur species in the DEE CEI possess high oxidation states\nsimilar to those of the pristine salt. However, no significant\nchanges in concentration or composition occur during\ncharging or discharging. Likewise, fluorine and nitrogen XAS\nmeasurements in PFY mode (Figure S29) reveal nearly\nidentical spectra and intensities at charged and discharged\nstates, confirming negligible anion species evolution in the\nDEE-based CEI."
+  },
+  {
+    "id": 65,
+    "page": 6,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 66,
+    "page": 6,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 67,
+    "page": 6,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3751"
+  },
+  {
+    "id": 68,
+    "page": 7,
+    "bbox": [
+      51.47710037231445,
+      292.44000244140625,
+      246.2563934326172,
+      324.4399719238281
+    ],
+    "size": 14.8,
+    "font": "ArnoPro-Regular",
+    "text": "■DYNAMIC BREATHING OF FSI-FORMED"
+  },
+  {
+    "id": 69,
+    "page": 7,
+    "bbox": [
+      67.97480010986328,
+      313.7430114746094,
+      130.6492919921875,
+      324.2430114746094
+    ],
+    "size": 10.5,
+    "font": "MyriadPro-Semibold",
+    "text": "INTERPHASES"
+  },
+  {
+    "id": 70,
+    "page": 7,
+    "bbox": [
+      51.477081298828125,
+      330.4859924316406,
+      291.48309326171875,
+      508.6369934082031
+    ],
+    "size": 9.89302426312877,
+    "font": "ArnoPro-Regular",
+    "text": "Interphase breathing behavior has been previously observed in\ncarbonate-based electrolytes, where the dissolution or\nreoxidation of organic interphase components, such as lithium\nalkyl carbonate, results in changes to SEI thickness and\ncomposition.17,18 Traditionally, FSI-derived interphases were\nbelieved to be inorganic-rich and relatively rigid. However, a\ncombination of WAXS, PDF, and XAS results reveals that the\nFSI-derived interphase is a hybrid layer\u0001comprising LiF/\nLi2O-rich crystalline frameworks intertwined with S/O-rich\namorphous inorganic species. This hybrid interphase under-\ngoes reversible, dynamic ″breathing″ throughout electro-\nchemical cycling, a phenomenon observed in both the SEI\nand CEI of FSI-based systems, exhibiting notable similarities\nand differences. Since solvent decomposition products are\nnegligible, the observed interphase breathing is primarily\ndriven by anion-derived species."
+  },
+  {
+    "id": 71,
+    "page": 7,
+    "bbox": [
+      51.47709274291992,
+      509.7489929199219,
+      291.4822082519531,
+      755.19287109375
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "This “breathing” originates from a continuous competition\nbetween the deposition and dissolution of FSI-derived\namorphous species, as illustrated in Figure 4. Despite their\nlower solubility compared to solvent-derived counterparts,\nthese amorphous inorganics still undergo dissolution. The\nintensity of amorphous peaks in WAXS results reflects this\ndynamic balance. As cycling progresses, solubility decreases,\ndeposition begins to dominate, and the amorphous peak\nprogressively strengthens with the increasing of cycle number.\nSuperimposed on this long-term trend is a charge-state\ndependence: during charging, the highly reducing lithium\nanode accelerates LiFSI decomposition, favoring deposition\nand boosting peak intensity. Conversely, during discharge, the\nanode becomes less reducing, and dissolution predominates,\nweakening the peak. Concurrently, on the cathode side,\ndissolved amorphous species migrate through the electrolyte\nduring discharge, reaching the cathode where they react further\nand thicken the CEI layers. Consequently, the SEI thickens\nduring charge while the CEI thins; during discharge, the SEI\nthins and the CEI thickens. This interplay between deposition,\ndissolution, and anode-to-cathode crosstalk produces the\ncharacteristic breathing of both interphases."
+  },
+  {
+    "id": 72,
+    "page": 7,
+    "bbox": [
+      315.4371643066406,
+      302.8789367675781,
+      555.46923828125,
+      368.1539306640625
+    ],
+    "size": 9.913841584149528,
+    "font": "ArnoPro-Regular",
+    "text": "Given the widespread use of LiFSI salt in LMBs,\nunderstanding the role of FSI-derived interphases is critical\nfor further improving battery performance. Generally, the\ncrystalline inorganic interphase species are believed to enhance\nmechanical strength and inhibit dendrite formation, whereas\namorphous species offer greater flexibility and better kinetics.39"
+  },
+  {
+    "id": 73,
+    "page": 7,
+    "bbox": [
+      315.4389953613281,
+      369.2080078125,
+      555.4820556640625,
+      467.7049865722656
+    ],
+    "size": 9.95146911985734,
+    "font": "ArnoPro-Regular",
+    "text": "In DEE-based systems, the high solubility of solvent\ndecomposition products leaves only a small fraction of\namorphous species in the interphase and no breathing behavior\nwas observed (Figure S30). By contrast, the lower solubility\nand relative stability of amorphous anion decomposition\nproducts allow them to remain the dominant phase even\nafter long-term cycling. Together with the FSI-derived\ncrystalline phases (e.g., LiF, Li2O), anion-derived interphases\nhelp minimize side reactions and protect both electrodes."
+  },
+  {
+    "id": 74,
+    "page": 7,
+    "bbox": [
+      315.44097900390625,
+      468.7030029296875,
+      555.4760131835938,
+      688.8619384765625
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "The full implication of such synchronized interphase\nbehavior requires further investigation. Here we discuss several\npossible outcomes. One potential benefit is that the breathing\nbehavior can slow down continued salt decomposition, thereby\ncontributing to electrolyte stabilization. This effect matters\nbecause earlier work showed that once FSI anions fall below a\ncritical concentration, solvent decomposition accelerates,\nsharply degrading ion transport and raising cell impedance\n(Figure S31). However, this dynamic process may also come\nwith trade-offs. Dissolved species can increase the viscosity of\nthe electrolyte, and repeated redeposition may consume\nelectrons, reducing Coulombic efficiency. Additionally, the\ndissolution of amorphous species might damage the structural\nintegrity of the original interphases. The next generation of\nelectrolytes should therefore preserve the advantages of\namorphous interphase components while curbing their\nliabilities. The ideal formulation would promote in situ\nformation of stable amorphous inorganic compounds that are\nonly sparingly soluble and provide robust passivation against\nfurther electrochemical reactions and salt decomposition."
+  },
+  {
+    "id": 75,
+    "page": 7,
+    "bbox": [
+      315.44097900390625,
+      689.8609619140625,
+      555.4599609375,
+      755.19287109375
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "In summary, based on synchrotron X-ray scattering and\nspectroscopy techniques, we investigated FSI-derived inter-\nphases in fluorinated electrolytes. Contrary to conventional\nbelief, the FSI-derived interphase is dominant with oxygen,\nsulfur, nitrogen and fluorine-containing amorphous inorganic\nspecies. Owing to their partial solubility in electrolyte and the"
+  },
+  {
+    "id": 76,
+    "page": 7,
+    "bbox": [
+      51.47710037231445,
+      282.01202392578125,
+      511.23040771484375,
+      291.01202392578125
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Smbd",
+    "text": "Figure 4. Schematic illustration of interphase breathing at anode and cathode surface, and its possible formation mechanism."
+  },
+  {
+    "id": 77,
+    "page": 7,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 78,
+    "page": 7,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 79,
+    "page": 7,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3752"
+  },
+  {
+    "id": 80,
+    "page": 8,
+    "bbox": [
+      51.477081298828125,
+      60.175018310546875,
+      291.482177734375,
+      338.10498046875
+    ],
+    "size": 10.133371240952435,
+    "font": "ArnoPro-Regular",
+    "text": "crosstalk, these amorphous species lead to interphase breathing\nduring battery cycling. That is, the thickness and composition\nof the interphases go through reversible changes at charged\nand discharged states. Particularly, these amorphous species is\naccumulated during lithiation, resulting in thicker and more\nreduced interphases formation on the anode or cathode after\nlithiation. During the subsequent delithiation, part of the\ninterphases can be dissolved back to the electrolyte, thinning\ninterphases afterward. This behavior was observed in both the\nSEI and CEI. On one hand, changes in interphase\ncompositions consume electrons, reducing Coulombic effi-\nciency. On the other hand, the reversible and dynamic\nevolution of the interphases helps suppress continuous\nthickening and slow down the consumption of salt anions.\nOur study highlights the underexplored yet critical role of\namorphous inorganic species in anion-derived interphases. The\ndistinctive synchronization of SEI and CEI behaviors and their\nimpact on battery performance provide valuable insights for\ndesigning next-generation electrolytes and enhancing battery\ndurability.\n■ASSOCIATED CONTENT\n*\nsı Supporting Information\nThe Supporting Information is available free of charge at\nhttps://pubs.acs.org/doi/10.1021/acsenergylett.5c01756."
+  },
+  {
+    "id": 81,
+    "page": 8,
+    "bbox": [
+      51.47710037231445,
+      343.5249938964844,
+      291.4681091308594,
+      415.49700927734375
+    ],
+    "size": 11.222222222222221,
+    "font": "ArnoPro-Regular",
+    "text": "Experimental section; Electrochemical cycling data;\nXRD of SEI samples; XAS of cycled anode and cathode;\nEIS data; Electrolyte information (PDF)\n■AUTHOR INFORMATION\nCorresponding Authors"
+  },
+  {
+    "id": 82,
+    "page": 8,
+    "bbox": [
+      61.455101013183594,
+      417.18701171875,
+      261.3781433105469,
+      427.9070129394531
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-SmbdSubhead",
+    "text": "Sha Tan −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 83,
+    "page": 8,
+    "bbox": [
+      69.44811248779297,
+      428.9049987792969,
+      265.0831298828125,
+      438.9049987792969
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States;"
+  },
+  {
+    "id": 84,
+    "page": 8,
+    "bbox": [
+      61.45549774169922,
+      439.90399169921875,
+      273.28350830078125,
+      471.8999938964844
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0001-8277-893X; Email: shatan@\nbnl.gov\nEnyuan Hu −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 85,
+    "page": 8,
+    "bbox": [
+      69.4494857788086,
+      472.89898681640625,
+      265.0835266113281,
+      482.89898681640625
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States;"
+  },
+  {
+    "id": 86,
+    "page": 8,
+    "bbox": [
+      77.44249725341797,
+      483.8970031738281,
+      289.9335021972656,
+      493.8970031738281
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0002-1881-4534; Email: enhu@bnl.gov"
+  },
+  {
+    "id": 87,
+    "page": 8,
+    "bbox": [
+      51.47710037231445,
+      502.3179931640625,
+      84.39459991455078,
+      511.8179931640625
+    ],
+    "size": 9.5,
+    "font": "MyriadPro-Semibold",
+    "text": "Authors"
+  },
+  {
+    "id": 88,
+    "page": 8,
+    "bbox": [
+      61.455101013183594,
+      513.4509887695312,
+      282.9781188964844,
+      524.1709594726562
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-SmbdSubhead",
+    "text": "Kangxuan Xia −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 89,
+    "page": 8,
+    "bbox": [
+      61.45512008666992,
+      525.1689453125,
+      270.44915771484375,
+      546.1669311523438
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States\nNan Wang −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 90,
+    "page": 8,
+    "bbox": [
+      69.44813537597656,
+      547.1659545898438,
+      265.0831604003906,
+      557.1659545898438
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States;"
+  },
+  {
+    "id": 91,
+    "page": 8,
+    "bbox": [
+      61.45549774169922,
+      558.1649780273438,
+      267.3305358886719,
+      579.1629638671875
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0002-2450-0689\nDean Yen −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 92,
+    "page": 8,
+    "bbox": [
+      61.45552062988281,
+      580.1609497070312,
+      283.64556884765625,
+      601.1599731445312
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States\nZhiao Yu −Department of Chemical Engineering, Stanford"
+  },
+  {
+    "id": 93,
+    "page": 8,
+    "bbox": [
+      69.44952392578125,
+      602.157958984375,
+      268.88153076171875,
+      612.157958984375
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "University, Stanford, California 94305, United States;"
+  },
+  {
+    "id": 94,
+    "page": 8,
+    "bbox": [
+      61.45549774169922,
+      613.156982421875,
+      268.86553955078125,
+      634.1549682617188
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0001-8746-1640\nMuhammad Mominur Rahman −Chemistry Division,"
+  },
+  {
+    "id": 95,
+    "page": 8,
+    "bbox": [
+      61.45550537109375,
+      635.1529541015625,
+      291.4344787597656,
+      667.1499633789062
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Brookhaven National Laboratory, Upton, New York 11973,\nUnited States\nXiaobo Chen −Department of Chemical and Petroleum"
+  },
+  {
+    "id": 96,
+    "page": 8,
+    "bbox": [
+      61.45551300048828,
+      668.1480102539062,
+      267.9385070800781,
+      700.2019653320312
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Engineering, University of Pittsburgh, Pittsburgh,\nPennsylvania 15261, United States\nYuelang Chen −Department of Chemical Engineering,"
+  },
+  {
+    "id": 97,
+    "page": 8,
+    "bbox": [
+      61.455997467041016,
+      701.199951171875,
+      291.08502197265625,
+      733.19775390625
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Stanford University, Stanford, California 94305, United\nStates;\norcid.org/0000-0002-5249-0596\nXiao-Qing Yang −Chemistry Division, Brookhaven National"
+  },
+  {
+    "id": 98,
+    "page": 8,
+    "bbox": [
+      69.44900512695312,
+      734.1957397460938,
+      265.0840148925781,
+      744.1957397460938
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Laboratory, Upton, New York 11973, United States;"
+  },
+  {
+    "id": 99,
+    "page": 8,
+    "bbox": [
+      77.44249725341797,
+      745.195068359375,
+      200.8724822998047,
+      755.195068359375
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0002-3625-3478"
+  },
+  {
+    "id": 100,
+    "page": 8,
+    "bbox": [
+      325.47149658203125,
+      59.4591064453125,
+      533.7865600585938,
+      70.17910766601562
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-SmbdSubhead",
+    "text": "Jie Xiao −Energy and Environment Directorate, Pacific"
+  },
+  {
+    "id": 101,
+    "page": 8,
+    "bbox": [
+      325.4749755859375,
+      71.17807006835938,
+      552.7655029296875,
+      125.16600036621094
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Northwest National Laboratory, Richland, Washington\n99352, United States; Materials Science and Engineering\nDepartment, University of Washington, Seattle, Washington\n98195, United States;\norcid.org/0000-0002-5520-5439\nJun Liu −Energy and Environment Directorate, Pacific"
+  },
+  {
+    "id": 102,
+    "page": 8,
+    "bbox": [
+      325.4749755859375,
+      126.16400146484375,
+      552.7680053710938,
+      180.1580047607422
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Northwest National Laboratory, Richland, Washington\n99352, United States; Materials Science and Engineering\nDepartment, University of Washington, Seattle, Washington\n98195, United States;\norcid.org/0000-0001-8663-7771\nYi Cui −Department of Materials Science and Engineering,"
+  },
+  {
+    "id": 103,
+    "page": 8,
+    "bbox": [
+      325.4749755859375,
+      181.156005859375,
+      555.4319458007812,
+      246.2059783935547
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "Stanford University, Stanford, California 94305, United\nStates; Stanford Institute for Materials and Energy Sciences,\nSLAC National Accelerator Laboratory, Menlo Park,\nCalifornia 94025, United States;\norcid.org/0000-0002-\n6103-6352\nZhenan Bao −Department of Chemical Engineering, Stanford"
+  },
+  {
+    "id": 104,
+    "page": 8,
+    "bbox": [
+      333.468994140625,
+      247.2039794921875,
+      532.9010009765625,
+      257.2039794921875
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Italic",
+    "text": "University, Stanford, California 94305, United States;"
+  },
+  {
+    "id": 105,
+    "page": 8,
+    "bbox": [
+      315.44000244140625,
+      258.2029724121094,
+      516.3299560546875,
+      294.16796875
+    ],
+    "size": 10.0,
+    "font": "ArnoPro-Regular",
+    "text": "orcid.org/0000-0002-0972-1715\nComplete contact information is available at:\nhttps://pubs.acs.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 106,
+    "page": 8,
+    "bbox": [
+      315.4389953613281,
+      306.5570068359375,
+      518.7969360351562,
+      365.5989990234375
+    ],
+    "size": 12.2,
+    "font": "MyriadPro-Semibold",
+    "text": "Notes\nThe authors declare no competing financial interest.\n■ACKNOWLEDGMENTS"
+  },
+  {
+    "id": 107,
+    "page": 8,
+    "bbox": [
+      315.43896484375,
+      360.1929931640625,
+      555.4749755859375,
+      598.43701171875
+    ],
+    "size": 10.222772277227723,
+    "font": "ArnoPro-Regular",
+    "text": "The work done at Brookhaven National Laboratory was\nsupported by the Assistant Secretary for Energy Efficiency and\nRenewable Energy, Vehicle Technology Office of the US\nDepartment of Energy (DOE) through the Advanced Battery\nMaterials Research (BMR) Program, including Battery500\nConsortium under contract no. DE-SC0012704. This research\nused beamlines 28-ID-2, 23-ID-2, 8-BM and 7-ID-2 (managed\nby the National Institute of Standards and Technology) of the\nNational Synchrotron Light Source II, a US DOE Office of\nScience user facility operated for the DOE Office of Science by\nBrookhaven National Laboratory under contract no. DE-\nSC0012704. TEM and EDS measurements used the resources\nof the Center for Functional Nanomaterials, a US DOE Office\nof Science User Facility at BNL, under contract no. DE-\nSC0012704. The cathode electrodes were provided by Cell\nAnalysis, Modeling, and Prototyping (CAMP) Facility at\nArgonne National Laboratory. The CAMP Facility is fully\nsupported by the DOE Vehicle Technologies Office.\n■REFERENCES"
+  },
+  {
+    "id": 108,
+    "page": 8,
+    "bbox": [
+      315.4391784667969,
+      592.5189819335938,
+      555.4791259765625,
+      632.4159545898438
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(1) Liu, J.; Bao, Z.; Cui, Y.; Dufek, E. J.; Goodenough, J. B.;\nKhalifah, P.; Li, Q.; Liaw, B. Y.; Liu, P.; Manthiram, A.; et al.\nPathways for practical high-energy long-cycling lithium metal\nbatteries. Nature Energy 2019, 4 (3), 180−186."
+  },
+  {
+    "id": 109,
+    "page": 8,
+    "bbox": [
+      315.439208984375,
+      633.4509887695312,
+      555.4764404296875,
+      663.0303955078125
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(2) Xu, W.; Wang, J.; Ding, F.; Chen, X.; Nasybulin, E.; Zhang, Y.;\nZhang, J.-G. Lithium metal anodes for rechargeable batteries. Energy\nEnviron. Sci. 2014, 7 (2), 513−537."
+  },
+  {
+    "id": 110,
+    "page": 8,
+    "bbox": [
+      315.439208984375,
+      664.0086669921875,
+      555.4764404296875,
+      724.2582397460938
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(3) Cheng, X.-B.; Zhang, R.; Zhao, C.-Z.; Zhang, Q. Toward Safe\nLithium Metal Anode in Rechargeable Batteries: A Review. Chem. Rev.\n2017, 117 (15), 10403−10473.\n(4) Shadike, Z.; Tan, S.; Lin, R.; Cao, X.; Hu, E.; Yang, X.-Q.\nEngineering and characterization of interphases for lithium metal\nanodes. Chemical Science 2022, 13 (6), 1547−1568."
+  },
+  {
+    "id": 111,
+    "page": 8,
+    "bbox": [
+      315.4392395019531,
+      725.236572265625,
+      555.48095703125,
+      754.8726806640625
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(5) Xu, J. Critical Review on cathode-electrolyte Interphase Toward\nHigh-Voltage Cathodes for Li-Ion Batteries. Nano-Micro Letters 2022,\n14 (1), 166."
+  },
+  {
+    "id": 112,
+    "page": 8,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 113,
+    "page": 8,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 114,
+    "page": 8,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3753"
+  },
+  {
+    "id": 115,
+    "page": 9,
+    "bbox": [
+      51.47749328613281,
+      59.8320198059082,
+      291.4822998046875,
+      89.52482604980469
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(6) Cheng, X.-B.; Zhang, R.; Zhao, C.-Z.; Wei, F.; Zhang, J.-G.;\nZhang, Q. A Review of Solid Electrolyte Interphases on Lithium\nMetal Anode. Advanced Science 2016, 3 (3), 1500213."
+  },
+  {
+    "id": 116,
+    "page": 9,
+    "bbox": [
+      51.477455139160156,
+      90.50222778320312,
+      291.4768981933594,
+      150.80941772460938
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(7) Zhang, J.-G.; Xu, W.; Xiao, J.; Cao, X.; Liu, J. Lithium Metal\nAnodes with Nonaqueous Electrolytes. Chem. Rev. 2020, 120 (24),\n13312−13348.\n(8) Wang, H.; Yu, Z.; Kong, X.; Kim, S. C.; Boyle, D. T.; Qin, J.;\nBao, Z.; Cui, Y. Liquid electrolyte: The nexus of practical lithium\nmetal batteries. Joule 2022, 6 (3), 588−616."
+  },
+  {
+    "id": 117,
+    "page": 9,
+    "bbox": [
+      51.47742462158203,
+      151.1397247314453,
+      291.48406982421875,
+      212.09490966796875
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(9) Cao, X.; Jia, H.; Xu, W.; Zhang, J.-G. Review\u0001Localized High-\nConcentration Electrolytes for Lithium Batteries. J. Electrochem. Soc.\n2021, 168 (1), 010522.\n(10) Ilic, S.; Lavan, S. N.; Connell, J. G. Anion-derived contact ion\npairing as a unifying principle for electrolyte design. Chem. 2024, 10\n(10), 2987−3007."
+  },
+  {
+    "id": 118,
+    "page": 9,
+    "bbox": [
+      51.477439880371094,
+      212.48101806640625,
+      291.4552307128906,
+      232.447509765625
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(11) Yamada, Y.; Yamada, A. Review\u0001Superconcentrated Electro-\nlytes for Lithium Batteries. J. Electrochem. Soc. 2015, 162 (14), A2406."
+  },
+  {
+    "id": 119,
+    "page": 9,
+    "bbox": [
+      51.477439880371094,
+      233.42491149902344,
+      291.4786682128906,
+      263.1186218261719
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(12) Qian, J.; Henderson, W. A.; Xu, W.; Bhattacharya, P.;\nEngelhard, M.; Borodin, O.; Zhang, J.-G. High rate and stable cycling\nof lithium metal anode. Nat. Commun. 2015, 6 (1), 6362."
+  },
+  {
+    "id": 120,
+    "page": 9,
+    "bbox": [
+      51.477386474609375,
+      264.09600830078125,
+      291.4831237792969,
+      304.0506286621094
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(13) Yu, Z.; Wang, H.; Kong, X.; Huang, W.; Tsao, Y.; Mackanic, D.\nG.; Wang, K.; Wang, X.; Huang, W.; Choudhury, S.; et al. Molecular\ndesign for electrolyte solvents enabling energy-dense and long-cycling\nlithium metal batteries. Nature Energy 2020, 5 (7), 526−533."
+  },
+  {
+    "id": 121,
+    "page": 9,
+    "bbox": [
+      51.477386474609375,
+      305.084716796875,
+      291.48040771484375,
+      437.3352355957031
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(14) Ren, X.; Zou, L.; Cao, X.; Engelhard, M. H.; Liu, W.; Burton, S.\nD.; Lee, H.; Niu, C.; Matthews, B. E.; Zhu, Z.; et al. Enabling High-\nVoltage Lithium-Metal Batteries under Practical Conditions. Joule\n2019, 3 (7), 1662−1676.\n(15) Cao, X.; Ren, X.; Zou, L.; Engelhard, M. H.; Huang, W.; Wang,\nH.; Matthews, B. E.; Lee, H.; Niu, C.; Arey, B. W.; et al. Monolithic\nsolid-electrolyte interphases formed in fluorinated orthoformate-based\nelectrolytes minimize Li depletion and pulverization. Nature Energy\n2019, 4 (9), 796−805.\n(16) Zeng, H.; Yu, K.; Li, J.; Yuan, M.; Wang, J.; Wang, Q.; Lai, A.;\nJiang, Y.; Yan, X.; Zhang, G.; et al. Beyond LiF: Tailoring Li2O-\nDominated Solid Electrolyte Interphase for Stable Lithium Metal\nBatteries. ACS Nano 2024, 18 (3), 1969−1981."
+  },
+  {
+    "id": 122,
+    "page": 9,
+    "bbox": [
+      51.47742462158203,
+      438.31353759765625,
+      291.4759521484375,
+      478.3248291015625
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(17) Feng, G.; Jia, H.; Shi, Y.; Yang, X.; Liang, Y.; Engelhard, M. H.;\nZhang, Y.; Yang, C.; Xu, K.; Yao, Y.; et al. Imaging solid-electrolyte\ninterphase dynamics using operando reflection interference micros-\ncopy. Nat. Nanotechnol 2023, 18 (7), 780−789."
+  },
+  {
+    "id": 123,
+    "page": 9,
+    "bbox": [
+      51.477439880371094,
+      479.3022155761719,
+      291.4822692871094,
+      508.9949951171875
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(18) Liu, T.; Lin, L.; Bi, X.; Tian, L.; Yang, K.; Liu, J.; Li, M.; Chen,\nZ.; Lu, J.; Amine, K.; et al. In situ quantification of interphasial\nchemistry in Li-ion battery. Nat. Nanotechnol 2019, 14 (1), 50−56."
+  },
+  {
+    "id": 124,
+    "page": 9,
+    "bbox": [
+      51.477455139160156,
+      509.97332763671875,
+      291.4462585449219,
+      549.9279174804688
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(19) Hobold, G. M.; Wang, C.; Steinberg, K.; Li, Y.; Gallant, B. M.\nHigh lithium oxide prevalence in the lithium solid-electrolyte\ninterphase for high Coulombic efficiency. Nature Energy 2024, 9\n(5), 580−591."
+  },
+  {
+    "id": 125,
+    "page": 9,
+    "bbox": [
+      51.47749328613281,
+      550.9619750976562,
+      291.4742126464844,
+      672.8948974609375
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(20) Song, Y.; Wang, L.; Sheng, L.; Ren, D.; Liang, H.; Li, Y.; Wang,\nA.; Zhang, H.; Xu, H.; He, X. The significance of mitigating crosstalk\nin lithium-ion batteries: a review. Energy Environ. Sci. 2023, 16 (5),\n1943−1963.\n(21) Kim, M.; Yang, Z.; Trask, S. E.; Bloom, I. Understanding the\nEffect of Cathode Composition on the Interface and Crosstalk in\nNMC/Si Full Cells. ACS Appl. Mater. Interfaces 2022, 14 (13),\n15103−15111.\n(22) Yu, Z.; Rudnicki, P. E.; Zhang, Z.; Huang, Z.; Celik, H.;\nOyakhire, S. T.; Chen, Y.; Kong, X.; Kim, S. C.; Xiao, X.; et al.\nRational solvent molecule tuning for high-performance lithium metal\nbattery electrolytes. Nature Energy 2022, 7 (1), 94−106."
+  },
+  {
+    "id": 126,
+    "page": 9,
+    "bbox": [
+      51.477508544921875,
+      673.8722534179688,
+      291.4580383300781,
+      713.883544921875
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(23) Tan, S.; Kim, J.-M.; Corrao, A.; Ghose, S.; Zhong, H.; Rui, N.;\nWang, X.; Senanayake, S.; Polzin, B. J.; Khalifah, P.; et al. Unravelling\nthe convoluted and dynamic interphasial mechanisms on Li metal\nanodes. Nat. Nanotechnol. 2023, 18 (3), 243−249."
+  },
+  {
+    "id": 127,
+    "page": 9,
+    "bbox": [
+      51.477542877197266,
+      714.8619384765625,
+      291.45806884765625,
+      754.872314453125
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(24) Shadike, Z.; Lee, H.; Borodin, O.; Cao, X.; Fan, X.; Wang, X.;\nLin, R.; Bak, S.-M.; Ghose, S.; Xu, K.; et al. Identification of LiH and\nnanocrystalline LiF in the solid-electrolyte interphase of lithium metal\nanodes. Nat. Nanotechnol. 2021, 16 (5), 549−554."
+  },
+  {
+    "id": 128,
+    "page": 9,
+    "bbox": [
+      315.43853759765625,
+      59.8320198059082,
+      555.4793701171875,
+      108.85681915283203
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(25) Tan, S.; Kuai, D.; Yu, Z.; Perez-Beltran, S.; Rahman, M. M.;\nXia, K.; Wang, N.; Chen, Y.; Yang, X.-Q.; Xiao, J.; et al. Evolution and\nInterplay of Lithium Metal Interphase Components Revealed by\nExperimental and Theoretical Studies. J. Am. Chem. Soc. 2024, 146\n(17), 11711−11718."
+  },
+  {
+    "id": 129,
+    "page": 9,
+    "bbox": [
+      315.4384765625,
+      109.83512115478516,
+      555.4783325195312,
+      138.84751892089844
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(26) Terban, M. W.; Billinge, S. J. L. Structural Analysis of Molecular\nMaterials Using the Pair Distribution Function. Chem. Rev. 2022, 122\n(1), 1208−1272."
+  },
+  {
+    "id": 130,
+    "page": 9,
+    "bbox": [
+      315.43841552734375,
+      139.88160705566406,
+      555.467529296875,
+      168.8382110595703
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(27) Wang, X.; Tan, S.; Yang, X.-Q.; Hu, E. Pair distribution\nfunction analysis: Fundamentals and application to battery materials.\nChinese Physics B 2020, 29 (2), 028802."
+  },
+  {
+    "id": 131,
+    "page": 9,
+    "bbox": [
+      315.4382629394531,
+      169.87229919433594,
+      555.4835815429688,
+      268.84442138671875
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(28) Sayavong, P.; Zhang, W.; Oyakhire, S. T.; Boyle, D. T.; Chen,\nY.; Kim, S. C.; Vilá, R. A.; Holmes, S. E.; Kim, M. S.; Bent, S. F.; et al.\nDissolution of the Solid Electrolyte Interphase and Its Effects on\nLithium Metal Anode Cyclability. J. Am. Chem. Soc. 2023, 145 (22),\n12342−12350.\n(29) Xu, G.; Li, J.; Wang, C.; Du, X.; Lu, D.; Xie, B.; Wang, X.; Lu,\nC.; Liu, H.; Dong, S.; et al. The Formation/Decomposition\nEquilibrium of LiH and its Contribution on Anode Failure in\nPractical Lithium Metal Batteries. Angew. Chem., Int. Ed. 2021, 60\n(14), 7770−7776."
+  },
+  {
+    "id": 132,
+    "page": 9,
+    "bbox": [
+      315.4383544921875,
+      269.8785400390625,
+      555.4594116210938,
+      308.8692321777344
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(30) Yu, W.; Lin, K.-Y.; Boyle, D. T.; Tang, M. T.; Cui, Y.; Chen, Y.;\nYu, Z.; Xu, R.; Lin, Y.; Feng, G.; et al. Electrochemical formation of\nbis(fluorosulfonyl)imide-derived solid-electrolyte interphase at Li-\nmetal potential. Nat. Chem. 2025, 17 (2), 246−255."
+  },
+  {
+    "id": 133,
+    "page": 9,
+    "bbox": [
+      315.4385070800781,
+      309.8475341796875,
+      555.4856567382812,
+      358.872314453125
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(31) Cron, B. R.; Sheik, C. S.; Kafantaris, F.-C. A.; Druschel, G. K.;\nSeewald, J. S.; German, C. R.; Dick, G. J.; Breier, J. A., Jr.; Toner, B.\nM. Dynamic Biogeochemistry of the Particulate Sulfur Pool in a\nBuoyant Deep-Sea Hydrothermal Plume. ACS Earth and Space\nChemistry 2020, 4 (2), 168−182."
+  },
+  {
+    "id": 134,
+    "page": 9,
+    "bbox": [
+      315.43841552734375,
+      359.8506164550781,
+      555.4674682617188,
+      398.84130859375
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(32) Pickering, I. J.; Barney, M.; Cotelesage, J. J. H.; Vogt, L.;\nPushie, M. J.; Nissan, A.; Prince, R. C.; George, G. N. Chemical\nSensitivity of the Sulfur K-Edge X-ray Absorption Spectra of Organic\nDisulfides. J. Phys. Chem. A 2016, 120 (37), 7279−7286."
+  },
+  {
+    "id": 135,
+    "page": 9,
+    "bbox": [
+      315.4383544921875,
+      399.8753967285156,
+      555.4737548828125,
+      428.8320007324219
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(33) Bak, S.-M.; Shadike, Z.; Lin, R.; Yu, X.; Yang, X.-Q. In situ/\noperando synchrotron-based X-ray techniques for lithium-ion battery\nresearch. NPG Asia Materials 2018, 10 (7), 563−580."
+  },
+  {
+    "id": 136,
+    "page": 9,
+    "bbox": [
+      315.438232421875,
+      429.8660888671875,
+      555.4853515625,
+      518.8598022460938
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(34) Hasa, I.; Haregewoin, A. M.; Zhang, L.; Tsai, W. Y.; Guo, J.;\nVeith, G. M.; Ross, P. N.; Kostecki, R. Electrochemical Reactivity and\nPassivation of Silicon Thin-Film Electrodes in Organic Carbonate\nElectrolytes. ACS Appl. Mater. Interfaces 2020, 12 (36), 40879−\n40890.\n(35) Zhuo, Z.; Lu, P.; Delacourt, C.; Qiao, R.; Xu, K.; Pan, F.;\nHarris, S. J.; Yang, W. Breathing and oscillating growth of solid-\nelectrolyte-interphase upon electrochemical cycling. Chem. Commun.\n(Camb) 2018, 54 (7), 814−817."
+  },
+  {
+    "id": 137,
+    "page": 9,
+    "bbox": [
+      315.4381103515625,
+      519.838134765625,
+      555.4789428710938,
+      608.8319091796875
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(36) Guo, X.; Du, X.; Nicolosi, V.; Zhang, B.; Zhu, Y. Tailoring\nBreathing Behavior of Solid Electrolyte Interphases Unraveled by\nCryogenic Transmission Electron Microscopy. Adv. Energy Mater.\n2023, 13 (21), 2300240.\n(37) Ren, X.; Gao, P.; Zou, L.; Jiao, S.; Cao, X.; Zhang, X.; Jia, H.;\nEngelhard, M. H.; Matthews, B. E.; Wu, H.; et al. Role of inner\nsolvation sheath within salt-solvent complexes in tailoring electrode/\nelectrolyte interphases for lithium metal batteries. Proc. Natl. Acad. Sci.\nU. S. A. 2020, 117 (46), 28603−28613."
+  },
+  {
+    "id": 138,
+    "page": 9,
+    "bbox": [
+      315.4381103515625,
+      609.865966796875,
+      555.4628295898438,
+      648.856689453125
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(38) Xiao, J.; Adelstein, N.; Bi, Y.; Bian, W.; Cabana, J.; Cobb, C. L.;\nCui, Y.; Dillon, S. J.; Doeff, M. M.; Islam, S. M.; et al. Assessing\ncathode-electrolyte interphases in batteries. Nature Energy 2024, 9\n(12), 1463−1473."
+  },
+  {
+    "id": 139,
+    "page": 9,
+    "bbox": [
+      315.4381103515625,
+      649.8350219726562,
+      555.4501342773438,
+      678.847412109375
+    ],
+    "size": 9.0,
+    "font": "ArnoPro-Regular",
+    "text": "(39) Wan, H.; Xu, J.; Wang, C. Designing electrolytes and\ninterphases for high-energy lithium batteries. Nature Reviews\nChemistry 2024, 8 (1), 30−44."
+  },
+  {
+    "id": 140,
+    "page": 9,
+    "bbox": [
+      51.47710037231445,
+      39.4420166015625,
+      548.476318359375,
+      49.4420166015625
+    ],
+    "size": 9.19995994567871,
+    "font": "MyriadPro-Semibold",
+    "text": "ACS Energy Letters\nhttp://pubs.acs.org/journal/aelccp\nLetter"
+  },
+  {
+    "id": 141,
+    "page": 9,
+    "bbox": [
+      439.0299987792969,
+      765.8436279296875,
+      555.4720458984375,
+      771.8436279296875
+    ],
+    "size": 6.0,
+    "font": "MyriadPro-Regular",
+    "text": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  {
+    "id": 142,
+    "page": 9,
+    "bbox": [
+      295.427001953125,
+      764.7186889648438,
+      555.4660034179688,
+      778.3626098632812
+    ],
+    "size": 6.166655540466309,
+    "font": "MyriadPro-It",
+    "text": "ACS Energy Lett. 2025, 10, 3746−3754\n3754"
+  }
+]

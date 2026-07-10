@@ -1,0 +1,321 @@
+
+--- PAGE 1 ---
+1
+Supporting Information
+Synchronized breathing in anion-derived interphases
+Sha Tan*1, Kangxuan Xia1, Nan Wang1, Dean Yen1, Zhiao Yu2, Muhammad Mominur Rahman1, 
+Xiaobo Chen3, Yuelang Chen2, Xiao-Qing Yang1, Jie Xiao4,5, Jun Liu4,5, Yi Cui6,7, Zhenan Bao2, 
+Enyuan Hu1,*
+1 Chemistry Division, Brookhaven National Laboratory, Upton, NY, USA 11973
+2 Department of Chemical Engineering, Stanford University, Stanford, CA, USA 94305
+3 Department of Chemical and Petroleum Engineering, University of Pittsburgh, Pittsburgh, PA, 
+USA 15261
+4 Energy and Environment Directorate, Pacific Northwest National Laboratory, Richland, WA, 
+USA 99352
+5 Materials Science and Engineering Department, University of Washington, Seattle, WA, USA 
+98195
+6 Department of Materials Science and Engineering, Stanford University, Stanford, CA, USA 
+94305
+7 Stanford Institute for Materials and Energy Sciences, SLAC National Accelerator Laboratory, 
+Menlo Park, CA, USA 94025
+
+
+--- PAGE 2 ---
+2
+Methods
+Electrochemical measurement
+The F5DEE, F4DEE, FDMB electrolytes (1.2M LiFSI in solvents) are provided by Zhenan Bao’s 
+group from Stanford University. DEE electrolyte (1.2M LiFSI in DEE) is prepared inside Argon-
+filled glovebox with controlled water and oxygen content below 0.5 ppm. The NMC811 cathode 
+is provided by the Cell Analysis, Modeling, and Prototyping (CAMP) Facility at Argonne National 
+Laboratory, with the areal capacity of 1.58 mAh cm−2. The cathode has the components of 
+NMC811, conductive carbon, and PVDF binder at a mass ratio of 90:5:5. Cathode disks with a 
+diameter of 12.7 mm were punched and vacuum dried overnight before use.
+Coin cell 2032 is used for electrochemical cycling. Each coin cell was assembled with a cathode 
+disk, a piece of polyethylene separator (Celgard 2320), a piece of Li foil (MTI, 250 μm), and 40 
+μL electrolyte inside Argon-filled glovebox. An extra piece of Al foil between cathode and positive 
+case, and Al-clad positive case are empolyed for preventing anodic corrosion of stainless steel at 
+high voltages. For the galvanostatic cycling, the Li-NMC811 cells were cycled at 0.1C for 2 cycles, 
+followed by 0.3C for the rest of the cycles within the voltage range between 2.8-4.4V unless 
+otherwise specified.
+Sample preparation and characterization
+All the sample preparation is performed inside Ar-filled glovebox with controlled oxygen and 
+water content below 0.5 ppm. The cells were cycled and stopped at different states of charge. 
+Afterwards, the cycled cells were brought back to glovebox and disassembled for collecting cycled 
+Li and cycled NMC811 cathode for further characterizations.  
+For XRD and PDF measurements, the SEI accumulated on cycled Li foil is collected via the 
+method reported in our previous works.1, 2 For each SEI sample, three identical cells were used for 
+collecting enough samples for the characterization. After collecting SEI samples, the SEI powders 
+are loaded into polyimide capillary (Cole-Parmer) with both sides sealed by epoxy glue. The XRD 
+and PDF experiments were performed inside 28-ID-2 beamline at National Synchrotron Light 
+Source II (NSLS II) in Brookhaven National Laboratory (BNL) with a photon wavelength of 
+0.1818 Å. The obtained data were integrated using Dioptas software.3 The PDF and G(r) values 
+were extracted using PDFgetX3 software.4
+For the soft XAS measurements, the cycled Li anodes and NMC811 cathodes were harvested from 
+the cycled Li-NMC811 battery. The carbon, nitrogen, oxygen and fluorine K-edge spectra were 
+measured at 23-ID-2 beamline at NSLS II in BNL. Both TEY (drain current) and PFY (Vortex 
+EM detector) signals were collected. The cycled anode and cathode were cut into 2 × 5 mm2 pieces 
+and attached to the sample holder using copper tape before it was loaded into the vacuum end 
+station. The sulfur K-edge spectra were measured at 8-BM at NSLS II in BNL in the fluorescence 
+mode.  For the experiments, the cycled electrodes were cut into 3 × 3 mm2 pieces and sealed 
+
+
+--- PAGE 3 ---
+3
+between Kapton and Mylar films before loading to the sample stage. All the obtained XAS results 
+were analyzed using the Athena software package.5
+The XPS measurement of cycled NMC811 cathode is carried out at the National Institute of 
+Standards and Technology beamline 7-ID-2 of National Synchrotron Light Source (NSLS) II at 
+BNL. Samples were transferred to the beamline under argon gas and introduced into the vacuum 
+chamber to minimize exposure to air. The cycled NMC811 electrodes were mounted onto a sample 
+holder after washing and drying. Photon energy selection was obtained by using a double-crystal 
+monochromator. Measurements were taken with a 400 mm diameter hemispherical electron 
+analyzer mounted perpendicular to the photon propagation direction and parallel to the electric 
+polarization direction. For the measured data, the error in the XPS intensity was expected to be 
+less than 1%. The error in photon energy calibration was better than 0.05 eV.
+For TEM measurement, cycled NMC particles were dispersed in DEE solution homogeneously, 
+and then deposited on a copper grid coated with a lacey carbon film. The as-prepared sample was 
+then characterized on TEM at the Center for Functional Nanomaterial at Brookhaven National 
+Laboratory for imaging. High-resolution transmission electron microscopy (HRTEM) images 
+were acquired using a field-emission environmental transmission electron microscope (FEI Titan 
+80-300) equipped with an objective-lens aberration corrector. The microscope, operated at 300 
+kV, provides a spatial resolution of 0.8 Å in the HRTEM mode.
+The EDS measurement was performed using JEOL 7600 Scanning Electron Microscope at Center 
+for Functional Nanomaterials (CFN) in BNL. For EDS measurement, cycled Li foil was harvested 
+from cycled Li-NMC cell. Both washed and unwashed Li foils were tested to obtain the sulfur to 
+carbon ratio.
+All the SEI samples were not washed by any solvent/liquid before characterization to avoid 
+possible dissolution or contamination. For the sensitive interphase and Li metal samples, to avoid 
+any contamination and preserve the SEI state, the cycled cells were disassembled, and all the SEI 
+samples were prepared 1 day before the beamline experiment to avoid a long time in storage. As 
+confirmed by the PDF (Figure S10) and sulfur XAS results (Figure 2c and 2d), there were no 
+obvious residual solvent and salt remained. In our previous work2, we demonstrated the reliability 
+and reproducibility of our scattering techniques (XRD, PDF, and WAXS) across different cells. 
+Building on that validation, we typically use a single cell to collect SEI sample when the amount 
+is sufficient. In cases where SEI yield per cell is limited, samples are collected from multiple cells 
+to ensure adequate material. For XAS characterizations, data were collected from at least two 
+different spots on the electrode to ensure representativeness. Additionally, both SEI and CEI 
+samples were cross-validated using multiple complementary techniques to support the conclusions 
+drawn.
+
+
+--- PAGE 4 ---
+4
+Figure S1. Electrochemical performance of Li-NMC811 cells using DEE and F5DEE 
+electrolytes.
+
+
+--- PAGE 5 ---
+5
+Figure S2. XRD refinement results of SEIs collected in (a) F5DEE and (b) DEE electrolytes.
+
+
+--- PAGE 6 ---
+6
+Figure S3. XRD results of collected SEIs in various electrolytes and at different cutoff voltages. 
+(F4DEE: 1.2M LiFSI in1,2-bis(2,2-difluoroethoxy)ethane, FDMB: 1.2M LiFSI in  fluorinated 
+1,4-dimethoxylbutane)
+
+
+--- PAGE 7 ---
+7
+Figure S4. XRD results of SEIs collected in high concentration electrolyte (HCE) and localized 
+high concentration electrolyte (LHCE).
+
+
+--- PAGE 8 ---
+8
+Figure S5. PDF results of SEIs collected in DEE and F5DEE electrolytes.
+
+
+--- PAGE 9 ---
+9
+Figure S6. Crystalline component ratio in SEIs from DEE and F5DEE electrolytes. The ratios are 
+obtained from XRD refinement data and dead Li is excluded.
+
+
+--- PAGE 10 ---
+10
+Figure S7. Carbon K-edge XAS results of DEE and F5DEE SEIs.
+
+
+--- PAGE 11 ---
+11
+Figure S8. WAXS results of F5DEE SEIs with and without solvent washing.
+
+
+--- PAGE 12 ---
+12
+Figure S9. XRD results of SEI after electrolyte replacement. The original Li-NMC811 cells were 
+cycled in F5DEE for 50 cycles, and then replaced F5DEE by DEE and cycled for another 10 cycles.
+
+
+--- PAGE 13 ---
+13
+Figure S10. PDF results of F5DEE SEIs and pure F5DEE solvent.
+
+
+--- PAGE 14 ---
+14
+ 
+Figure S11. PDF results of DEE and F5DEE SEIs after 30 and 100 cycles at both charged and 
+discharged states.
+
+
+--- PAGE 15 ---
+15
+Figure S12. Sulfur K-edge XAS of F5DEE SEIs collected at the end of charging and discharging 
+after 100 cycles. This is raw data without normalization. Reference spectra are also displayed in 
+the figure.
+
+
+--- PAGE 16 ---
+16
+Figure S13. Decomposition products of LiFSI and their relative solubilities.
+
+
+--- PAGE 17 ---
+17
+Figure S14. Oxygen and carbon K-edge XAS of DEE SEIs collected at the end of charging and 
+discharging after 30 cycles.
+
+
+--- PAGE 18 ---
+18
+Figure S15. XPS results NMC811 cathodes after cycling in DEE and F5DEE electrolytes with 
+different incident X-ray energies from 2000 to 5000 eV.
+
+
+--- PAGE 19 ---
+19
+Figure S16. Oxygen and fluorine XAS results of cycled NMC811 electrodes in DEE and F5DEE 
+electrolytes in PFY mode.
+
+
+--- PAGE 20 ---
+20
+Figure S17. Oxygen XAS result of pristine NMC811 electrode.
+
+
+--- PAGE 21 ---
+21
+Figure S18. Oxygen 2p XPS results of cycled NMC811 in F5DEE electrolyte at both charged 
+and discharged states with various incident X-ray energies.
+
+
+--- PAGE 22 ---
+22
+Figure S19. Sulfur K-edge XAS results of cycled NMC811 in F5DEE electrolyte at both charged 
+and discharged states after 30 cycles. This is raw data without normalization.
+
+
+--- PAGE 23 ---
+23
+Figure 20. Sulfur 2p XPS results of cycled NMC811 in F5DEE electrolyte after 100 cycles.
+
+
+--- PAGE 24 ---
+24
+ 
+Figure S21. Fluorine K-edge XAS of cycled NMC811 electrode in F5DEE after 30 cycles. Raw 
+data without normalization.
+
+
+--- PAGE 25 ---
+25
+Figure S22. Fluorine 1s XPS results of cycled NMC811 electrode in F5DEE electrolyte after 100 
+cycles.
+
+
+--- PAGE 26 ---
+26
+Figure S23. Oxygen K-edge results of cycled NMC811 electrodes in F5DEE electrolytes after 30 
+and 100 cycles at PFY mode.
+
+
+--- PAGE 27 ---
+27
+Figure S24. Nitrogen K-edge XAS results of cycled NMC811 electrodes in F5DEE electrolytes 
+after 30 and 100 cycles at PFY mode.
+
+
+--- PAGE 28 ---
+28
+Figure S25. Carbon 1s XPS of cycled NMC811 electrode in F5DEE electrolyte after 100 cycles 
+with various incident X-ray energies.
+
+
+--- PAGE 29 ---
+29
+Figure S26. Oxygen 2p XPS results of cycled NMC811 in DEE electrolyte after 100 cycles at 
+both charged and discharged states with various incident X-ray energies.
+
+
+--- PAGE 30 ---
+30
+Figure S27. Carbon 1s XPS results of cycled NMC811 in DEE electrolyte after 100 cycles at 
+both charged and discharged states with various incident X-ray energies.
+
+
+--- PAGE 31 ---
+31
+Figure S28. Oxygen K-edge results of cycled NMC811 electrodes in DEE electrolytes after 30 
+and 100 cycles at PFY mode.
+
+
+--- PAGE 32 ---
+32
+Figure S29. Fluorine and nitrogen K-edge XAS results of cycled NMC811 electrodes in DEE 
+electrolytes after 30 and 100 cycles at PFY mode.
+
+
+--- PAGE 33 ---
+33
+Figure S30. Summarized interphase properties inside F5DEE and DEE electrolytes.
+
+
+--- PAGE 34 ---
+34
+Figure S31. Electrochemical impedance spectroscopy results of cycled cells in DEE and F5DEE 
+electrolytes after 30 and 100 cycles.
+
+
+--- PAGE 35 ---
+35
+Table S1. Electrolyte information
+Electrolyte
+Electrolyte formulation
+DEE-based electrolyte
+1.2M LiFSI in DEE
+F5DEE-based electrolyte
+1.2M LiFSI in F5DEE
+Table S2. S/C ratio of different SEI samples
+Sample
+S/C ratio
+SEI after discharge
+0.72
+SEI after charge
+2.22
+SEI after discharge, washed
+0.34
+SEI after charge, washed
+1.07
+
+
+--- PAGE 36 ---
+36
+Reference:
+(1) Shadike, Z.; Lee, H.; Borodin, O.; Cao, X.; Fan, X.; Wang, X.; Lin, R.; Bak, S.-M.; Ghose, S.; Xu, K.; 
+et al. Identification of LiH and nanocrystalline LiF in the solid–electrolyte interphase of lithium metal 
+anodes. Nature Nanotechnology 2021, 16 (5), 549-554.
+(2) Tan, S.; Kim, J.-M.; Corrao, A.; Ghose, S.; Zhong, H.; Rui, N.; Wang, X.; Senanayake, S.; Polzin, B. 
+J.; Khalifah, P.; et al. Unravelling the convoluted and dynamic interphasial mechanisms on Li metal anodes. 
+Nature Nanotechnology 2023, 18 (3), 243-249.
+(3) Prescher, C.; Prakapenka, V. B. DIOPTAS: a program for reduction of two-dimensional X-ray 
+diffraction data and data exploration. High Pressure Research 2015, 35 (3), 223-230.
+(4) Juhas, P.; Davis, T.; Farrow, C. L.; Billinge, S. J. L. PDFgetX3: a rapid and highly automatable program 
+for processing powder diffraction data into total scattering pair distribution functions. Journal of Applied 
+Crystallography 2013, 46 (2), 560-566.
+(5) Ravel, B.; Newville, M. ATHENA, ARTEMIS, HEPHAESTUS: data analysis for X-ray absorption 
+spectroscopy using IFEFFIT. Journal of Synchrotron Radiation 2005, 12 (4), 537-541.
+s

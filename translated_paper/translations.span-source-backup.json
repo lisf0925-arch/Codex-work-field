@@ -1,0 +1,712 @@
+{
+  "1": {
+    "page": 1,
+    "source": "SynchronizedBreathinginAnion-Derived Interphases",
+    "translation": "阴离子衍生间期的同步呼吸"
+  },
+  "2": {
+    "page": 1,
+    "source": "ShaTan,*KangxuanXia,NanWang,DeanYen,ZhiaoYu,MuhammadMominurRahman, Xiaobo Chen, Yuelang Chen, Xiao-Qing Yang, Jie Xiao, Jun Liu, Yi Cui, Zhenan Bao, and EnyuanHu*",
+    "translation": "沙坦、*康轩夏、王南、DeanYen、ZhaoYu、MuhammadMominurRahman、陈晓波、陈月朗、杨小青、肖杰、刘军、崔一、鲍哲南和胡恩元*"
+  },
+  "3": {
+    "page": 1,
+    "source": "CiteThis:ACSEnergyLett.2025,10,3746−3754 ReadOnline",
+    "translation": "引用：ACSEnergyLett.2025,10,3746−3754 在线阅读"
+  },
+  "4": {
+    "page": 1,
+    "source": "ACCESS Metrics&More ArticleRecommendations * sı SupportingInformation",
+    "translation": "访问指标及更多文章推荐 * sı 支持信息"
+  },
+  "5": {
+    "page": 1,
+    "source": "ABSTRACT:Anion-derived interphases are crucial for extending the cyclelifeoflithiummetalbatteries.WhiletheirbenefitsareoftenattributedtocrystallineinorganicspecieslikeLiFandLi2O,theroleofamorphousinorganicspeciesandtheinterplaybetweentheanode-electrolyteinterphase(SEI)andthecathode-electrolyteinterphase(CEI)remainlargelyunexplored.Inthisstudy,weexaminetwomodelelectrolytesystems-onewithsolvent-derivedinterphasesandtheotherwithanionderivedinterphases-usingadvancedX-rayscatteringandspectroscopytechniques.Ourfindingsrevealthatanion-derivedinterphasescontainsubstantialamountsofamorphousinorganicspecies,leadingtoauniquesynchronizationof“breathing”betweenSEIandCEI.Duringcharging,theSEIgrowswhiletheCEIshrinks;duringdischarging,theserolesreverse.Thisdistinctiveinterfacialbehaviororiginatesfromthecompetitionofdepositionanddissolutionofamorphousinorganicsduringcycling.The studyhighlightstheuniqueroleofamorphousinorganicsinanionderivedinterphases,providingnewinsightsintoimprovingbatteryperformanceanddurability. L",
+    "translation": "摘要：阴离子衍生的界面对于延长锂金属电池的循环寿命。虽然它们的优点通常归因于LiF和Li2O等结晶无机物质，但无定形无机物质以及阳极-电解质界面（SE）之间的相互作用I) 和阴极电解质界面 (CEI) 在很大程度上仍未被探索。在本研究中，我们使用先进的 X-R 研究了两种模型电解质系统 - 一个具有溶剂衍生的界面，另一个具有阴离子衍生的界面光散射和光谱技术。我们的研究结果表明，阴离子衍生的界面含有大量的无定形无机物质，导致SEI和CEI之间独特的“呼吸”同步。充电时，SEI 增大，CEI 收缩；放电时，液面反转。这种独特的界面行为源于循环过程中无定形无机物的沉积和溶解的竞争。研究强调了非晶无机物在阴离子衍生界面中的独特作用，为提高电池性能和耐用性提供了新的见解。 L"
+  },
+  "6": {
+    "page": 1,
+    "source": "ithiummetalbatteries(LMB),whichuseLimetalasanodeandNi-richtransitionmetaloxideascathode, havebeenregardedasoneofthemostpromisingnextgenerationenergystorgetechnologiesbecauseoftheirhighenergydensity.1,2Whilesignificantprogresshasbeenmade, the life cycle of LMBs still requires substantial improvement tomake them comparable to state-of-the-art lithium-ion batteries. ThehighlyreactivelithiummetalanodeandtheoxidativeNirichcathodecauseuncontrollableandcontinuouselectrode/ electrolytesidereactions,resultinginirreversiblecapacitylossand short cycle life.3Opportunities to enhance the life cycle of LMBsliewithintheinterphasesformedbyreactionsbetweentheelectrolyteandelectrodes,whichplayakeyroleinkineticallystabilizingthesystem.Therefore,itisessentialtounderstandandoptimizeboththesolidelectrolyteinterphase (SEI)ontheanodeandthecathodeelectrolyteinterphase (CEI)onthecathodetoimprovebatteryperformanceandlongevity.4−6",
+    "translation": "锂金属电池（LMB）采用锂金属作为阳极，富镍过渡金属氧化物作为阴极，由于其能量密度高，被认为是最有前途的下一代储能技术之一。1,2虽然已经取得了重大进展，但LMB的生命周期仍需要大幅改进，才能与最先进的锂离子电池相媲美。高活性锂金属阳极和氧化性镍富阴极会引起不可控且持续的电极/电解质副反应，导致不可逆的容量损失和短循环寿命。 3 增强锂电池生命周期的机会LMB 位于电解质和电极之间反应形成的界面内，在动力学上发挥着稳定系统的作用。因此，必须了解并优化阳极上的固体电解质界面 (SEI) 和阴极上的阴极电解质界面 (CEI)，以提高电池性能和寿命。4−6"
+  },
+  "7": {
+    "page": 1,
+    "source": "Engineering the electrolyte is a direct and effective approachto tailoring interphases, as the electrolyte plays a critical role indeterminingthetypeofinterphasethatforms.7−9Amongvarious strategies, the most popular and effective one is tuningsolvationstructureandgeneratinganion-derivedinterphases. This is typically achieved by increasing salt concentration or byintroducing weakly solvating solvents into the electrolyte.10−13",
+    "translation": "设计电解质是定制界面相的直接而有效的方法，因为电解质在确定形成的界面类型方面起着关键作用。7−9 在各种策略中，最流行和最有效的策略是调整溶剂化结构和生成阴离子衍生的界面相。这通常是通过增加盐浓度或在电解质中引入弱溶剂化溶剂来实现的。10−13"
+  },
+  "8": {
+    "page": 1,
+    "source": "The benefits of anion-derived interphases are usually attributedtoinorganiccomponentssuchaslithiumfluoride(LiF)and",
+    "translation": "阴离子界面相的优点通常归因于无机成分，例如氟化锂 (LiF) 和"
+  },
+  "9": {
+    "page": 1,
+    "source": "lithium oxide (Li2O) which are anion decomposition products. Theyarebelievedtosignificantlyimprovethemechanical, electrochemical,andtransportpropertiesoftheinterphases, providingbetterprotectionfortheLianodeandNi-rich LiNixMnyCo1-x-yO2(NMC)cathodeandenablingrelativelylongcyclelife.14−16",
+    "translation": "氧化锂（Li2O），是阴离子分解产物。它们被认为可以显着改善界面的机械、电化学和传输性能，为锂离子电池和富镍LiNixMnyCo1-x-yO2(NMC)正极提供更好的保护，并实现相对较长的循环寿命。14−16"
+  },
+  "10": {
+    "page": 1,
+    "source": "Whiletheseinsightshaveshedlightonthefundamentalquestionof“whatmakesagoodinterphase”,theyremaininsufficienttoexplaincertainkeyobservations.Forinstance, salt anions are primarily composed of sulfur, nitrogen, fluorine, andoxygen.Theformationofinorganiccomponentssuchas LiFandLi2Ocanaccountforthepresenceoffluorineandoxygen in the interphase, but they do not explain the outcomesforsulfurandnitrogen.InorganiccompoundslikeLi2Sand Li3N,whichcouldaccountfortheseelements,arerarelyobservedinexperimentalstudies.Thissuggeststhatamorphous inorganic species, potentially rich in sulfur, oxygenandnitrogen,playamoresignificantroleininterphasecompositionthanpreviouslyunderstood.",
+    "translation": "虽然这些见解揭示了“什么构成良好的界面”这一基本问题，但它们仍然不足以解释某些关键的观察结果。例如，盐阴离子主要由硫、氮、氟和氧组成。LiF和Li2O等无机组分的形成可以解释界面中氟和氧的存在，但它们并不能解释硫和氮的结果。诸如Li2S和Li3N之类的无机化合物在实验研究中很少观察到，它们可以解释这些元素。这表明，潜在富含硫、氧和氮的无定形无机物质在界面组成中发挥着比以前理解的更重要的作用。"
+  },
+  "11": {
+    "page": 1,
+    "source": "Received: June9,2025 Revised: July4,2025 Accepted: July10,2025 Published:July12,2025",
+    "translation": "收稿日期: 2025-06-09 修回日期: 2025-07-04 接受日期: 2025-07-10 发布日期: 2025-07-12"
+  },
+  "12": {
+    "page": 1,
+    "source": "Letter",
+    "translation": "信"
+  },
+  "13": {
+    "page": 1,
+    "source": "http://pubs.acs.org/journal/aelccp",
+    "translation": "http://pubs.acs.org/journal/aelccp"
+  },
+  "14": {
+    "page": 1,
+    "source": "©2025AmericanChemicalSociety",
+    "translation": "©2025美国化学会"
+  },
+  "15": {
+    "page": 1,
+    "source": "3746 https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "第3746章 https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "16": {
+    "page": 1,
+    "source": "ACSEnergyLett.2025,10,3746−3754",
+    "translation": "ACSEnergyLett.2025,10,3746−3754"
+  },
+  "17": {
+    "page": 1,
+    "source": "Downloaded via ANHUI UNIV on July 3, 2026 at 14:53:23 (UTC).",
+    "translation": "通过安徽大学于 2026 年 7 月 3 日 14:53:23（UTC）下载。"
+  },
+  "18": {
+    "page": 1,
+    "source": "See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.",
+    "translation": "有关如何合法共享已发表文章的选项，请参阅 https://pubs.acs.org/sharingguidelines。"
+  },
+  "19": {
+    "page": 2,
+    "source": "Thebehavioroftheinterphaseduringelectrochemicalcyclingisofsignificantinteresttothebatteryresearchcommunity.Incommercialcarbonate-basedelectrolytesystems,studieshaveshownthatonthegraphiteanode, reoxidationanddissolutionofcarbonate-derivedSEIspeciescanoccurduringchargeanddischargeprocesses.17,18Theseprocessesleadtodynamicchangesininterphasecompositionandthickness-aphenomenoncommonlyreferredtoas ″interphasebreathing.″Thisdynamicbehaviorhighlightstheneedfordeeperinsightsintotheformationandevolutionofanion-derivedinterphases.",
+    "translation": "电化学循环过程中相间的行为引起了电池研究界的极大兴趣。在商业碳酸盐基电解质系统中，研究表明，在石墨阳极上，碳酸盐衍生的SEI物质在充电和放电过程中会发生再氧化和溶解。17,18这些过程导致界面组成和厚度的动态变化，这种现象通常称为“相间呼吸”。这种动态行为凸显了需要深入了解阴离子衍生界面相的形成和演化。"
+  },
+  "20": {
+    "page": 2,
+    "source": "Moreover,moststudiesontheSEIinLMBsareconductedusingaLi||Cucellconfiguration,whichoverlookscriticalfactors present in real-world applications, such as the influenceofNMCcathodes.17,19CrosstalkbetweenthecathodeandanodeinLi||NMCcellscansignificantlyaffectSEIformation, meaningthatfindingsfromLi||Cucellsmaynotaccuratelyreflectthebehavioroffull-cellsystems.20,21Addressingthesegaps is essential to developing a comprehensive understandingofinterphasechemistryinpracticalLMBs.",
+    "translation": "此外，大多数关于 LMB 中 SEI 的研究都是使用 Li||Cu 电池配置进行的，该配置忽略了实际应用中存在的关键因素，例如 NMC 阴极的影响。17,19Li||NMC 电池中阴极和节点之间的串扰会显着影响 SEI 的形成，这意味着Li || Cucells 的发现可能无法准确反映全细胞系统的行为。20,21 解决这些差距对于全面了解实际LMB 中的界面化学至关重要。"
+  },
+  "21": {
+    "page": 2,
+    "source": "Inthiswork,weaddressthecriticalgapsinunderstandingtheSEIandCEIinLMBs,withaparticularfocusonamorphous inorganic species, by leveraging advanced synchrotronspectroscopicandscatteringtechniques.Weinvestigatedtwomodelelectrolytesystems(TableS1):onefeaturinglowconcentrationlithiumbis(fluorosulfonyl)imide(LiFSI)in1,2- Diethoxyethane (DEE) and the other using low-concentration LiFSI in a fluorinated ether, specifically 1-(2,2-difluoroethoxy)- 2-(2,2,2-trifluoroethoxy)ethane(referredtoasF5DEE).",
+    "translation": "在这项工作中，我们通过利用先进的同步加速器光谱和散射技术，解决了理解 LMB 中的 SEI 和 CEI 的关键差距，特别关注无定形无机物质。我们研究了两种模型电解质系统（表 S1）：一个具有 1,2-二乙氧基乙烷 (DEE) 中的低浓度双（氟磺酰基）亚胺锂 (LiFSI)，另一个使用低浓度氟化醚中的LiFSI，具体为1-(2,2-二氟乙氧基)-2-(2,2,2-三氟乙氧基)乙烷(称为F5DEE)。"
+  },
+  "22": {
+    "page": 2,
+    "source": "PreviousstudieshaveshownthattheDEE-basedelectrolyteformsasolvent-derivedinterphase,whiletheF5DEE-basedsystemleadstoananion-derivedinterphase.22WeperformcomprehensiveinterphasecharacterizationinLi||NMCcells, simultaneouslyexaminingboththeSEIandCEIandtrackingtheir evolution throughout cycling. This approach allows us touncoverthedistinctivebreathingbehaviorofanion-derivedinterphases,thatisthereversiblechangeofinterphasecompositionandthicknessatdifferentstatesofchargethroughoutcycling,whichweattributetothepredominantpresence of amorphous inorganic phases. Our findings providenew insights into the composition and dynamics of interphasesinpracticalLMBsystems,highlightingthecriticalroleofamorphousinorganicspeciesinbatteryinterphases. ■COMPARISONOFANION-DERIVEDAND",
+    "translation": "先前的研究表明，基于 DEE 的电解质形成溶剂衍生的界面，而基于 F5DEE 的系统导致阴离子衍生的界面。22我们在 Li || NMC 电池中进行全面的界面表征，同时检查 SEI 和 CEI 并跟踪它们在整个循环过程中的演变。这种方法使我们能够发现阴离子衍生界面的独特呼吸行为，即在循环过程中不同充电状态下界面组成和厚度的可逆变化，这归因于非晶态无机相的主要存在。我们的研究结果为实际 LMB 系统中界面的组成和动力学提供了新的见解，强调了非晶态无机物质在电池界面中的关键作用。 ■与粉丝衍生品的比较"
+  },
+  "23": {
+    "page": 2,
+    "source": "SOLVENT-DERIVEDSEI",
+    "translation": "溶剂衍生SE"
+  },
+  "24": {
+    "page": 2,
+    "source": "Understandingtheinterphaseremainsasignificantchallengeduetotheinherentdifficultiesinitscharacterization.Itsminimalquantity,highsensitivitytoairandradiation,andstructuralcomplexitygreatlyimpedepreciseanalysis.Ourgrouphasfocusedoninterphasecharacterizationusingsynchrotron-basedtechniques.BycombiningsynchrotronXraydiffraction(XRD)andpairdistributionfunction(PDF) analysis, we have successfully identified LiH phase within SEIsandmonitoredSEIcomponentsevolutionduringlong-termcycling.23−25Inthiswork,tofullyelucidatetheanion-derivedinterphasesandstudybothcrystallineandamorphouscomponentsintheSEI,weextendourapproach.By",
+    "translation": "由于其固有的困难，理解界面仍然是表征的重大挑战。其数量极少，对空气和辐射的高敏感性以及结构的复杂性极大地阻碍了精确分析。我们小组专注于使用基于同步加速器的技术进行界面表征。通过结合同步加速器X射线衍射（XRD）和对分布函数（PDF）分析，我们成功地识别了界面SEI 内的 LiH 相并在长期循环过程中监测 SEI 组分的演变。23−25 在这项工作中，为了充分阐明阴离子衍生的界面相并研究 SEI 中的结晶和非晶组分，我们扩展了我们的方法。"
+  },
+  "25": {
+    "page": 2,
+    "source": "Figure1.ComparisonofSEIvariationsbetweenF5DEEandDEEelectrolytesXRDresultsof(a)F5DEESEIandDEESEI.(b)Nitrogen, oxygen,fluorineandsulfurXASresultsofF5DEEandDEESEIsafter100cycles.(c)SchematicviewofSEIstructurebeforeandaftersolventfluorination.",
+    "translation": "图1.(a)F5DEESEI和DEESEI的F5DEE和DEE电解质的SEI变化对比。(b)100次循环后F5DEE和DEESEI的氮、氧、氟和硫XAS结果。(c)溶剂氟化前后SEI结构示意图。"
+  },
+  "26": {
+    "page": 2,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "27": {
+    "page": 2,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "28": {
+    "page": 2,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3747",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3747"
+  },
+  "29": {
+    "page": 3,
+    "source": "integratingwide-angleX-rayscattering(WAXS),softX-rayabsorptionspectroscopy(XAS),andPDFanalysis,weaimtoachieveamorecomprehensiveunderstandingoftheamorphousinorganiccomponentswithinanion-derivedinterphases.",
+    "translation": "整合广角 X 射线散射 (WAXS)、软 X 射线吸收光谱 (XAS) 和 PDF 分析，旨在更全面地了解阴离子衍生界面内的无定形无机成分。"
+  },
+  "30": {
+    "page": 3,
+    "source": "Adding fluorine into molecular structure effectively weakenssolvationpowerandpromotesanion-derivedinterphaseformation,resultinginimprovedelectrochemicalperformance (FigureS1).Asdetailedinourpreviouswork,25theFSIderivedSEIformedintheF5DEEelectrolytecontainsasignificant amount of amorphous components as evidenced bythelowanglepeak.Thisamorphouspeakiscontributedbynoncrystallineanion-derivedspecies-particularlysulfur-,oxygen-,andnitrogen-richcompoundsformedfromLiFSIdecomposition-whichdonotformlong-rangeorderedstructuresbutcontributesignificantlytotheinterphasecomposition.ItisimportanttonotethattheobservedfeaturecannotoriginatefromLiForLi2O-whethercrystallineoramorphous-asthecorrespondingd-spacingissignificantlylarger than any known d-spacings associated with these phases. TheseFSI-derivedamorphousspecies,alongwithcrystallineconstituents (LiF, LiH, Li2O), collectively form the SEI on thecycledlithiumanodesurface(Figure1a,FigureS2a), protectinglithiumanodefromsidereactions.Thedominanceofamorphousinorganicspecies,evidencedbythebroadpeakintheWAXSregion,isconsistentlyobservedacrossallanionderivedSEIscharacterized(FiguresS3andS4),becomingevenmorepronouncedwithhigherchargecutoffvoltages.",
+    "translation": "在分子结构中添加氟有效削弱了溶剂化能力并促进了阴离子衍生的界面形成，从而改善了电化学性能（图S1）。正如我们之前的工作中详细介绍的，25F5DEE电解质中形成的FSI衍生的SEI含有大量的无定形成分。这种无定形峰是由非晶阴离子衍生物质（特别是由 LiFSI 分解形成的富含硫、氧和氮的化合物）贡献的，它们不形成长程有序结构但对界面组成有显着贡献。值得注意的是，所观察到的特征不能源自 Li，对于 Li2O，无论是晶体还是非晶态，因为相应的 d 间距明显更大比任何已知的与这些相相关的 d 间距。这些 FSI 衍生的非晶态物质与晶体成分（LiF、LiH、Li2O）共同在循环锂阳极表面形成 SEI（图 1a、图 S2a），保护锂阳极免受副反应。在所有阴离子衍生的SEI表征中，一致观察到WAXS区域中的宽峰证明了无定形无机物质的优势（图S3和S4），随着充电截止电压的升高，这种优势变得更加明显。"
+  },
+  "31": {
+    "page": 3,
+    "source": "As a comparison, a typical solvent-derived SEI, formed fromnonfluorinatedDEE,22isalsosystematicallyinvestigated.IncontrasttoFSI-derivedinterphasesobservedinF5DEE,the DEE SEI has limited amorphous components suggested by theweakpeakintheWAXSregion(Figures1aandS2b).Thelong-range(10−30Å)PDFdata(FigureS5)furtherconfirmsthedominanceofthecrystalcomponentsinDEESEI.26,27",
+    "translation": "作为比较，还对由非氟化 DEE 形成的典型溶剂衍生 SEI 22 进行了系统研究。与在 F5DEE 中观察到的 FSI 衍生界面相相比，DEE SEI 具有有限的无定形成分，如下所示： WAXS区域的弱峰（图1a和S2b）。长程（10−30Å）PDF数据（图S5）进一步证实了DEESEI中晶体成分的主导地位。26,27"
+  },
+  "32": {
+    "page": 3,
+    "source": "Thisisprobablyowingtothepreferentialdecompositionofsolvent(DEE)andthehighsolubilityoftheresultingdecomposition species,28which leaves behind little amorphousspecies within the SEI. Rietveld refinement was carried out forquantifyingtheweightfractionofcrystallineSEIcomponentsincludingLiF,LiH,andLi2OinDEEandF5DEESEIs.AsshowninFigureS6,F5DEEgeneratesmuchmoreLiFthan DEE, supporting that fluorination significantly facilitated aniondecomposition.Ontheotherhand,F5DEEgeneratesmuchlessLiHthanDEE,likelyduetoF5DEE’shighvoltagestability,makingitlesslikelytoproducereactivehydrogenfromthesolvent,whichisbelievedtobeoneofthemajorsourcesofLiHgeneration.29",
+    "translation": "这可能是由于溶剂的优先分解 (DEE) 和所产生的分解物质的高溶解度，28 在 SEI 中留下很少的无定形物质。 Rietveld 精修用于量化 DEE 和 F5 DEESEI 中结晶 SEI 组分（包括 LiF、LiH 和 Li2O）的重量分数。如图 S6 所示，F5DEE 比 DEE 生成更多的 LiF，这支持氟化显着促进另一方面，F5DEE 生成的 LiH 比 DEE 少得多，可能是由于 F5DEE 的高电压稳定性，使其不太可能从溶剂中产生反应性氢气，而溶剂被认为是 LiH 生成的主要来源之一。 29"
+  },
+  "33": {
+    "page": 3,
+    "source": "AccordingtoX-rayscatteringresults,onemaindifferencebetweenDEEandF5DEESEIsistheamorphousphase.Tobetterunderstandthem,XASatcarbon,nitrogen,oxygen, fluorine,andsulfurK-edgesweremeasured.InFigureS7,theweaker spectrum of carbon XAS intensity suggests that there islesscarbon-containingspeciesonthecycledLMAsurfacein F5DEE,becauseofsuppressedsolventdecomposition.Nitrogen- and sulfur-containing species are exclusively derived fromsalt anions, and their fluorescence XAS peak intensity providesa roughestimate oftheextent ofaniondecomposition.Figure 1bshowsthattheabundanceofnitrogenandsulfurissignificantlyhigherintheF5DEESEIcomparedtotheDEE SEI,reaffirmingthattheformerisprimarilydrivenbyaniondecomposition,whilethelatterisdominatedbysolventdecomposition.",
+    "translation": "根据X射线散射结果，DEE和F5DEESEI之间的一个主要区别是非晶相。为了更好地理解它们，XA测量了碳、氮、氧、氟和硫的K边。在图S7中，碳XAS强度谱较弱表明循环LMA表面上含碳物质较少。 F5DEE，因为抑制了溶剂分解。含氮和硫物质完全来源于盐阴离子，它们的荧光 XAS 峰强度提供了阴离子分解程度的粗略估计。图 1b 显示，与 DEE 相比，F5DEESEI 中氮和硫的丰度显着更高SEI，重申前者主要由阴离子分解驱动，而后者主要由溶剂分解驱动。"
+  },
+  "34": {
+    "page": 3,
+    "source": "NitrogenXASspectra(Figure1b)aregenerallysimilartothatofreferenceLiFSI,suggestingthatnitrogenatomsarelikelyendedupwithsimilarstructuresinbothSEIs,andpreservingtheoriginalN-SOxmotifs.Thefactthatnonitrogen-containingphaseisfoundinthecrystallinecomponents(suggestedbyXRD)indicatesthatnitrogenatomswhichwerepreviouslyinFSIanionsallendupintheamorphouscomponents.TheXRDanalysisindicatedthattheonly oxygen-containing crystalline species is Li2O. However, in Figure1b,XASspectraofbothF5DEESEIandDEESEIsuggest that Li2O can only account for a very small amount ofoveralloxygen-containingspeciesintheSEI.Thismeansthatmostoftheoxygenatomsendedupinamorphousspecies, withdifferentlocalelectronicstructuresfromLiFSIstandard. Thesituationisverydifferentforfluorine.TheLiFreferencespectrum accounts for a significant portion of the fluorine XASin both F5DEE SEI and DEE SEI, but not entirely. Since XRDanalysis identifies LiF as the sole fluorine-containing crystallinecompound,thecombinedXRDandXASresultssuggestthat, uponFSIdecomposition,fluorineisincorporatedintobothcrystallineandamorphousspecies(i.e.,SO2F).Usingsimilaranalysis,itisunderstoodthatsulfurmostlyendsupintheamorphousinorganiccomponentsafterFSIdecomposition. Puttingtheseinformationtogether,itcanbeconcludedthattheFSI-derivedamorphousinorganiccomponentsarepredominantlyrichinnitrogen,oxygen,andsulfur,withanotableamountoffluorine.ThisisinfullagreementwithfindingsfromothercharacterizationtechniquessuchasX-rayphotoelectronspectroscopy(XPS)andtheoreticalcalculations.22,25,30",
+    "translation": "氮 XAS 光谱（图 1b）通常与参考 LiFSI 相似，表明氮原子在两个 SEI 中可能最终具有相似的结构，并保留了原始的 N-SOx 基序。事实上，非结晶组分中发现了含氮相（由 XRD 表明），这表明以前在 FSI 阴离子中的氮原子最终都出现在非晶组分中。含氧晶体物质是Li2O。然而，在图1b中，F5DEESEI和DEESEI的XAS谱表明，Li2O只能占SEI中极少量的全部含氧物质。这意味着大多数氧原子最终成为无定形物质，具有与LiFSI标准不同的局域电子结构。氟的情况非常不同。LiF 参考光谱占 F5DEE SEI 和 DEE SEI 中氟 XAS 的很大一部分，但不是全部。由于 XRD 分析确定 LiF 是唯一的含氟结晶化合物，因此 XRD 和 XAS 的组合结果表明，在 FSI 分解时，氟并入结晶和无定形物质（即 SO2F）中。使用类似的分析，可以理解，在 FSI 分解后，硫大部分最终以无定形无机组分的形式存在。将这些信息放在一起，可以得出结论，FSI 衍生的无定形无机成分主要富含氮、氧和硫，并含有大量氟。这与 X 射线光电子能谱 (XPS) 和理论计算等其他表征技术的发现完全一致。22,25,30"
+  },
+  "35": {
+    "page": 3,
+    "source": "Literatureshowsthatthesulfur-,oxygen-,andnitrogencontainingproductsformedfromFSIreductiondissolvereadilyin1,2-dimethoxyethane(DME)30andourown F5DEErinsingexperimentsconfirmthisbehavior:aquickwashremovesonlytracesoftheamorphouslayer,whereasprolonged washing dissolves it entirely, leaving behind only theinsolubleLiFandLi2Oskeleton(FigureS8).Insiderealcellsthe picture shifts because each coin cell contains only about 40 μLofa1.2Melectrolyte.Thesmallvolumeandhighionicstrengthsuppresssolubility,sotheamorphouspeakinWAXSremainsprominentthroughoutcycling.SuchspeculationisfurthersupportedbyreplacingF5DEEelectrolytewithDEEelectrolyteafterabout50cycles,thencycledinDEEelectrolyte.AsshowninFigureS9,theanion-derivedamorphousphaseremainsthedominantcomponentafterswitchingandcyclinginDEEelectrolyteforseveralcycles, indicating thatthese anion-derived species have lowsolubility. Collectively,thesefindingsshowthatwhiletheamorphousinorganiccomponentsaresolubleinbulksolvent,theirsolubilityisdrasticallysuppressedinthesmall-volume,saltrichelectrolyteofanoperatingcell,resultinginanSEIthatremainsrichinamorphousspecies.",
+    "translation": "文献表明，FSI 还原形成的含硫、氧和氮的产物很容易溶解在 1,2-二甲氧基乙烷 (DME)30 中，我们自己的 F5DEE 漂洗实验证实了这一行为：快速清洗仅去除痕量的非晶层，而长时间清洗则将其完全溶解，仅留下痕迹。不溶性的LiF和Li2O骨架（图S8）。在真实细胞内部，图片发生变化，因为每个纽扣电池仅包含大约40个μLofa1.2M电解液。小体积和高离子强度抑制了溶解度，因此WAXS中的非晶峰在整个循环过程中仍然突出。通过更换F5DEE电解液进一步支持了这种推测。 DEE电解质大约50个循环后，然后在DEE电解质中循环。如图S9所示，在DEE电解质中切换和循环几个循环后，阴离子衍生的非晶相仍然是主要成分，表明这些阴离子衍生物质的溶解度较低。总的来说，这些研究结果表明，虽然无定形无机成分可溶于散装溶剂，但它们的溶解度在运行细胞的小体积、高盐电解质中被大大抑制，从而形成仍然富含无定形物质的SEI。"
+  },
+  "36": {
+    "page": 3,
+    "source": "ItisnotedthatthesulfurspectraofbothF5DEESEIand DEESEIdiffersignificantlyfromthereferencespectrumof LiFSI (Figure 1b), with additional peaks appearing in the lowenergy region. Through comparing a series of sulfur compoundreferences,acorrelationbetweenpeakpositionandsulfurelectronicstatecanbeestablished.Bondingwithmoreelectronegativeelementsincreasesthepeakenergyandviceversa.31,32Therefore,itislikelythatsulfurisreducedduring FSIdecompositionbydecreasingthenumberofbondedoxygenand fluorine.Insummary, a solvent-derived interphasewasformedintheDEEelectrolyte,whereasananion-derived",
+    "translation": "值得注意的是，F5DEESEI 和 DEESEI 的硫谱与 LiFSI 的参考谱有显着差异（图 1b），在低能区域出现了额外的峰。通过比较一系列硫化合物参考，可以建立峰位置和硫电子态之间的相关性。与更多电负性元素的键合会增加峰能量，反之亦然。31,32因此，在 FSI 分解过程中，通过减少键合氧和氟的数量，硫可能会减少。综上所述，溶剂衍生的中间相是在 DEE 电解质中形成的，而阴离子衍生的"
+  },
+  "37": {
+    "page": 3,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "38": {
+    "page": 3,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "39": {
+    "page": 3,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3748",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3748"
+  },
+  "40": {
+    "page": 4,
+    "source": "interphasewasgeneratedintheF5DEEelectrolytesystem.Asdiscussedinourpreviouswork,fortheF5DEEelectrolyte, solventdecomposition beginsafterextendedcycling(e.g.,160 cycles)duetotheaccumulationofLi2OfromLiFSIdecomposition.25However,priortothis,theinterphaseremainspredominantlyanion-derived,assupportedbyboththeXASandPDF(FigureS10)results.ComparingtheSEIsobtainedinF5DEEandDEEthereforeoffersaclearviewofthecontrastingformationandevolutionofanion-derivedversussolvent-derivedinterphases.TheaniondecompositionpromotesLiFformationandinhibitssolventdecompositionandtherebysuppressesLiHformation.Moreimportantly, contrarytotheconventionalbeliefthatcrystallineinorganicsare the dominant components in anion-derived SEI, our resultssuggest that amorphous inorganic components are, in fact, thedominant ones (Figure 1c), which are rich in nitrogen, oxygen, andsulfur,andfluorine.Thediscrepancybetweenourresultsandthosereportedintheliteratureislikelyattributedtothedifferingprobingdepthsofthecharacterizationtoolsusedaswellassamplepreparationprotocols.Inourstudy,techniquessuchasXRD,PDF,WAXS,andXASprobeeithertheentireinterphase(scratchedfromtheanodesurface)ortoamicrometer-scaledepth,incontrasttothenanometer-scaleprobingdepthtypicalofconventionaltechniques.33Meanwhile,washingwithDMEishighlylikelytoreducetheseamorphoussignalsinthefurthercharacterizationtests.",
+    "translation": "中间相是在 F5DEE 电解质系统中生成的。正如我们之前的工作中所讨论的，对于 F5DEE 电解质，溶剂分解在延长循环后开始（例如，160循环），由于 LiFSI 分解中 Li2O 的积累。25然而，在此之前，界面仍然主要是阴离子衍生的，正如 XAS 和 PDF（图 S10）结果所支持的那样。因此比较 F5DEE 和 DEEthere 中获得的 SEIs提供了阴离子衍生界面与溶剂衍生界面形成和演化对比的清晰视图。阴离子分解促进 LiF 形成并抑制溶剂分解，从而抑制 LiH 形成。更重要的是，与结晶无机物是阴离子 SEI 中的主要成分的传统观点相反，我们的结果表明，无定形无机成分实际上是主要成分（图 1c），它们富含氮、氧、我们的结果与文献中报道的结果之间的差异很可能归因于所使用的表征工具以及样品制备方案的探测深度不同。在我们的研究中，诸如 XRD、PDF、WAXS 和 XAS 探针等技术是有效的与传统技术典型的纳米级探测深度相比，整个相间（从阳极表面刮擦）或微米级深度。33同时，用 DME 清洗很可能会减少进一步表征测试中的海形信号。"
+  },
+  "41": {
+    "page": 4,
+    "source": "■FSI-DERIVEDSEIATDIFFERENTSTATESOF",
+    "translation": "■FSI 衍生的 SEIA 不同状态"
+  },
+  "42": {
+    "page": 4,
+    "source": "CHARGE",
+    "translation": "收费"
+  },
+  "43": {
+    "page": 4,
+    "source": "Besidesinterphasecomposition,understandinghowtheseinterphasesevolveduringbatteryoperationandhowthesechangesimpactoverallperformanceandstabilityisequallycritical.Toaddressthis,wecollectedinterphasesformedatbothchargedanddischargedstatesandanalyzedthemusing XRD (Figure 2a,b). In the DEE electrolyte system (Figure 2a), theXRDpatternsofthecollectedSEIsshowlimitedamorphouscomponentsandaredominatedbycrystallinespeciessuchasLiHanddeadLi.Notably,thesepatternsremain similar regardless of the states of charge, as suggested inthe zoomed in region. Consistent with these findings, the PDFresults(FigureS11a,b)alsoshownosignificantdifferencebetweenthechargedanddischargedinterphases,indicatingminimalstructural/compositionalchangeovercyclinginthe DEEsystem.",
+    "translation": "除了界面组成之外，了解这些界面在电池运行过程中如何变化以及这些变化如何影响整体性能和稳定性也同样重要。为了解决这个问题，我们收集了充电和放电状态下形成的界面，并利用 XRD 进行了分析（图 2a、b）。在 DEE 电解质系统中（图 2a），收集的 SEIs 的 XRD 图案显示有限的非晶成分，并以 LiHanddeadLi 等晶体物质为主。值得注意的是，如放大区域所示，无论充电状态如何，这些图案都保持相似。与这些发现一致，PDF 结果（图 S11a、b）也显示充电和放电界面之间没有显着差异，表明 DEE 系统循环过程中结构/成分变化最小。"
+  },
+  "44": {
+    "page": 4,
+    "source": "The situation is markedly different in the F5DEE electrolyte (Figure2b).Inthiscase,theWAXSpeaksoftheSEIs, associatedwithamorphousinorganics,exhibitsignificantvariationbetweenthechargedanddischargedstates.Thestrongerpeakintensityobservedinthecharged-stateSEIindicatesahigherabundanceofamorphous,FSI-derivedinorganicspeciesatthisstatecomparedtothedischargedstate.Suchgrowthandreductionoftheinterphaseduringcharge−dischargecyclinghasbeenreferredtoas″breathing″ in the literature.34−36The unique pattern observed for F5DEE",
+    "translation": "F5DEE 电解液中的情况明显不同（图 2b）。在这种情况下，WAX 代表 SEI，与无定形无机物相关，在充电和放电状态之间表现出显着的变化。在充电状态SEI中观察到的更强的峰值强度表明与放电状态相比，该状态下无定形、FSI衍生的无机物质的丰度更高。充电放电循环期间界面的这种增长和减少被称为“呼吸”文献.34−36F5DEE 观察到的独特模式"
+  },
+  "45": {
+    "page": 4,
+    "source": "Figure 2. Dynamic behavior of SEI for F5DEE electrolyte. XRD results of SEIs at different states of charge. (a) XRD of DEE SEIs collectedafter 30 and100 cycles,at both chargedand discharged states. (b)XRD of F5DEE SEIscollected after30 and 100cycles, at bothchargedanddischargedstates.SulfurXASof(c)DEEand(d)F5DEESEIscollectedafter30cyclesatbothchargedanddischargedstates.Sulfur XAS spectra of related sulfur standard materials are also displayed (RSO2F: 4-nitrobenzenesulfonyl fluoride; RNSO2R: methanesulfonamide; RSNR:N-(tert-butyl)-S-phenylthiohydroxylamine).",
+    "translation": "图 2. F5DEE 电解质的 SEI 动态行为。不同充电状态下SEI的XRD结果。 (a) 在充电和放电状态下 30 次和 100 次循环后收集的 DEE SEI 的 XRD。 (b)在充电和放电状态下30次和100次循环后收集的F5DEE SEI的X射线衍射。在充电和放电状态下30次循环后收集(c)DEE和(d)F5DEESEI的硫XAS。还显示了相关硫标准材料的硫XAS谱(RSO2F：4-硝基苯磺酰氟；RNSO2R：甲磺酰胺；RSNR：N-(叔丁基)-S-苯硫基羟胺)。"
+  },
+  "46": {
+    "page": 4,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "47": {
+    "page": 4,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "48": {
+    "page": 4,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3749",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3749"
+  },
+  "49": {
+    "page": 5,
+    "source": "SEI-strongerduringchargeandweakerduringdischargepersistsevenafterextendedcycles,suggestingthereversiblenatureofthisbehavior.Thisreversiblebehaviorisfurthercorroborated by PDF results (Figure S11c,d), which show thatthepeakatapproximately2.4Å,associatedwithFSI-derivedspecies,ismorepronouncedinthecharged-stateSEI. Additionally,thedifferenceintheabundanceofFSI-derivedspeciesbetweenthechargedanddischargedSEIisevidentinthezoomed-incomparisonofLiFpeaks(Figure2b,inset).",
+    "translation": "即使在延长的循环后，SEI 在充电期间较强，在放电期间较弱，这表明这种行为具有可逆性。PDF 结果进一步证实了这种可逆行为（图 S11c、d），该结果表明，与 FSI 衍生物种相关的大约 2.4Å 的峰值在充电态 SEI 中更为明显。此外，在 LiF 峰的放大比较中，充电和放电的 SEI 之间的 FSI 衍生物种丰度差异很明显（图 2b，插图）。"
+  },
+  "50": {
+    "page": 5,
+    "source": "QuantifyingthicknesschangesforSEIiscomplexduetoitssubstantial thickness, which is usually tens of micrometers andbeyond the probing depth of most surface-sensitive techniqueslikeXASorXPS.ToestimatethepercentagechangeinSEImassduringcycling,wecollectedandweighedSEIsamplesatboth charged and discharged states. The measured SEI masseswereapproximately3.2mgforchargedand2.3mgfordischarged.Basedontheelectrochemicalcapacity,weestimatedtheplatedlithiumtobearound0.82mginthecharged-statesample.Subtractingthisfromthemassdifference, the net SEI mass changewas determined tobe 0.08 mg, correspondingtoa∼3.4%decrease.",
+    "translation": "量化 SEI 的厚度变化非常复杂，因为其厚度通常为数十微米，超出了 XAS 或 XPS 等大多数表面敏感技术的探测深度。为了估计循环过程中 SEI 质量的百分比变化，我们收集并称重了充电和放电状态的 SEI 样品。测得的 SEI 质量在充电时约为 3.2 mg，在放电时约为 2.3 mg。根据电化学容量，估计带电状态样品中镀锂的质量约为 0.82 mg。从质量差中减去此值，净 SEI 质量变化确定为 0.08 mg，相当于减少了约 3.4%。"
+  },
+  "51": {
+    "page": 5,
+    "source": "SulfurfluorescenceXASprovidesmoreevidenceonthebreathingbehavior(Figure2c,d).Influorescencemode,theedge jumpdirectlycorrelateswiththeconcentrationofsulfurcontainingspecies.AcomparisonofsulfurXASspectrafromchargedanddischargedF5DEESEIs(Figures2dandS12) revealshigherpeakintensitiesatthechargedstate,indicatinganincreasedabundanceofsulfurspeciesfollowinglithiation. This increase aligns with the XRD and PDF results, which alsoshowmoreFSI-derivedamorphousinorganicsatthechargedstate.AsimilartrendintheS/CratioisconfirmedbytheenergydispersiveX-rayspectroscopy(EDS)measurements (TableS2).",
+    "translation": "硫荧光XAS提供了更多关于呼吸行为的证据（图2c，d）。在荧光模式下，边缘跳跃与含硫物质的浓度直接相关。充电和放电F5DEESEI的硫XAS光谱比较（图2d和S12）显示带电状态下的更高峰值强度，表明锂化后硫物质的丰度增加。这种增加与 XRD 和 PDF 结果一致，这也显示出更多在带电状态下由 FSI 衍生的无定形无机物。能量色散 X 射线光谱 (EDS) 测量证实了 S/Cratio 中的类似趋势（表 S2）。"
+  },
+  "52": {
+    "page": 5,
+    "source": "Beyondconcentration,thechemicalnatureofsulfurwithintheSEIchangesbetweenchargedanddischargedstates.Toanalyzethesechangesindetail,wecomparedtheXASspectraof SEI with sulfur standards with different sulfur environments. ForF5DEE-basedSEIsharvestedatthechargedstateafter30 cycles(Figure2d),pronouncedfeaturesat2481.6and2479.8 eV were observed, which can be assigned to SO2F and N−SOxmoieties,respectively,originatingfromN−SandS−Fbondcleavage during LiFSI reduction. Additional peaks at 2472 and 2477.7eVcorrespondtoLi2Sxandoxidizedsulfur(SOx) owingtofurtherS\u0002Obondcleavage.TheiraccumulationatthechargedstateisconsistentwiththehighlyreducingenvironmentoflithiumplatingandisinlinewithpriorXPSstudiesofLiFSI-derivedinterphases.30,37Upondischarge,theoverallsulfursignaldecreases,indicatingthatsomesulfurcontaininginorganicsdissolveintotheelectrolyte.ThelessabundantLi2SxandSOxpeaksdisappearfirst,leavingaphasedominated by SO2F and N−SOx. The same trend persists after 100cycles(FigureS12):dischargeagainlowersallsulfursignals,whilearesidualfractionofLi2SxandSOxremains, plausiblybecausetheirsolubilitydecreaseswithextendedcycling. Based on the XAS results, the decomposition pathwayofLiFSIaswellasthesolubilityofsulfurspeciescanberevealed(FigureS13),whichagreeswellwiththeprevioustheoreticalcalculationresultsaswellasthepreviouspublications.22,25",
+    "translation": "除了浓度之外，SEI 中硫的化学性质在充电和放电状态之间也会发生变化。为了详细分析这些变化，我们将 SEI 的 XAS 光谱与不同硫环境下的硫标准进行了比较。对于基于 F5DEE 的 SEI 在 30 个循环后在充电状态下收获（图 2d），观察到明显的特征在 2481.6 和 2479.8 eV，它们可以分别归属于 SO2F 和 N−SOx 部分，源自 LiFSI 还原过程中的 N−SandS−F 键断裂。 2472 和 2477.7eV 处的附加峰对应于 Li2Sx 和氧化硫 (SOx)由于进一步的键断裂。它们在带电状态下的积累与镀锂的高度还原环境一致，并且与先前的 LiFSI 衍生界面的 XPS 研究一致。30,3 7 放电时，总体硫信号下降，表明一些含硫无机物溶解到电解质中。较少量的 Li2Sx 和 SOx 峰首先消失，留下一个相占主导地位由 SO2F 和 N−SOx 组成。 100 个循环后仍然存在相同的趋势（图 S12）：放电再次降低所有硫信号，而 Li2Sx 和 SOx 的残余部分仍然存在，这可能是因为它们的溶解度随着循环的延长而降低。基于XAS结果，可以揭示LiFSI的分解途径以及硫物质的溶解度（图S13），这与之前的理论计算结果以及之前的出版物一致。22,25"
+  },
+  "53": {
+    "page": 5,
+    "source": "Forcomparison,sulfurXASmeasurementswerealsoperformedonSEIsformedinDEE-basedelectrolytes(Figure 2c). Although FSI decomposition and reduction are confirmedbythepresenceofsulfurspecies(SO2F,N-SOx,SOx,RSNR), theoverallsulfurconcentrationinDEESEIsissignificantlylower than that in F5DEE SEIs as the fluorescence intensity oftheformerisonly1/40ofthelatter(Figure1b).Unlikethe",
+    "translation": "为了进行比较，硫 XAS 测量是在基于 DEE 的电解质中形成的 SEI 上进行的（图 2c）。虽然FSI的分解和还原是通过硫物质（SO2F、N-SOx、SOx、RSNR）的存在来证实的，但DEESEI中的总硫浓度明显低于F5DEE SEI，因为前者的荧光强度仅为后者的1/40（图1b）。"
+  },
+  "54": {
+    "page": 5,
+    "source": "Figure3.DynamicbehaviorofCEIforF5DEEelectrolyte.(a)OxygenXASofDEEandF5DEECEIsatTEYmode.(b)TEMimagesofcycled NMC811 cathodeafter 100 cycles in F5DEE electrolyte. (c)Sulfur XAS results of DEEand F5DEE CEIs at PFY mode. (d) Carbon XPS results of F5DEE CEIs at both charged and discharged states. (e) Fluorine XAS of F5DEE CEIs at both charged and discharged at PFYmode.",
+    "translation": "图 3.F5DEE 电解质的 CEI 动态行为。(a)DEE 和 F5DEECEI 在 TEY 模式下的氧 XAS。(b)在 F5DEE 电解质中循环 100 次后循环 NMC811 阴极的 TEM 图像。 (c) PFY 模式下 DEE 和 F5DEE CEI 的硫 XAS 结果。 (d) F5DEE CEI 在充电和放电状态下的碳 XPS 结果。 (e) F5DEE CEI 在 PFY 模式下充电和放电时的氟 XAS。"
+  },
+  "55": {
+    "page": 5,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "56": {
+    "page": 5,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "57": {
+    "page": 5,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3750",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3750"
+  },
+  "58": {
+    "page": 6,
+    "source": "F5DEE system, no significant changes in sulfur peak intensitiesorratioswereobservedbetweenthechargedanddischargedstatesinDEE-basedSEIs,indicatingminimalsulfurspeciesevolutionduringcycling.Instead,compositionalchangesweredetectedincarbonandoxygenspeciesontheanodesurface (FigureS14),reflectingthepreferredinvolvementanddecompositionofthesolventthroughoutcycling. ■FSI-DERIVEDCEIATDIFFERENTSTATESOF",
+    "translation": "在 F5DEE 系统中，在基于 DEE 的 SEI 中，在充电和放电状态之间没有观察到硫峰强度或比率的显着变化，这表明循环过程中硫物质的演化最小。相反，在阳极表面上的碳和氧物质中检测到成分变化（图 S14），反映了在整个循环过程中溶剂的优先参与和分解。 ■FSI 衍生的 CEI 不同状态"
+  },
+  "59": {
+    "page": 6,
+    "source": "CHARGE Solvent fluorination also alters the interphase chemistry on thecathodeside.AccordingtoXPSresults(FigureS15),theCEIformedintheF5DEEelectrolyteisprimarilycomposedofdecompositionproductsfromtheFSIanion.ThisfindingalignswiththeoxygenandfluorinefluorescenceXASdatashowninFigureS16.Together,theseresultsindicatethatthe F5DEECEIispredominantlydrivenbyaniondecomposition, whereastheDEECEIisprimarilyinfluencedbysolventdecomposition.",
+    "translation": "电荷溶剂氟化还改变了阴极侧的相间化学。根据 XPS 结果（图 S15），F5DEE 电解质中形成的 CEI 主要由 FSI 阴离子的分解产物组成。这一发现与图 S16 中所示的氧气和氟荧光 XAS 数据一致。总的来说，这些结果表明F5DEECEI 主要受阴离子分解驱动，而 DEECEI 主要受溶剂分解影响。"
+  },
+  "60": {
+    "page": 6,
+    "source": "To investigate the dynamic behavior of FSI-derived CEIs, weanalyzedinterphasesformedatbothchargedanddischargedstates in DEE and F5DEE electrolytes. Oxygen K-edge XAS intotal electron yield (TEY) mode is used to characterize CEI, asitsprobingdepth(severalnanometers)iscomparabletothetypicalthicknessofCEI.Figure3apresentstheresultsfor F5DEECEIsafter30and100cycles.Thelow-energypeakaround529eVoriginatesfromthetransitionmetal−oxygen (TM-O)bond(FigureS17).ItspresenceintheXASdataindicatesthattheprobeddepthextendsbeyondtheCEIandreachestheunderlyingLiNi0.8Mn0.1Co0.1O2(NMC811) cathode.TheintensityofthisTM-OpeakservesasaproxyforCEIthickness:athickerCEIresultsinaweakerTM-Osignal.Itspresenceinthechargedstateandabsenceinthedischargedstatesuggestchangesininterphasethicknessspecifically, a thinner CEI following charging (delithiation) andathickerCEIafterdischarging(lithiation).SimilartothebehaviorobservedintheSEI,thisbreathingphenomenonpersiststhroughextendedcycles,indicatingthatitisareversibleprocess.Tocorroboratethesefindings,synchrotron XPSmeasurementswithtunablepenetrationdepthwereperformedtodepth-profiletheCEI.Analysisoftheoxygen 1sspectraisshownFigureS18.AstheincidentX-rayenergyincreasesfrom2000to5000eV,theTM-Opeakintensityincreasesduetodeeperprobingdepths.Notably,therelative TM-Opeakintensitiesdifferbetweenchargedanddischargedstates:thehigherTM-OpeakinthechargedstateCEIconfirmsathinnerinterphaseonthechargedNMC811 surface.Transmissionelectronmicroscopy(TEM)imagingprovided further validation of the interphase thickness changes. As shown in Figure 3b, both charged and discharged NMC811 surfacesexhibituniform,smoothCEIs.However,theCEIformed at the discharged state (5−6 nm) is visibly thicker thanthe one at the charged state (1−1.5 nm), aligning with the XASandXPSresults.",
+    "translation": "为了研究 FSI 衍生的 CEI 的动态行为，我们分析了 DEE 和 F5DEE 电解质中充电和放电状态下形成的界面。氧K边XAS总电子产率（TEY）模式用于表征CEI，因为其探测深度（几个纳米）与CEI的典型厚度相当。图3a显示了F5DEECEI在30和100个周期后的结果。529eV附近的低能峰源自过渡金属-氧(TM-O) 键（图 S17）。它在 XAS 数据中的存在表明探测深度超出了 CEI 并到达下面的 LiNi0.8Mn0.1Co0.1O2 (NMC811)阴极。此 TM-O 峰值的强度可作为 CEI 厚度的代理：较弱的 TM-O 信号会产生较厚的 CEI 结果。其在充电状态下的存在和在放电状态下的不存在表明相间厚度的变化，具体来说，充电（脱锂）后 CEI 会变薄放电（锂化）后 CEI 变厚。与 SEI 中观察到的行为类似，这种呼吸现象不会在延长的周期中持续存在，表明这是可逆过程。为了证实这些发现，对 CEI 进行了具有可调穿透深度的同步加速器 XPS 测量来进行深度剖析。 1 光谱如图 S18 所示。随着入射 X 射线能量从 2000 eV 增加到 5000 eV，TM-O 峰值强度因探测深度加深而增加。值得注意的是，充电状态和放电状态之间的相对 TM-O 峰值强度不同：充电状态下的 TM-O 峰值较高，CEI 证实充电 NMC811 上的内相较薄。表面透射电子显微镜（TEM）成像进一步验证了界面厚度的变化。如图 3b 所示，充电和放电的 NMC811 表面均表现出均匀、光滑的 CEIs。然而，放电状态 (5−6 nm) 形成的 CEI 明显比充电状态 (1−1.5 nm) 形成的 CEI 厚，这与 XAS 和 XPS 结果一致。"
+  },
+  "61": {
+    "page": 6,
+    "source": "AfterconfirmingthechangesinCEIthickness,sulfurXASmeasurementswereperformedtoevaluatecompositionalvariations.AsshowninFigures3candS19,highersulfurpeaksatthedischargedstateindicateanincreasedconcentration of sulfur species in the CEI on the discharged NMC811 surface.After100cycles,whencomparingthesulfurXASspectraofdischargedandchargedNMC811surfaces,theslightly higher 2479.9 eV peak and the appearance of a 2472.7 eVpeakinthedischargedNMCspectrumsuggestthe",
+    "translation": "确认 CEI 厚度的变化后，进行硫 XAS 测量以评估成分变化。如图 3 和 S19 所示，放电状态下的硫峰较高，表明放电的 NMC811 上的 CEI 中硫物质的浓度增加100次循环后，当比较放电和充电的NMC811表面的硫XAS光谱时，略高的2479.9 eV峰和放电的NMC光谱中出现的2472.7 eV峰表明"
+  },
+  "62": {
+    "page": 6,
+    "source": "formationofaniondecompositionproducts(SO2F,N-SOx, Li2S) following lithiation. This observation is further supportedby sulfur 2p XPS results in Figure S20, which show fewer highoxidationstatesulfurspeciesafterdischargingduetoanionreduction.Alongwithsulfurspecies,LiFgenerationdueto LiFSIdecompositionisalsomorepronouncedafterdischarging,asconfirmedbyfluorineXAS(Figures3eandS21)andfluorine1sXPSresults(FigureS22).Oxygenandnitrogenspecieswereexaminedaswell.Becauseoftherelativelylargepenetrationdepthofpartialfluorescenceyield(PFY)mode (hundreds of nm) and the thinness of the CEI, the oxygen PFYspectrum(FigureS23)primarilyreflectsbulkNMC811 signals,withminorcontributionsfromFSIdecompositionproductsbetween535and540eV.Thehigherintensityofthesepeaksatthedischargedstateindicatestheaccumulationof FSI-derived species. Similarly, nitrogen K-edge XAS (Figure S24)showsanincreaseinnitrogen-containingspeciesafterdischarging.Incontrast,carbonspeciesareexclusivelyderivedfrom solvent decomposition. As shown in Figures 3d and S25, nosubstantialchangesareobservedatdifferentprobingdepths,suggestingthattheCEIthicknessandcompositionalchangesarenotinfluencedbysolvent-derivedcarbonspecies. Insummary,theformationofathickerCEIinthedischargedstatecanbeattributedtotheaccumulationofFSIdecompositionproducts,includingvariousreducedsulfurandlithiumfluoridespecies,withintheinterphase.",
+    "translation": "锂化后形成阴离子分解产物（SO2F、N-SOx、Li2S）。图 S20 中的硫 2p XPS 结果进一步支持了这一观察结果，该结果显示，由于阴离子还原，放电后高氧化态硫物质较少。与硫物质一起，LiF 的生成归因于放电后LiFSI的分解也更加明显，经氟XAS（图3e和S21）和氟1sXPS结果（图S22）证实。同时对氧和氮形态进行了考察。由于部分荧光产额（PFY）模式的穿透深度较大（数百nm）以及CEI的厚度，氧PFY 谱（图 S23）主要反映大量 NMC811 信号，535 至 540eV 之间的 FSI 分解产物贡献较小。放电状态下这些峰的较高强度表明 FSI 衍生物质的积累。同样，氮 K 边 XAS（图 S24）显示放电后含氮物质增加。相比之下，碳物质完全来自溶剂分解。如图 3d 和 S25 所示，在不同探测深度没有观察到实质性变化，这表明 CEI 厚度和成分变化不受溶剂衍生碳物质的影响。总之，放电状态下较厚 CEI 的形成可归因于界面内 FSI 分解产物的积累，包括各种还原硫和氟化锂物质。"
+  },
+  "63": {
+    "page": 6,
+    "source": "Theoretically,CEIisexpectedtothickenduringchargingduetothehighlyoxidizingconditionsatthecathode. However,athinnerCEIisobservedduringchargeandathicker one during discharge. This difference likely arises fromanodetocathodecrosstalk.Duringdischarge,sulfurspecies, which originate from the anode side and are partially dissolvedintheelectrolyte,migratetowardthecathode.Uponreachingthecathode,thesespeciescanparticipateinreactionsthatcontributetothefurtherthickeningoftheCEI.Thisalsoexplains why CEI contains reduced sulfur species (Li2S), whichareunlikelytoforminsituconsideringthehighlyoxidativenatureofNMC811cathode.",
+    "translation": "理论上，由于阴极的高度氧化条件，CEI 在持续充电过程中预计会变厚。然而，在充电期间观察到较薄的 CEI，而在放电期间观察到较厚的 CEI。这种差异可能是由阳极到阴极的串扰引起的。在放电过程中，源自阳极侧并部分溶解在电解质中的硫物质向阴极迁移。到达阴极后，这些物质可以参与有助于 CEI 进一步增稠的反应。这也解释了为什么 CEI 含有还原硫物质 (Li2S)，考虑到 NMC811 阴极的高氧化性质，它们不太可能原位形成。"
+  },
+  "64": {
+    "page": 6,
+    "source": "FortheCEIformedintheDEEelectrolyte,asillustratedin Figure3a,theTM-OpeakisabsentintheoxygenXASTEYresults.Thisabsenceindicatesaconsistentlythickinterphasethatfullycoversthebulkcathodesignals.Moreover,nocleardifferencesareobservedatthechargedanddischargedstates. Althoughthehighlyoxidativeenvironmentduringchargingleads to increased solvent decomposition (resulting in O−C\u0002 OandC−Ospecies)onthecathodesurface,asconfirmedbyoxygen and carbon XPS (Figures S26 and S27), these changesdonotalterthe bulkinterphasecomposition.Duetothehighsolubilityofthesolventdecompositionproducts,theoxygen XASsignalsinPFYmode(FigureS28)remainessentiallyunchangedatbothchargeanddischargestates.Althoughsolventspreferentiallydecomposeonthecathodesurfacedueto DEE’s low oxidation stability, anion-derived species are alsodetectedintheCEIowingtotheadsorptionofaniononthepositivelychargedcathodesurface.38AsshowninFigure3c, the sulfur species in the DEE CEI possess high oxidation statessimilartothoseofthepristinesalt.However,nosignificantchangesinconcentrationorcompositionoccurduringchargingordischarging.Likewise,fluorineandnitrogenXASmeasurementsinPFYmode(FigureS29)revealnearlyidenticalspectraandintensitiesatchargedanddischargedstates,confirmingnegligibleanionspeciesevolutioninthe DEE-basedCEI.",
+    "translation": "对于 DEE 电解质中形成的 CEI，如图 3a 所示，氧气 XASTEY 结果中不存在 TM-Opeak。这种缺失表明完全覆盖本体阴极设计的一致厚的界面相。此外，在充电和放电状态下没有观察到明显差异。尽管充电过程中的高氧化环境导致阴极表面溶剂分解增加（导致 O−C O 和 C−O 物种），正如氧气和碳 XPS 所证实的那样（图 S26 和 S27），但这些变化不会改变整体界面组成。由于溶剂分解产物的高溶解度，氧气PFY 模式下的 XAS 信号（图 S28）在充电和放电状态下基本保持不变。尽管由于 DEE 的氧化稳定性较低，溶剂优先在阴极表面分解，但由于阴离子在带正电的阴极表面上的头吸附，在 CEI 中也检测到了阴离子衍生物质。38如图 3c 所示，DEE CEI 中的硫物质具有高氧化性与原始盐的状态类似。然而，在充电或放电过程中，浓度或成分没有发生显着变化。同样，PFY 模式下的氟和氮 XAS 测量（图 S29）显示充电和放电状态下几乎相同的光谱和强度，证实了基于 DEE 的 CEI 中可忽略不计的阴离子种类演化。"
+  },
+  "65": {
+    "page": 6,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "66": {
+    "page": 6,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "67": {
+    "page": 6,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3751",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3751"
+  },
+  "68": {
+    "page": 7,
+    "source": "■DYNAMICBREATHINGOFFSI-FORMED",
+    "translation": "■异形动态呼吸"
+  },
+  "69": {
+    "page": 7,
+    "source": "INTERPHASES",
+    "translation": "相间"
+  },
+  "70": {
+    "page": 7,
+    "source": "Interphase breathing behavior has been previously observed incarbonate-basedelectrolytes,wherethedissolutionorreoxidation oforganic interphase components,such as lithiumalkylcarbonate,resultsinchangestoSEIthicknessandcomposition.17,18Traditionally,FSI-derivedinterphaseswerebelievedtobeinorganic-richandrelativelyrigid.However,acombinationofWAXS,PDF,andXASresultsrevealsthatthe FSI-derivedinterphaseisahybridlayer-comprisingLiF/ Li2O-richcrystallineframeworksintertwinedwithS/O-richamorphousinorganicspecies.Thishybridinterphaseundergoesreversible,dynamic″breathing″throughoutelectrochemicalcycling,aphenomenonobservedinboththeSEIandCEIofFSI-basedsystems,exhibitingnotablesimilaritiesanddifferences.Sincesolventdecompositionproductsarenegligible,theobservedinterphasebreathingisprimarilydrivenbyanion-derivedspecies.",
+    "translation": "此前已在碳酸盐基电解质中观察到相间呼吸行为，其中有机相间成分（例如烷基碳酸锂）的溶解或再氧化会导致SEI厚度和成分的变化。17,18传统上，FSI衍生的相间被认为富含无机且相对刚性。然而，WAXS、PDF和XAS结果的结合表明， FSI 衍生的界面是包含 LiF/ 的混合层富含 Li2O 的晶体框架与富含 S/O 的无定形无机物质交织在一起。这种混合界面相在整个电化学循环过程中经历可逆的动态“呼吸”，这是在 bo 中观察到的现象基于 FSI 的系统的 SEI 和 CEI 表现出显着的相似性和差异。由于溶剂分解产物可以忽略不计，因此观察到的相间呼吸主要由阴离子衍生物质驱动。"
+  },
+  "71": {
+    "page": 7,
+    "source": "This“breathing”originatesfromacontinuouscompetitionbetweenthedepositionanddissolutionofFSI-derivedamorphousspecies,asillustratedinFigure4.Despitetheirlowersolubilitycomparedtosolvent-derivedcounterparts, theseamorphousinorganicsstillundergodissolution.TheintensityofamorphouspeaksinWAXSresultsreflectsthisdynamicbalance.Ascyclingprogresses,solubilitydecreases, depositionbeginstodominate,andtheamorphouspeakprogressivelystrengthenswiththeincreasingofcyclenumber. Superimposedonthislong-termtrendisacharge-statedependence:duringcharging,thehighlyreducinglithiumanodeacceleratesLiFSIdecomposition,favoringdepositionandboostingpeakintensity.Conversely,duringdischarge,theanodebecomeslessreducing,anddissolutionpredominates, weakeningthepeak.Concurrently,onthecathodeside, dissolvedamorphousspeciesmigratethroughtheelectrolyteduring discharge, reaching the cathode where they react furtherandthickentheCEIlayers.Consequently,theSEIthickensduringchargewhiletheCEIthins;duringdischarge,theSEIthins and the CEI thickens. This interplay between deposition, dissolution,andanode-to-cathodecrosstalkproducesthecharacteristicbreathingofbothinterphases.",
+    "translation": "这种“呼吸”源于 FSI 衍生的无定形物质的沉积和溶解之间的持续竞争，如图 4 所示。尽管与溶剂衍生的同类物质相比，它们的溶解度较低，但这些无定形无机物仍然处于溶解状态。WAX 结果中无定形峰的强度反映了这种动态平衡。随着循环的进行，溶解度降低，沉积开始占主导地位，并且随着循环次数的增加，非晶峰逐渐增强。在此长期趋势上叠加了电荷状态依赖性：在充电期间，高还原性锂阳极加速LiFSI分解，有利于沉积并提高峰值强度。相反，在放电过程中，阳极还原性降低，溶解占主导地位，削弱了峰值。同时，在阴极侧，溶解的非晶物质在放电过程中通过电解迁移，到达阴极，它们进一步反应并使CEI层增厚。因此，在充电期间SEI变厚，而CEI变薄；在放电期间，SEI变薄且CEI变厚。沉积、溶解和阳极到阴极串扰之间的相互作用产生了两个界面的特征呼吸。"
+  },
+  "72": {
+    "page": 7,
+    "source": "GiventhewidespreaduseofLiFSIsaltinLMBs, understandingtheroleofFSI-derivedinterphasesiscriticalforfurtherimprovingbatteryperformance.Generally,thecrystalline inorganic interphase species are believed to enhancemechanicalstrengthandinhibitdendriteformation,whereasamorphous species offer greater flexibility and better kinetics.39",
+    "translation": "鉴于 LiFSI 盐锡 LMB 的广泛使用，了解 FSI 衍生界面的作用对于进一步提高电池性能至关重要。一般来说，结晶无机界面物质被认为可以增强机械强度而不是抑制枝晶形成，而无定形物质则提供更大的灵活性和更好的动力学。 39"
+  },
+  "73": {
+    "page": 7,
+    "source": "InDEE-basedsystems,thehighsolubilityofsolventdecompositionproductsleavesonlyasmallfractionofamorphous species in the interphase and no breathing behaviorwasobserved(FigureS30).Bycontrast,thelowersolubilityandrelativestabilityofamorphousaniondecompositionproductsallowthemtoremainthedominantphaseevenafterlong-termcycling.TogetherwiththeFSI-derivedcrystallinephases(e.g.,LiF,Li2O),anion-derivedinterphaseshelpminimizesidereactionsandprotectbothelectrodes.",
+    "translation": "在基于 DEE 的系统中，溶剂分解产物的高溶解度仅在界面中留下一小部分无定形物质，并且没有呼吸观察到行为（图S30）。相比之下，无定形阴离子分解产物的较低溶解度和相对稳定性使它们即使在长期循环后仍能保持主导相。与FSI衍生的结晶相（例如LiF、Li2O）一起，阴离子衍生的界面相有助于最大限度地减少副反应并保护两个电极。"
+  },
+  "74": {
+    "page": 7,
+    "source": "Thefullimplicationofsuchsynchronizedinterphasebehavior requires further investigation. Here we discuss severalpossibleoutcomes.Onepotentialbenefitisthatthebreathingbehavior can slow down continued salt decomposition, therebycontributingtoelectrolytestabilization.Thiseffectmattersbecause earlier work showed that once FSI anions fall below acriticalconcentration,solventdecompositionaccelerates, sharplydegradingiontransportandraisingcellimpedance (FigureS31).However,thisdynamicprocessmayalsocomewithtrade-offs.Dissolvedspeciescanincreasetheviscosityoftheelectrolyte,andrepeatedredepositionmayconsumeelectrons,reducingCoulombicefficiency.Additionally,thedissolutionofamorphousspeciesmightdamagethestructuralintegrityoftheoriginalinterphases.Thenextgenerationofelectrolytesshouldthereforepreservetheadvantagesofamorphousinterphasecomponentswhilecurbingtheirliabilities.Theidealformulationwouldpromoteinsituformationofstableamorphousinorganiccompoundsthatareonlysparinglysolubleandproviderobustpassivationagainstfurtherelectrochemicalreactionsandsaltdecomposition.",
+    "translation": "这种同步相间行为的全面影响需要进一步研究。在这里，我们讨论几个可能的结果。一个潜在的好处是，呼吸行为可以减缓持续的盐分解，从而有助于电解质测试稳定。这种效应很重要，因为早期的工作表明，一旦 FSI 阴离子低于临界浓度，溶剂分解就会加速，从而急剧降低离子传输并提高细胞阻抗（图S31）。然而，这个动态过程也可能伴随着权衡。溶解的物质会增加电解质的粘度，并且重复的再沉积可能会消耗电子，降低库仑效率。此外，无定形物质的溶解可能会损害原始界面的结构完整性。因此，电解质的合成应保留无定形界面成分的优势，同时抑制其责任。理想的配方将促进稳定的无定形无机化合物的原位形成，这些化合物仅微溶，并提供针对进一步电化学反应和盐分解的稳健钝化。"
+  },
+  "75": {
+    "page": 7,
+    "source": "Insummary,basedonsynchrotronX-rayscatteringandspectroscopytechniques,weinvestigatedFSI-derivedinterphasesinfluorinatedelectrolytes.Contrarytoconventionalbelief,theFSI-derivedinterphaseisdominantwithoxygen, sulfur,nitrogenandfluorine-containingamorphousinorganicspecies.Owingtotheirpartialsolubilityinelectrolyteandthe",
+    "translation": "总之，基于同步加速器X射线散射和光谱技术，我们研究了FSI衍生的氟化电解质中间相。与传统观点相反，FSI衍生的中间相以氧、硫、氮和含氟无定形无机物为主。由于它们在电解质中的部分溶解度和"
+  },
+  "76": {
+    "page": 7,
+    "source": "Figure4.Schematicillustrationofinterphasebreathingatanodeandcathodesurface,anditspossibleformationmechanism.",
+    "translation": "图4 节点和阴极表面的相间呼吸及其可能的形成机制示意图。"
+  },
+  "77": {
+    "page": 7,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "78": {
+    "page": 7,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "79": {
+    "page": 7,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3752",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3752"
+  },
+  "80": {
+    "page": 8,
+    "source": "crosstalk, these amorphous species lead to interphase breathingduringbatterycycling.Thatis,thethicknessandcompositionoftheinterphasesgothroughreversiblechangesatchargedanddischargedstates.Particularly,theseamorphousspeciesisaccumulatedduringlithiation,resultinginthickerandmorereducedinterphasesformationontheanodeorcathodeafterlithiation.Duringthesubsequentdelithiation,partoftheinterphasescanbedissolvedbacktotheelectrolyte,thinninginterphasesafterward.Thisbehaviorwasobserved inboththe SEIandCEI.Ononehand,changesininterphasecompositionsconsumeelectrons,reducingCoulombicefficiency.Ontheotherhand,thereversibleanddynamicevolutionoftheinterphaseshelpssuppresscontinuousthickeningandslowdowntheconsumptionofsaltanions. Ourstudyhighlightstheunderexploredyetcriticalroleofamorphous inorganic species in anion-derived interphases. Thedistinctive synchronization of SEI and CEI behaviors and theirimpactonbatteryperformanceprovidevaluableinsightsfordesigningnext-generationelectrolytesandenhancingbatterydurability. ■ASSOCIATEDCONTENT * sıSupportingInformation TheSupportingInformationisavailablefreeofchargeathttps://pubs.acs.org/doi/10.1021/acsenergylett.5c01756.",
+    "translation": "串扰，这些无定形物质导致界面电池循环过程中会呼吸。也就是说，在充电和放电状态下，相间的厚度和成分会经历可逆的变化。特别是，海形物质在锂化过程中积累，导致ckerandmore减少了锂化后阳极或阴极上的界面相形成。在随后的脱锂过程中，部分界面相可以溶解回电解质，随后界面相变薄。观察到了这种行为在SEI和CEI中。一方面，相间组成的变化会消耗电子，降低库仑效率。另一方面，相间的可逆和动态演化有助于抑制连续增稠并减缓盐阴离子的消耗。我们的研究强调了无定形无机物质在阴离子衍生界面中尚未充分探索的关键作用。 SEI 和 CEI 行为的独特同步及其对电池性能的影响为设计下一代电解质和增强电池耐用性提供了宝贵的见解。 ■相关内容 * 支持信息 支持信息可在 https://pubs.acs.org/doi/10.1021/acsenergylett.5c01756 免费获取。"
+  },
+  "81": {
+    "page": 8,
+    "source": "Experimentalsection;Electrochemicalcyclingdata; XRD of SEI samples; XAS of cycled anode and cathode; EISdata;Electrolyteinformation(PDF) ■AUTHORINFORMATION CorrespondingAuthors",
+    "translation": "实验部分；电化学循环数据； SEI样品的X射线衍射；循环阳极和阴极的XAS； EIS数据；电解质信息(PDF) ■作者信息 通讯作者"
+  },
+  "82": {
+    "page": 8,
+    "source": "ShaTan−ChemistryDivision,BrookhavenNational",
+    "translation": "布鲁克海文国立沙坦化学部"
+  },
+  "83": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates;",
+    "translation": "实验室，厄普顿，纽约11973，美国；"
+  },
+  "84": {
+    "page": 8,
+    "source": "orcid.org/0000-0001-8277-893X;Email:shatan@ bnl.gov EnyuanHu−ChemistryDivision,BrookhavenNational",
+    "translation": "orcid.org/0000-0001-8277-893X；电子邮件：shatan@ bnl.gov EnyuanHu−ChemistryDivision，BrookhavenNational"
+  },
+  "85": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates;",
+    "translation": "实验室，厄普顿，纽约11973，美国；"
+  },
+  "86": {
+    "page": 8,
+    "source": "orcid.org/0000-0002-1881-4534;Email:enhu@bnl.gov",
+    "translation": "orcid.org/0000-0002-1881-4534；电子邮件：enhu@bnl.gov"
+  },
+  "87": {
+    "page": 8,
+    "source": "Authors",
+    "translation": "作者"
+  },
+  "88": {
+    "page": 8,
+    "source": "KangxuanXia−ChemistryDivision,BrookhavenNational",
+    "translation": "夏康轩−布鲁克海文国立化学研究所"
+  },
+  "89": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates NanWang−ChemistryDivision,BrookhavenNational",
+    "translation": "实验室，Upton，纽约11973，美国 NanWang−ChemistryDivision，BrookhavenNational"
+  },
+  "90": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates;",
+    "translation": "实验室，厄普顿，纽约11973，美国；"
+  },
+  "91": {
+    "page": 8,
+    "source": "orcid.org/0000-0002-2450-0689 DeanYen−ChemistryDivision,BrookhavenNational",
+    "translation": "orcid.org/0000-0002-2450-0689 DeanYen−ChemistryDivision，BrookhavenNational"
+  },
+  "92": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates ZhiaoYu−DepartmentofChemicalEngineering,Stanford",
+    "translation": "实验室，厄普顿，纽约 11973，美国 于志奥−斯坦福大学化学工程系"
+  },
+  "93": {
+    "page": 8,
+    "source": "University,Stanford,California94305,UnitedStates;",
+    "translation": "大学，斯坦福大学，加利福尼亚州94305，美国；"
+  },
+  "94": {
+    "page": 8,
+    "source": "orcid.org/0000-0001-8746-1640 MuhammadMominurRahman−ChemistryDivision,",
+    "translation": "orcid.org/0000-0001-8746-1640 MuhammadMominurRahman−ChemistryDivision，"
+  },
+  "95": {
+    "page": 8,
+    "source": "BrookhavenNationalLaboratory,Upton,NewYork11973, UnitedStates XiaoboChen−DepartmentofChemicalandPetroleum",
+    "translation": "布鲁克海文国家实验室，厄普顿，纽约 11973，美国 陈晓波−化学和石油部"
+  },
+  "96": {
+    "page": 8,
+    "source": "Engineering,UniversityofPittsburgh,Pittsburgh, Pennsylvania15261,UnitedStates YuelangChen−DepartmentofChemicalEngineering,",
+    "translation": "工程，匹兹堡大学，匹兹堡，宾夕法尼亚州 15261，美国 Yuelang Chen−化学工程系，"
+  },
+  "97": {
+    "page": 8,
+    "source": "StanfordUniversity,Stanford,California94305,United States; orcid.org/0000-0002-5249-0596 Xiao-QingYang−ChemistryDivision,BrookhavenNational",
+    "translation": "斯坦福大学，斯坦福，加利福尼亚州，94305，美国； orcid.org/0000-0002-5249-0596 小清阳−ChemistryDivision，布鲁克海文国家实验室"
+  },
+  "98": {
+    "page": 8,
+    "source": "Laboratory,Upton,NewYork11973,UnitedStates;",
+    "translation": "实验室，厄普顿，纽约11973，美国；"
+  },
+  "99": {
+    "page": 8,
+    "source": "orcid.org/0000-0002-3625-3478",
+    "translation": "orcid.org/0000-0002-3625-3478"
+  },
+  "100": {
+    "page": 8,
+    "source": "JieXiao−EnergyandEnvironmentDirectorate,Pacific",
+    "translation": "捷效-太平洋能源与环境局"
+  },
+  "101": {
+    "page": 8,
+    "source": "NorthwestNationalLaboratory,Richland,Washington 99352,UnitedStates;MaterialsScienceandEngineering Department,UniversityofWashington,Seattle,Washington 98195,UnitedStates; orcid.org/0000-0002-5520-5439 JunLiu−EnergyandEnvironmentDirectorate,Pacific",
+    "translation": "西北国家实验室，里奇兰，华盛顿 99352，美国；华盛顿大学材料科学与工程系，西雅图，华盛顿 98195，美国； orcid.org/0000-0002-5520-5439 JunLiu−EnergyandEnvironmentDirectorate，太平洋"
+  },
+  "102": {
+    "page": 8,
+    "source": "NorthwestNationalLaboratory,Richland,Washington 99352,UnitedStates;MaterialsScienceandEngineering Department,UniversityofWashington,Seattle,Washington 98195,UnitedStates; orcid.org/0000-0001-8663-7771 YiCui−DepartmentofMaterialsScienceandEngineering,",
+    "translation": "西北国家实验室，里奇兰，华盛顿 99352，美国；华盛顿大学材料科学与工程系，西雅图，华盛顿 98195，美国； orcid.org/0000-0001-8663-7771 YiCui−材料科学与工程系，"
+  },
+  "103": {
+    "page": 8,
+    "source": "StanfordUniversity,Stanford,California94305,United States;StanfordInstituteforMaterialsandEnergySciences, SLACNationalAcceleratorLaboratory,MenloPark, California94025,UnitedStates; orcid.org/0000-0002- 6103-6352 Zhenan Bao −Department of Chemical Engineering, Stanford",
+    "translation": "斯坦福大学，斯坦福，加利福尼亚州 94305，美国；斯坦福材料与能源科学研究所，SLAC 国家加速器实验室，门洛帕克，加利福尼亚州 94025，美国； orcid.org/0000-0002- 6103-6352 包哲南 - 斯坦福大学化学工程系"
+  },
+  "104": {
+    "page": 8,
+    "source": "University,Stanford,California94305,UnitedStates;",
+    "translation": "大学，斯坦福大学，加利福尼亚州94305，美国；"
+  },
+  "105": {
+    "page": 8,
+    "source": "orcid.org/0000-0002-0972-1715 Completecontactinformationisavailableat: https://pubs.acs.org/10.1021/acsenergylett.5c01756",
+    "translation": "orcid.org/0000-0002-0972-1715 完整的联系信息位于：https://pubs.acs.org/10.1021/acsenergylett.5c01756"
+  },
+  "106": {
+    "page": 8,
+    "source": "Notes Theauthorsdeclarenocompetingfinancialinterest. ■ACKNOWLEDGMENTS",
+    "translation": "注释 作者声明不存在竞争性经济利益。 ■致谢"
+  },
+  "107": {
+    "page": 8,
+    "source": "TheworkdoneatBrookhavenNationalLaboratorywassupported by the Assistant Secretary for Energy Efficiency and RenewableEnergy,VehicleTechnologyOfficeoftheUS DepartmentofEnergy(DOE)throughtheAdvancedBattery MaterialsResearch(BMR)Program,includingBattery500 Consortium under contract no. DE-SC0012704. This researchused beamlines 28-ID-2, 23-ID-2, 8-BM and 7-ID-2 (managedby the National Institute of Standards and Technology) of the NationalSynchrotronLightSourceII,aUSDOEOfficeof Science user facility operated for the DOE Office of Science by BrookhavenNationalLaboratoryundercontractno.DE- SC0012704.TEMand EDSmeasurementsusedthe resourcesof the Center for Functional Nanomaterials, a US DOE OfficeofScienceUserFacilityatBNL,undercontractno.DE- SC0012704.ThecathodeelectrodeswereprovidedbyCell Analysis,Modeling,andPrototyping(CAMP)Facilityat ArgonneNationalLaboratory.TheCAMPFacilityisfullysupportedbytheDOEVehicleTechnologiesOffice. ■REFERENCES",
+    "translation": "布鲁克海文国家实验室所做的工作得到了美国能源部 (DOE) 能源效率和可再生能源助理部长、车辆技术办公室通过先进电池材料研究 (BMR) 计划的支持，其中包括合同号为 100 的电池 500 联盟。 DE-SC0012704。这项研究使用了国家同步加速器光源 II 的光束线 28-ID-2、23-ID-2、8-BM 和 7-ID-2（由美国国家标准与技术研究所管理），美国能源部科学办公室用户设施由布鲁克海文国家实验室根据合同号 DE-SC0012704 为美国能源部科学办公室运营。TEM 和 EDS 测量使用美国能源部功能纳米材料中心的资源BNL 科学用户设施办公室，合同号 DE-SC0012704。阴极电极由阿贡国家实验室的细胞分析、建模和原型 (CAMP) 设施提供。CAMPF 设施得到 DOEV 车辆技术办公室的全力支持。 ■参考文献"
+  },
+  "108": {
+    "page": 8,
+    "source": "(1)Liu,J.;Bao,Z.;Cui,Y.;Dufek,E.J.;Goodenough,J.B.; Khalifah,P.;Li,Q.;Liaw,B.Y.;Liu,P.;Manthiram,A.;etal. Pathwaysforpracticalhigh-energylong-cyclinglithiummetalbatteries.NatureEnergy2019,4(3),180−186.",
+    "translation": "(1)刘，J.；鲍，Z.；崔，Y.；杜菲克，E.J.；古迪纳夫，J.B.； Khalifah，P.；Li，Q.；Liaw，B.Y.；Liu，P.；Manthiram，A.；等。实用高能长循环锂金属电池的途径。《自然能源》2019,4(3),180−186。"
+  },
+  "109": {
+    "page": 8,
+    "source": "(2)Xu,W.;Wang,J.;Ding,F.;Chen,X.;Nasybulin,E.;Zhang,Y.; Zhang,J.-G.Lithiummetalanodesforrechargeablebatteries.Energy Environ.Sci.2014,7(2),513−537.",
+    "translation": "(2)徐文;王J.;丁F.;陈X.;纳西布林E.;张Y.;张建国.可充电电池的锂金属阳极.能源环境.科学.2014,7(2),513−537."
+  },
+  "110": {
+    "page": 8,
+    "source": "(3)Cheng,X.-B.;Zhang,R.;Zhao,C.-Z.;Zhang,Q.TowardSafe Lithium Metal Anode in Rechargeable Batteries: A Review. Chem. Rev. 2017,117(15),10403−10473. (4)Shadike,Z.;Tan,S.;Lin,R.;Cao,X.;Hu,E.;Yang,X.-Q. Engineeringandcharacterizationofinterphasesforlithiummetalanodes.ChemicalScience2022,13(6),1547−1568.",
+    "translation": "(3)程X.-B​​.；张R.；赵C.-Z.；张Q.可充电电池中安全的锂金属阳极：综述。化学。修订版2017,117(15),10403−10473。 (4)沙迪克，Z.；谭S.；林R.；曹X.；胡E.；杨X.-Q。锂金属阳极界面工程和表征。化学科学 2022,13(6),1547−1568。"
+  },
+  "111": {
+    "page": 8,
+    "source": "(5) Xu, J. Critical Review on cathode-electrolyte Interphase Toward High-Voltage Cathodes for Li-Ion Batteries. Nano-Micro Letters 2022, 14(1),166.",
+    "translation": "(5) Xu, J. 对锂离子电池高压阴极的阴极-电解质界面的批判性评论。纳米微快报 2022, 14(1),166。"
+  },
+  "112": {
+    "page": 8,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "113": {
+    "page": 8,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "114": {
+    "page": 8,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3753",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3753"
+  },
+  "115": {
+    "page": 9,
+    "source": "(6)Cheng,X.-B.;Zhang,R.;Zhao,C.-Z.;Wei,F.;Zhang,J.-G.; Zhang,Q.AReviewofSolidElectrolyteInterphasesonLithium MetalAnode.AdvancedScience2016,3(3),1500213.",
+    "translation": "(6)程X.-B​​.；张R.；赵C.-Z.；魏F.；张J.-G.；张,Q.A锂金属阳极固体电解质界面研究进展.先进科学2016,3(3),1500213."
+  },
+  "116": {
+    "page": 9,
+    "source": "(7)Zhang,J.-G.;Xu,W.;Xiao,J.;Cao,X.;Liu,J.LithiumMetal AnodeswithNonaqueousElectrolytes.Chem.Rev.2020,120(24), 13312−13348. (8)Wang,H.;Yu,Z.;Kong,X.;Kim,S.C.;Boyle,D.T.;Qin,J.; Bao,Z.;Cui,Y.Liquidelectrolyte:Thenexusofpracticallithiummetalbatteries.Joule2022,6(3),588−616.",
+    "translation": "(7)张建国;徐文;肖建;曹X.;刘建.非水电解质锂金属阳极.Chem.Rev.2020,120(24), 13312−13348. (8)王H.；于Z.；孔X.；Kim，S.C.；Boyle，D.T.；秦J.； Bao, Z.;Cui, Y.液体电解质：实用锂金属电池的关系.Joule2022,6(3),588−616."
+  },
+  "117": {
+    "page": 9,
+    "source": "(9)Cao,X.;Jia,H.;Xu,W.;Zhang,J.-G.Review-LocalizedHigh- ConcentrationElectrolytesforLithiumBatteries.J.Electrochem.Soc. 2021,168(1),010522. (10)Ilic,S.;Lavan,S.N.;Connell,J.G.Anion-derivedcontactionpairingasaunifyingprincipleforelectrolytedesign.Chem.2024,10 (10),2987−3007.",
+    "translation": "(9)曹X.;贾H.;徐W.;张J.-G.综述-锂电池局部化高浓度电解质.J.Electrochem.Soc。 2021,168(1),010522。 (10)Ilic,S.;Lavan,S.N.;Connell,J.G.阴离子衍生接触配对作为电解质设计的统一原理.Chem.2024,10 (10),2987−3007。"
+  },
+  "118": {
+    "page": 9,
+    "source": "(11)Yamada,Y.;Yamada,A.Review-SuperconcentratedElectrolytes for Lithium Batteries. J. Electrochem. Soc. 2015, 162 (14), A2406.",
+    "translation": "(11)Yamada,Y.；Yamada,A.综述-锂电池用超浓缩电解质。 J.电化学。苏克。 2015，162（14），A2406。"
+  },
+  "119": {
+    "page": 9,
+    "source": "(12)Qian,J.;Henderson,W.A.;Xu,W.;Bhattacharya,P.; Engelhard, M.; Borodin, O.; Zhang, J.-G. High rate and stable cyclingoflithiummetalanode.Nat.Commun.2015,6(1),6362.",
+    "translation": "(12)Qian，J.；Henderson，W.A.；Xu，W.；Bhattacharya，P.；恩格哈德，M.；鲍罗丁，O.；张，J.-G。金属锂负极高倍率稳定循环.Nat.Commun.2015,6(1),6362."
+  },
+  "120": {
+    "page": 9,
+    "source": "(13) Yu, Z.; Wang, H.; Kong, X.; Huang, W.; Tsao, Y.; Mackanic, D. G.;Wang,K.;Wang,X.;Huang,W.;Choudhury,S.;etal.Moleculardesign for electrolyte solvents enabling energy-dense and long-cyclinglithiummetalbatteries.NatureEnergy2020,5(7),526−533.",
+    "translation": "(13)于Z.；王，H。孔，X。黄W.；曹，Y.； Mackanic, D. G.;Wang,K.;Wang,X.;Huang,W.;Choudhury,S.;等人。电解质溶剂的分子设计，实现能量密集和长循环的锂金属电池。NatureEnergy2020,5(7),526−533。"
+  },
+  "121": {
+    "page": 9,
+    "source": "(14) Ren, X.; Zou, L.; Cao, X.; Engelhard, M. H.; Liu, W.; Burton, S. D.;Lee,H.;Niu,C.;Matthews,B.E.;Zhu,Z.;etal.EnablingHigh- VoltageLithium-MetalBatteriesunderPracticalConditions.Joule 2019,3(7),1662−1676. (15) Cao, X.; Ren, X.; Zou, L.; Engelhard, M. H.; Huang, W.; Wang, H.;Matthews,B.E.;Lee,H.;Niu,C.;Arey,B.W.;etal.Monolithicsolid-electrolyte interphases formed in fluorinated orthoformate-basedelectrolytesminimizeLidepletionandpulverization.NatureEnergy 2019,4(9),796−805. (16) Zeng, H.; Yu, K.; Li, J.; Yuan, M.; Wang, J.; Wang, Q.; Lai, A.; Jiang,Y.;Yan,X.;Zhang,G.;etal.BeyondLiF:TailoringLi2O- DominatedSolidElectrolyteInterphaseforStableLithiumMetal Batteries.ACSNano2024,18(3),1969−1981.",
+    "translation": "(14) 任X.；邹，L.；曹X。安格哈德，M.H.；刘，W.； Burton, S. D.；Lee, H.；Niu, C.；Matthews, B.E.；Zhu, Z.；etal.Enabling High-Voltage Lithium-MetalBatteries under Practical Conditions.Joule 2019,3(7),1662−1676。 (15)曹X.;任，X。邹，L.；安格哈德，M.H.；黄W.； Wang, H.;Matthews,B.E.;Lee,H.;Niu,C.;Arey,B.W.;etal.氟化原甲酸酯基电解质中形成的整体固体电解质界面最小化Lidepletionandpulverization。NatureEnergy 2019,4(9),796−805。 (16)曾红；于，K。李，J。袁，M.；王，J。王Q。赖，A.； Jiang,Y.;Yan,X.;Zhang,G.;etal.BeyondLiF:TailoringLi2O-DominatedSolidElectrolyteInterphaseforStableLithiumMetalBatteries.ACSNano2024,18(3),1969−1981."
+  },
+  "122": {
+    "page": 9,
+    "source": "(17) Feng, G.; Jia, H.; Shi, Y.; Yang, X.; Liang, Y.; Engelhard, M. H.; Zhang,Y.;Yang,C.;Xu,K.;Yao,Y.;etal.Imagingsolid-electrolyteinterphasedynamicsusingoperandoreflectioninterferencemicroscopy.Nat.Nanotechnol2023,18(7),780−789.",
+    "translation": "(17)冯，G.；贾，H。石，Y。杨X。梁，Y。安格哈德，M.H.；张，Y.；杨，C.；徐，K.；姚，Y.；等人。使用操作反射干涉显微镜对固体电解质界面动力学进行成像。Nat.Nanotechnol2023,18(7),780−789。"
+  },
+  "123": {
+    "page": 9,
+    "source": "(18) Liu, T.; Lin, L.; Bi, X.; Tian, L.; Yang, K.; Liu, J.; Li, M.; Chen, Z.;Lu,J.;Amine,K.;etal.InsituquantificationofinterphasialchemistryinLi-ionbattery.Nat.Nanotechnol2019,14(1),50−56.",
+    "translation": "(18)刘T.；林，L。毕，X。田，L.；杨，K。刘，J。李，M。 Chen, Z.;Lu, J.;Amine, K.;etal.Insituquantification of interphasechemistry in Li-ionbattery.Nat.Nanotechnol2019,14(1),50−56."
+  },
+  "124": {
+    "page": 9,
+    "source": "(19)Hobold,G.M.;Wang,C.;Steinberg,K.;Li,Y.;Gallant,B.M. Highlithiumoxideprevalenceinthelithiumsolid-electrolyteinterphaseforhighCoulombicefficiency.NatureEnergy2024,9 (5),580−591.",
+    "translation": "(19)Hobold，G.M.；Wang，C.；Steinberg，K.；Li，Y.；Gallant，B.M.锂固体电解质界面中存在高氧化锂，可实现高库仑效率。Nature Energy2024,9 (5),580−591。"
+  },
+  "125": {
+    "page": 9,
+    "source": "(20) Song, Y.; Wang, L.; Sheng, L.; Ren, D.; Liang, H.; Li, Y.; Wang, A.; Zhang, H.; Xu, H.; He, X. The significance of mitigating crosstalkinlithium-ionbatteries:areview.EnergyEnviron.Sci.2023,16(5), 1943−1963. (21)Kim,M.;Yang,Z.;Trask,S.E.;Bloom,I.Understandingthe EffectofCathodeCompositionontheInterfaceandCrosstalkin NMC/SiFullCells.ACSAppl.Mater.Interfaces2022,14(13), 15103−15111. (22)Yu,Z.;Rudnicki,P.E.;Zhang,Z.;Huang,Z.;Celik,H.; Oyakhire,S.T.;Chen,Y.;Kong,X.;Kim,S.C.;Xiao,X.;etal. Rationalsolventmoleculetuningforhigh-performancelithiummetalbatteryelectrolytes.NatureEnergy2022,7(1),94−106.",
+    "translation": "(20)宋Y.；王L.；盛L.；任，D.；梁，H。李，Y。王，A。张，H。徐，H。 He, X. 减轻锂离子电池串扰的意义：areview.EnergyEnviron.Sci.2023,16(5), 1943−1963。 (21)Kim,M.；Yang,Z.；Trask,S.E.；Bloom,I.了解 NMC/SiFullCells 中阴极成分对界面和串扰的影响.ACSAppl.Mater.Interfaces2022,14(13), 15103−15111。 (22)于，Z.；鲁德尼基，P.E.；张，Z.；黄，Z.；塞利克，H.； Oyakhire，S.T.；Chen，Y.；Kong，X.；Kim，S.C.；Xiao，X.；等。高性能锂金属电池电解质的合理溶剂分子调节。Nature Energy2022,7(1),94−106。"
+  },
+  "126": {
+    "page": 9,
+    "source": "(23) Tan, S.; Kim, J.-M.; Corrao, A.; Ghose, S.; Zhong, H.; Rui, N.; Wang, X.; Senanayake, S.; Polzin, B. J.; Khalifah, P.; et al. UnravellingtheconvolutedanddynamicinterphasialmechanismsonLimetalanodes.Nat.Nanotechnol.2023,18(3),243−249.",
+    "translation": "(23)谭S.；金，J.-M.；科拉奥，A.；戈斯，S.；钟H.；瑞，N.；王X；塞纳纳亚克，S.；波尔津，B.J.；哈利法，P.；等人。揭示锂金属阳极的复杂动态界面机制.Nat.Nanotechnol.2023,18(3),243−249."
+  },
+  "127": {
+    "page": 9,
+    "source": "(24)Shadike,Z.;Lee,H.;Borodin,O.;Cao,X.;Fan,X.;Wang,X.; Lin, R.; Bak, S.-M.; Ghose, S.; Xu, K.; et al. Identification of LiH andnanocrystalline LiF in the solid-electrolyte interphase of lithium metalanodes.Nat.Nanotechnol.2021,16(5),549−554.",
+    "translation": "(24)沙迪克，Z.；李，H.；鲍罗丁，O.；曹，X.；范X.；王X.；林，R。巴克，S.-M.；戈斯，S.；徐K.；等人。锂金属阳极固体电解质界面中LiH和纳米晶LiF的识别。Nat.Nanotechnol.2021,16(5),549−554。"
+  },
+  "128": {
+    "page": 9,
+    "source": "(25)Tan,S.;Kuai,D.;Yu,Z.;Perez-Beltran,S.;Rahman,M.M.; Xia, K.; Wang, N.; Chen, Y.; Yang, X.-Q.; Xiao, J.; et al. Evolution and InterplayofLithiumMetalInterphaseComponentsRevealedby ExperimentalandTheoreticalStudies.J.Am.Chem.Soc.2024,146 (17),11711−11718.",
+    "translation": "(25)Tan，S.；Kuai，D.；Yu，Z.；Perez-Beltran，S.；Rahman，M.M.；夏K.；王，N。陈，Y。杨X.-Q.；肖，J。等人。实验和理论研究揭示的锂金属相间成分的演化和相互作用。J.Am.Chem.Soc.2024,146 (17),11711−11718。"
+  },
+  "129": {
+    "page": 9,
+    "source": "(26) Terban, M. W.; Billinge, S. J. L. Structural Analysis of Molecular Materials Using the Pair Distribution Function. Chem. Rev. 2022, 122 (1),1208−1272.",
+    "translation": "(26) 特班，M.W.； Billinge, S. J. L. 使用对分布函数进行分子材料结构分析。化学。 2022 年修订版，122 (1),1208−1272。"
+  },
+  "130": {
+    "page": 9,
+    "source": "(27)Wang,X.;Tan,S.;Yang,X.-Q.;Hu,E.Pairdistributionfunctionanalysis:Fundamentalsandapplicationtobatterymaterials. ChinesePhysicsB2020,29(2),028802.",
+    "translation": "(27)王X.；谭S.；杨X.-Q.；胡E.配对分布函数分析：电池材料的基础及其应用。中国物理学B2020,29(2),028802."
+  },
+  "131": {
+    "page": 9,
+    "source": "(28)Sayavong,P.;Zhang,W.;Oyakhire,S.T.;Boyle,D.T.;Chen, Y.; Kim, S. C.; Vilá, R. A.; Holmes, S. E.; Kim, M. S.; Bent, S. F.; et al. DissolutionoftheSolidElectrolyteInterphaseandItsEffectson LithiumMetalAnodeCyclability.J.Am.Chem.Soc.2023,145(22), 12342−12350. (29) Xu, G.; Li, J.; Wang, C.; Du,X.; Lu, D.; Xie, B.; Wang, X.; Lu, C.;Liu,H.;Dong,S.;etal.TheFormation/Decomposition EquilibriumofLiHanditsContributiononAnodeFailurein PracticalLithiumMetalBatteries.Angew.Chem.,Int.Ed.2021,60 (14),7770−7776.",
+    "translation": "(28)Sayavong，P.；Zhang，W.；Oyakhire，S.T.；Boyle，D.T.；Chen，Y.；金，S.C.；维拉，R.A.；霍姆斯，S.E.；金，M.S.；本特，SF；等人。固体电解质界面的溶解及其对锂金属阳极循环性的影响.J.Am.Chem.Soc.2023,145(22),12342−12350。 (29)徐G.；李，J。王，C.；杜X。卢，D。谢B.；王X； Lu, C.;Liu,H.;Dong,S.;etal.TheFormation/Decomposition EquilibriumofLiHanditsContributiononAnodeFailurein PracticalLithiumMetalBatteries.Angew.Chem.,Int.Ed.2021,60 (14),7770−7776."
+  },
+  "132": {
+    "page": 9,
+    "source": "(30) Yu, W.; Lin, K.-Y.; Boyle, D. T.; Tang, M. T.; Cui, Y.; Chen, Y.; Yu,Z.;Xu,R.;Lin,Y.;Feng,G.;etal.Electrochemicalformationofbis(fluorosulfonyl)imide-derivedsolid-electrolyteinterphaseatLimetalpotential.Nat.Chem.2025,17(2),246−255.",
+    "translation": "(30)余W.；林，K.-Y.；博伊尔，D.T.；唐，M.T.；崔，Y。陈，Y。 Yu, Z.;Xu,R.;Lin,Y.;Feng,G.;etal.Electrochemicalformation of bis(氟磺酰基)酰亚胺衍生的固体电解质界面在Limetalpotial.Nat.Chem.2025,17(2),246−255."
+  },
+  "133": {
+    "page": 9,
+    "source": "(31)Cron,B.R.;Sheik,C.S.; Kafantaris,F.-C. A.;Druschel, G.K.; Seewald,J.S.;German,C.R.;Dick,G.J.;Breier,J.A.,Jr.;Toner,B. M.DynamicBiogeochemistryoftheParticulateSulfurPoolina BuoyantDeep-SeaHydrothermalPlume.ACSEarthandSpace Chemistry2020,4(2),168−182.",
+    "translation": "(31)克罗恩，B.R.；谢赫，C.S.；卡凡塔里斯，F.-C。 A.；德鲁舍尔，G.K.； Seewald，J.S.；German，C.R.；Dick，G.J.；Breier，J.A.，Jr.；Toner，B. M.颗粒硫池浮力深海热液羽流的动态生物地球化学。ACSEarthandSpace Chemistry2020,4(2),168−182。"
+  },
+  "134": {
+    "page": 9,
+    "source": "(32)Pickering,I.J.;Barney,M.;Cotelesage,J.J.H.;Vogt,L.; Pushie,M.J.;Nissan,A.;Prince,R.C.;George,G.N.Chemical Sensitivityof theSulfurK-EdgeX-rayAbsorptionSpectraof Organic Disulfides.J.Phys.Chem.A2016,120(37),7279−7286.",
+    "translation": "(32)皮克林，I.J.；巴尼，M.；科特莱萨奇，J.J.H.；沃格特，L.； Pushie，M.J.；Nissan，A.；Prince，R.C.；George，G.N.有机二硫化物硫 K 边 X 射线吸收光谱的化学敏感性。J.Phys.Chem.A2016,120(37),7279−7286。"
+  },
+  "135": {
+    "page": 9,
+    "source": "(33)Bak,S.-M.;Shadike,Z.;Lin,R.;Yu,X.;Yang,X.-Q.Insitu/ operandosynchrotron-basedX-raytechniquesforlithium-ionbatteryresearch.NPGAsiaMaterials2018,10(7),563−580.",
+    "translation": "(33)Bak,S.-M.;Shadike,Z.;Lin,R.;Yu,X.;Yang,X.-Q.Insitu/operandosynchrotron-basedX-raytechniquesforlithium-ionbatteryresearch.NPGAsiaMaterials2018,10(7),563−580."
+  },
+  "136": {
+    "page": 9,
+    "source": "(34)Hasa,I.;Haregewoin,A.M.;Zhang,L.;Tsai,W.Y.;Guo,J.; Veith, G. M.; Ross, P. N.; Kostecki, R. Electrochemical Reactivity and PassivationofSiliconThin-FilmElectrodesinOrganicCarbonate Electrolytes.ACSAppl.Mater.Interfaces2020,12(36),40879− 40890. (35)Zhuo,Z.;Lu,P.;Delacourt,C.;Qiao,R.;Xu,K.;Pan,F.; Harris,S.J.;Yang,W.Breathingandoscillatinggrowthofsolidelectrolyte-interphaseuponelectrochemicalcycling.Chem.Commun. (Camb)2018,54(7),814−817.",
+    "translation": "(34)Hasa，I.；Haregewoin，A.M.；Zhang，L.；Tsai，W.Y.；Guo，J.； Veith，G.M.；罗斯，P.N.； Kostecki, R.有机碳酸盐电解质中硅薄膜电极的电化学反应性和钝化.ACSAppl.Mater.Interfaces2020,12(36),40879− 40890。 (35)Zhuo,Z.;Lu,P.;Delacourt,C.;Qiao,R.;Xu,K.;Pan,F.;哈里斯，S.J.；杨，W.电化学循环中固体电解质界面的呼吸和振荡生长。化学通讯。 （剑桥）2018，54（7），814−817。"
+  },
+  "137": {
+    "page": 9,
+    "source": "(36)Guo,X.;Du,X.;Nicolosi,V.;Zhang,B.;Zhu,Y.Tailoring BreathingBehaviorofSolidElectrolyteInterphasesUnraveledby CryogenicTransmissionElectronMicroscopy.Adv.EnergyMater. 2023,13(21),2300240. (37)Ren,X.;Gao,P.;Zou,L.;Jiao,S.;Cao,X.;Zhang,X.;Jia,H.; Engelhard,M.H.;Matthews,B.E.;Wu,H.;etal.Roleofinnersolvationsheathwithinsalt-solventcomplexesintailoringelectrode/ electrolyte interphases for lithium metal batteries. Proc. Natl. Acad. Sci. U.S.A.2020,117(46),28603−28613.",
+    "translation": "(36)Guo，X.；Du，X.；Nicolosi，V.；Zhang，B.；Zhu，Y.Tailoring BreathingBehavior of SolidElectrolyte Interphases Unravelled by Cryogenic Transmission Electro Microscopy.Adv.EnergyMater。 2023,13(21),2300240。 (37)任X.；高P.；邹L.；焦S.；曹X.；张X.；贾H.； Engelhard，M.H.；Matthews，B.E.；Wu，H.；等人。盐溶剂复合物中内部溶剂化鞘在锂金属电池电极/电解质界面中的作用。过程。国家。阿卡德。科学。美国2020,117(46),28603−28613。"
+  },
+  "138": {
+    "page": 9,
+    "source": "(38) Xiao, J.; Adelstein, N.; Bi, Y.; Bian, W.; Cabana, J.; Cobb, C. L.; Cui,Y.;Dillon,S.J.;Doeff,M.M.;Islam,S.M.;etal.Assessingcathode-electrolyteinterphasesinbatteries.NatureEnergy2024,9 (12),1463−1473.",
+    "translation": "(38)肖杰；阿德尔斯坦，N.；毕，Y。卞W。卡巴纳，J.；科布，C.L.； Cui，Y.；Dillon，S.J.；Doeff，M.M.；Islam，S.M.；等人。评估电池中的阴极电解质间相。NatureEnergy2024，9（12），1463−1473。"
+  },
+  "139": {
+    "page": 9,
+    "source": "(39)Wan,H.;Xu,J.;Wang,C.Designingelectrolytesandinterphasesforhigh-energylithiumbatteries.NatureReviews Chemistry2024,8(1),30−44.",
+    "translation": "(39)Wan, H.;Xu,J.;Wang,C.Designing electrolytesand interphases for high-energylithiumbatteries.Nature Reviews Chemistry2024,8(1),30−44."
+  },
+  "140": {
+    "page": 9,
+    "source": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp Letter",
+    "translation": "ACSEnergyLettershttp://pubs.acs.org/journal/aelccp 信件"
+  },
+  "141": {
+    "page": 9,
+    "source": "https://doi.org/10.1021/acsenergylett.5c01756",
+    "translation": "https://doi.org/10.1021/acsenergylett.5c01756"
+  },
+  "142": {
+    "page": 9,
+    "source": "ACSEnergyLett.2025,10,3746−3754 3754",
+    "translation": "ACSEnergyLett.2025,10,3746−3754 3754"
+  }
+}

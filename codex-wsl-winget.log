@@ -1,0 +1,31 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20260707125109
+用户名: AAAAE\14725
+RunAs 用户: AAAAE\14725
+配置名称: 
+计算机: AAAAE (Microsoft Windows NT 10.0.26200.0)
+主机应用程序: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -Command Stop-Process -Id 20724 -Force -ErrorAction SilentlyContinue; Start-Transcript -Path 'D:\Claude Code WorkField\Codex-work-feild\codex-wsl-winget.log' -Force; winget install Microsoft.WSL --accept-package-agreements --accept-source-agreements; wsl.exe --status; Stop-Transcript; Read-Host '完成后按回车关闭窗口'
+进程 ID: 26752
+PSVersion: 5.1.26100.8457
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8457
+BuildVersion: 10.0.26100.8457
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+已启动脚本，输出文件为 D:\Claude Code WorkField\Codex-work-feild\codex-wsl-winget.log
+已已找找到到 适适用用于于 Linux 的的 Windows 子子系系统统 [Microsoft.WSL] 版版本本 2.7.10
+此此应应用用程程序序由由其其所所有有者者授授权权给给你你。。
+Microsoft 对对第第三三方方程程序序包包概概不不负负责责，，也也不不向向第第三三方方程程序序包包授授予予任任何何许许可可证证。。
+已已成成功功验验证证安安装装程程序序哈哈希希
+正正在在启启动动程程序序包包安安装装...
+  ██████████▌                     35%
+  ██████████▌                     35%未未安安装装适适用用于于 Linux 的的 Windows 子子系系统统。。可可通通过过运运行行 ““wsl.exe --install”” 进进行行安安装装。。
+有有关关详详细细信信息息，，请请访访问问 https://aka.ms/wslinstall
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20260707125255
+**********************
