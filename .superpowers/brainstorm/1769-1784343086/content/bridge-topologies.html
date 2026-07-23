@@ -1,0 +1,43 @@
+<h2>Ti bridge 与样品的位置关系</h2>
+<p class="subtitle">请选择更接近你想要实现的装配方式</p>
+
+<div class="cards">
+  <div class="card" data-choice="supported" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <svg viewBox="0 0 540 210" role="img" aria-label="方案 A：连续钛桥承受跨距，样品胶粘在桥颈上方">
+        <title>方案 A：连续钛桥承受跨距，样品胶粘在桥颈上方</title>
+        <rect x="45" y="66" width="126" height="86" fill="var(--muted)" stroke="var(--border)"/>
+        <rect x="369" y="66" width="126" height="86" fill="var(--muted)" stroke="var(--border)"/>
+        <path d="M85 108 H211 Q226 108 226 94 H314 Q314 108 329 108 H455 V122 H329 Q314 122 314 136 H226 Q226 122 211 122 H85 Z" fill="var(--secondary)" stroke="var(--foreground)" stroke-width="2"/>
+        <rect x="246" y="82" width="48" height="18" fill="var(--viz-series-1)" stroke="var(--foreground)"/>
+        <line x1="171" y1="174" x2="369" y2="174" stroke="var(--foreground)" stroke-width="2"/>
+        <path d="M171 174 l10 -5 v10 z M369 174 l-10 -5 v10 z" fill="var(--foreground)"/>
+        <text x="270" y="198" text-anchor="middle" fill="var(--foreground)">CS120 端间跨距 2.5 mm</text>
+        <text x="270" y="75" text-anchor="middle" fill="var(--foreground)">CsV₃Sb₅（黑胶粘在 Ti 桥颈上）</text>
+        <text x="108" y="113" text-anchor="middle" fill="var(--foreground)">左样品座</text>
+        <text x="432" y="113" text-anchor="middle" fill="var(--foreground)">右样品座</text>
+        <text x="270" y="146" text-anchor="middle" fill="var(--foreground)">连续 Ti bridge</text>
+      </svg>
+    </div>
+    <div class="card-body"><h3>A · 支撑式桥</h3><p>Ti bridge 连续跨过 2.5 mm；样品贴在中部，桥的应变与胶层传给样品。</p></div>
+  </div>
+  <div class="card" data-choice="direct" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <svg viewBox="0 0 540 210" role="img" aria-label="方案 B：样品自身跨过间隙，钛片只作为两端粘接夹持台">
+        <title>方案 B：样品自身跨过间隙，钛片只作为两端粘接夹持台</title>
+        <rect x="45" y="66" width="126" height="86" fill="var(--muted)" stroke="var(--border)"/>
+        <rect x="369" y="66" width="126" height="86" fill="var(--muted)" stroke="var(--border)"/>
+        <rect x="110" y="105" width="100" height="22" fill="var(--secondary)" stroke="var(--foreground)"/>
+        <rect x="330" y="105" width="100" height="22" fill="var(--secondary)" stroke="var(--foreground)"/>
+        <rect x="210" y="109" width="120" height="14" fill="var(--viz-series-1)" stroke="var(--foreground)"/>
+        <line x1="171" y1="174" x2="369" y2="174" stroke="var(--foreground)" stroke-width="2"/>
+        <path d="M171 174 l10 -5 v10 z M369 174 l-10 -5 v10 z" fill="var(--foreground)"/>
+        <text x="270" y="198" text-anchor="middle" fill="var(--foreground)">CS120 端间跨距 2.5 mm</text>
+        <text x="270" y="97" text-anchor="middle" fill="var(--foreground)">CsV₃Sb₅ 自身跨越间隙</text>
+        <text x="158" y="145" text-anchor="middle" fill="var(--foreground)">Ti 粘接台</text>
+        <text x="382" y="145" text-anchor="middle" fill="var(--foreground)">Ti 粘接台</text>
+      </svg>
+    </div>
+    <div class="card-body"><h3>B · 直接跨距</h3><p>样品本身跨越两端；Ti 只提供粘接台。此方案需要样品有效长度接近 2.5 mm。</p></div>
+  </div>
+</div>

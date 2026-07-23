@@ -1,0 +1,66 @@
+<h2>30-80 个图标时，花瓣怎么承载？</h2>
+<p class="subtitle">目标是保持桌面干净，同时展开后还能快速找到东西。</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:220px;position:relative;background:#edf2f4;border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:50%;top:50%;width:56px;height:56px;margin-left:-28px;margin-top:-28px;border-radius:18px;background:#17191d;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin-left:-32px;margin-top:-100px;border-radius:18px;background:#2f80ed;color:white;font-size:11px;display:flex;align-items:center;justify-content:center;">Work</div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin-left:56px;margin-top:-54px;border-radius:18px;background:#27ae60;color:white;font-size:11px;display:flex;align-items:center;justify-content:center;">Files</div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin-left:38px;margin-top:44px;border-radius:18px;background:#f2994a;color:white;font-size:11px;display:flex;align-items:center;justify-content:center;">Apps</div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin-left:-102px;margin-top:44px;border-radius:18px;background:#9b51e0;color:white;font-size:11px;display:flex;align-items:center;justify-content:center;">Temp</div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin-left:-120px;margin-top:-54px;border-radius:18px;background:#eb5757;color:white;font-size:11px;display:flex;align-items:center;justify-content:center;">Media</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 分类花瓣</h3>
+      <p>第一层展开 5-7 个分类，再进入分类看文件。最适合 30-80 个图标。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:220px;position:relative;background:#edf2f4;border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:50%;top:50%;width:50px;height:50px;margin-left:-25px;margin-top:-25px;border-radius:17px;background:#17191d;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:170px;height:170px;margin-left:-85px;margin-top:-85px;border:1px dashed rgba(23,25,29,.18);border-radius:50%;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:116px;height:116px;margin-left:-58px;margin-top:-58px;border:1px dashed rgba(23,25,29,.18);border-radius:50%;"></div>
+        <div style="position:absolute;left:140px;top:24px;width:24px;height:24px;background:#2f80ed;border-radius:8px;"></div>
+        <div style="position:absolute;left:188px;top:54px;width:24px;height:24px;background:#27ae60;border-radius:8px;"></div>
+        <div style="position:absolute;left:203px;top:114px;width:24px;height:24px;background:#f2994a;border-radius:8px;"></div>
+        <div style="position:absolute;left:160px;top:168px;width:24px;height:24px;background:#9b51e0;border-radius:8px;"></div>
+        <div style="position:absolute;left:88px;top:166px;width:24px;height:24px;background:#eb5757;border-radius:8px;"></div>
+        <div style="position:absolute;left:42px;top:112px;width:24px;height:24px;background:#56ccf2;border-radius:8px;"></div>
+        <div style="position:absolute;left:58px;top:50px;width:24px;height:24px;background:#333;border-radius:8px;"></div>
+        <div style="position:absolute;left:132px;top:72px;width:20px;height:20px;background:#828282;border-radius:7px;"></div>
+        <div style="position:absolute;left:162px;top:104px;width:20px;height:20px;background:#6fcf97;border-radius:7px;"></div>
+        <div style="position:absolute;left:112px;top:132px;width:20px;height:20px;background:#bb6bd9;border-radius:7px;"></div>
+        <div style="position:absolute;left:94px;top:92px;width:20px;height:20px;background:#f2c94c;border-radius:7px;"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 螺旋星盘</h3>
+      <p>所有项目围绕入口按最近使用/类型排布。很酷，但文件多时精确点击会变难。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:220px;position:relative;background:#edf2f4;border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:28px;bottom:22px;width:54px;height:54px;border-radius:18px;background:#17191d;"></div>
+        <div style="position:absolute;left:100px;bottom:22px;width:198px;height:156px;border-radius:14px;background:rgba(255,255,255,.94);box-shadow:0 14px 36px rgba(22,28,34,.16);padding:14px;">
+          <div style="height:26px;background:#eef2f6;border-radius:8px;margin-bottom:12px;"></div>
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:9px;">
+            <span style="height:24px;background:#2f80ed;border-radius:8px;"></span><span style="height:24px;background:#27ae60;border-radius:8px;"></span><span style="height:24px;background:#f2994a;border-radius:8px;"></span><span style="height:24px;background:#9b51e0;border-radius:8px;"></span><span style="height:24px;background:#eb5757;border-radius:8px;"></span>
+            <span style="height:24px;background:#56ccf2;border-radius:8px;"></span><span style="height:24px;background:#333;border-radius:8px;"></span><span style="height:24px;background:#828282;border-radius:8px;"></span><span style="height:24px;background:#6fcf97;border-radius:8px;"></span><span style="height:24px;background:#bb6bd9;border-radius:8px;"></span>
+            <span style="height:24px;background:#f2c94c;border-radius:8px;"></span><span style="height:24px;background:#bdbdbd;border-radius:8px;"></span><span style="height:24px;background:#2d9cdb;border-radius:8px;"></span><span style="height:24px;background:#219653;border-radius:8px;"></span><span style="height:24px;background:#e0e0e0;border-radius:8px;"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C. 花瓣入口 + 面板库</h3>
+      <p>靠近先开花瓣快捷项，再进入完整面板。最实用，但新颖感会弱一点。</p>
+    </div>
+  </div>
+</div>

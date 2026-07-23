@@ -1,0 +1,5 @@
+{"type":"owner-pid-invalid","pid":1,"reason":"dead at startup"}
+{"type":"server-started","port":59888,"host":"127.0.0.1","url_host":"localhost","url":"http://localhost:59888","screen_dir":"D:\\Claude Code WorkField\\Codex-work-feild\\.superpowers\\brainstorm\\1769-1784343086\\content","state_dir":"D:\\Claude Code WorkField\\Codex-work-feild\\.superpowers\\brainstorm\\1769-1784343086\\state"}
+{"type":"screen-added","file":"D:\\Claude Code WorkField\\Codex-work-feild\\.superpowers\\brainstorm\\1769-1784343086\\content\\bridge-topologies.html"}
+{"type":"screen-added","file":"D:\\Claude Code WorkField\\Codex-work-feild\\.superpowers\\brainstorm\\1769-1784343086\\content\\waiting-1.html"}
+{"type":"server-stopped","reason":"idle timeout"}

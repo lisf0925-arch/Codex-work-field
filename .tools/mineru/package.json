@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "mineru-open-api": "^0.5.9"
+  }
+}

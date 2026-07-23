@@ -1,0 +1,68 @@
+<style>
+  .dock-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+  .dock-card { cursor:pointer; overflow:hidden; border:1px solid rgba(26,43,54,.12); border-radius:8px; background:#fff; transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease; }
+  .dock-card:hover { transform:translateY(-3px); box-shadow:0 14px 30px rgba(25,40,51,.12); }
+  .dock-card.selected { border-color:#147d91; box-shadow:0 0 0 2px rgba(20,125,145,.14); }
+  .desktop { width:100%; height:250px; position:relative; overflow:hidden; background:linear-gradient(145deg,#dfe9ed 0%,#edf3f4 46%,#eee9e4 100%); }
+  .desktop::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(41,72,84,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(41,72,84,.045) 1px,transparent 1px); background-size:22px 22px; }
+  .taskbar { position:absolute; left:0; right:0; bottom:0; height:20px; background:rgba(245,248,249,.88); border-top:1px solid rgba(53,75,84,.09); }
+  .dock { position:absolute; left:50%; bottom:30px; transform:translateX(-50%); display:grid; grid-template-columns:repeat(8,34px); align-items:center; justify-content:center; gap:6px; z-index:2; }
+  .app { width:34px; height:34px; display:grid; place-items:center; position:relative; color:#fff; box-shadow:0 6px 13px rgba(29,49,60,.15); }
+  .app::before { content:''; width:13px; height:13px; border:2px solid currentColor; border-radius:3px; }
+  .app::after { content:''; position:absolute; width:4px; height:4px; border-radius:50%; background:#167b8f; bottom:-7px; opacity:0; }
+  .app.running::after { opacity:1; }
+  .app:nth-child(1) { background:#2c69ba; }
+  .app:nth-child(2) { background:#19917f; }
+  .app:nth-child(3) { background:#d5554a; }
+  .app:nth-child(4) { background:#2b3036; }
+  .app:nth-child(5) { background:#b98627; }
+  .app:nth-child(6) { background:#5f57a7; }
+  .app:nth-child(7) { background:#347e9d; }
+  .app:nth-child(8) { background:#e7ecee; color:#61717b; }
+  .copy { padding:16px 17px 18px; }
+  .copy h3 { margin:0 0 7px; font-size:16px; }
+  .copy p { margin:0; color:#697582; font-size:13px; line-height:1.55; }
+  .badge { display:inline-flex; margin-top:12px; padding:4px 8px; border-radius:4px; font-size:11px; font-weight:650; color:#216b77; background:#e5f2f4; }
+
+  .continuous .dock { padding:10px 12px 13px; border-radius:8px; background:rgba(255,255,255,.66); border:1px solid rgba(255,255,255,.86); box-shadow:0 13px 30px rgba(38,64,77,.16),inset 0 0 0 1px rgba(43,67,78,.06); backdrop-filter:blur(14px); }
+  .continuous .app { border-radius:7px; }
+
+  .islands .dock { gap:9px; }
+  .islands .app { border-radius:10px; border:1px solid rgba(255,255,255,.76); box-shadow:0 8px 17px rgba(30,52,62,.18); }
+  .islands .dock::before { content:''; position:absolute; left:4px; right:4px; bottom:-10px; height:2px; border-radius:2px; background:rgba(31,78,91,.14); }
+
+  .recessed .dock { bottom:20px; padding:10px 15px 17px; border-radius:12px 12px 0 0; background:rgba(33,47,55,.84); border:1px solid rgba(255,255,255,.2); border-bottom:0; box-shadow:0 -9px 28px rgba(29,47,57,.18); backdrop-filter:blur(15px); }
+  .recessed .app { border-radius:8px; box-shadow:none; }
+  .recessed .app::after { background:#d9f4f4; }
+
+  @media(max-width:900px){ .dock-options{grid-template-columns:1fr}.desktop{height:230px} }
+</style>
+
+<h2>底部 1×8 栏目条采用哪种外形？</h2>
+<p class="subtitle">三种方案都会自动吸附到屏幕底部中央，并在全屏时隐藏。</p>
+
+<div class="dock-options">
+  <div class="dock-card continuous" data-choice="a" onclick="toggleSelect(this)">
+    <div class="desktop">
+      <div class="dock"><span class="app running"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span></div>
+      <div class="taskbar"></div>
+    </div>
+    <div class="copy"><h3>A. 连续玻璃条</h3><p>八个图标共享一块薄玻璃底板，结构稳定，和收纳中心的亚克力材质最统一。</p><span class="badge">我的推荐</span></div>
+  </div>
+
+  <div class="dock-card islands" data-choice="b" onclick="toggleSelect(this)">
+    <div class="desktop">
+      <div class="dock"><span class="app running"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span></div>
+      <div class="taskbar"></div>
+    </div>
+    <div class="copy"><h3>B. 独立浮岛</h3><p>每个软件都是独立悬浮方块，整体更轻，也更有新鲜感，但视觉节奏更活跃。</p><span class="badge">最轻盈</span></div>
+  </div>
+
+  <div class="dock-card recessed" data-choice="c" onclick="toggleSelect(this)">
+    <div class="desktop">
+      <div class="dock"><span class="app running"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span><span class="app running"></span><span class="app"></span><span class="app"></span></div>
+      <div class="taskbar"></div>
+    </div>
+    <div class="copy"><h3>C. 沉入式托盘</h3><p>栏目条像从屏幕边缘抽出，边界明确、稳定感最强，与 Windows 任务栏区分也最明显。</p><span class="badge">最有装置感</span></div>
+  </div>
+</div>

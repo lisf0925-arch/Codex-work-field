@@ -1,0 +1,57 @@
+<h2>展开方式选哪种气质？</h2>
+<p class="subtitle">假设桌面只剩一个小入口，鼠标靠近后展开桌面内容。先选交互感觉，不选最终视觉。</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:210px;position:relative;background:linear-gradient(135deg,#eef2f6,#cfd8df);border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:16px;top:16px;font-size:11px;color:#5c6973;">Desktop</div>
+        <div style="position:absolute;left:18px;bottom:18px;width:48px;height:48px;border-radius:14px;background:#17191d;box-shadow:0 10px 24px rgba(0,0,0,.25);"></div>
+        <div style="position:absolute;left:78px;bottom:18px;width:190px;height:132px;border-radius:10px;background:rgba(255,255,255,.9);box-shadow:0 14px 36px rgba(22,28,34,.18);display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:18px;">
+          <span style="background:#2f80ed;border-radius:8px;"></span><span style="background:#27ae60;border-radius:8px;"></span><span style="background:#f2994a;border-radius:8px;"></span><span style="background:#9b51e0;border-radius:8px;"></span>
+          <span style="background:#eb5757;border-radius:8px;"></span><span style="background:#56ccf2;border-radius:8px;"></span><span style="background:#bdbdbd;border-radius:8px;"></span><span style="background:#333;border-radius:8px;"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. 角落抽屉</h3>
+      <p>小入口固定在角落，靠近后向屏幕内侧展开。稳定、安静，不抢桌面中心。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:210px;position:relative;background:linear-gradient(135deg,#eef2f6,#cfd8df);border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:16px;top:16px;font-size:11px;color:#5c6973;">Desktop</div>
+        <div style="position:absolute;right:20px;top:72px;width:42px;height:78px;border-radius:22px;background:#17191d;box-shadow:0 10px 24px rgba(0,0,0,.25);"></div>
+        <div style="position:absolute;right:72px;top:36px;width:210px;height:150px;border-radius:10px;background:rgba(255,255,255,.9);box-shadow:0 14px 36px rgba(22,28,34,.18);display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:16px;">
+          <span style="background:#2f80ed;border-radius:8px;"></span><span style="background:#27ae60;border-radius:8px;"></span><span style="background:#f2994a;border-radius:8px;"></span><span style="background:#9b51e0;border-radius:8px;"></span><span style="background:#eb5757;border-radius:8px;"></span>
+          <span style="background:#56ccf2;border-radius:8px;"></span><span style="background:#bdbdbd;border-radius:8px;"></span><span style="background:#333;border-radius:8px;"></span><span style="background:#6fcf97;border-radius:8px;"></span><span style="background:#bb6bd9;border-radius:8px;"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. 侧边浮屉</h3>
+      <p>入口吸附在屏幕边缘，展开为侧边面板。容量更大，适合很多文件和分类。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="width:100%;height:210px;position:relative;background:linear-gradient(135deg,#eef2f6,#cfd8df);border-radius:8px;overflow:hidden;">
+        <div style="position:absolute;left:16px;top:16px;font-size:11px;color:#5c6973;">Desktop</div>
+        <div style="position:absolute;left:50%;top:50%;width:54px;height:54px;margin-left:-27px;margin-top:-27px;border-radius:18px;background:#17191d;box-shadow:0 12px 30px rgba(0,0,0,.28);"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:-21px;margin-top:-86px;background:#2f80ed;border-radius:12px;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:48px;margin-top:-48px;background:#27ae60;border-radius:12px;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:48px;margin-top:18px;background:#f2994a;border-radius:12px;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:-21px;margin-top:54px;background:#9b51e0;border-radius:12px;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:-90px;margin-top:18px;background:#eb5757;border-radius:12px;"></div>
+        <div style="position:absolute;left:50%;top:50%;width:42px;height:42px;margin-left:-90px;margin-top:-48px;background:#56ccf2;border-radius:12px;"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C. 中心花瓣</h3>
+      <p>入口可放任意位置，靠近后图标环形展开。新颖、有趣，但大批量文件会吃力。</p>
+    </div>
+  </div>
+</div>
