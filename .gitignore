@@ -4,6 +4,7 @@ Thumbs.db
 desktop.ini
 .idea/
 .vscode/
+.worktrees/
 
 # Python cache/build artifacts
 __pycache__/
